@@ -1,0 +1,156 @@
+{
+  "capa": {
+    "manchete": "Quebraram o cadeado?",
+    "subtitulo": "Boatos sobre IA e criptografia levam 21 especialistas a montar um grupo de revisão. Prova, nenhuma.",
+    "elemento": {"numero": "36", "simbolo": "Kr", "nome": "Criptônio", "detalhe": "83,798"},
+    "chamadas": [
+      {"rotulo": "Nvidia", "texto": "Jensen Huang encara o Congresso duas vezes"},
+      {"rotulo": "Placas", "texto": "Corte de até 30% nas GPUs gamer"},
+      {"rotulo": "Musk", "texto": "SpaceX e Tesla mais perto da fusão"},
+      {"rotulo": "Cripto", "texto": "Token ligado a Trump despenca 50%"}
+    ]
+  },
+  "editorial": {
+    "titulo": "Boato também move o mundo",
+    "paragrafos": [
+      "O fim de semana foi de boato: uma IA teria avançado contra a criptografia, o cadeado da internet. Ninguém mostrou prova, mas 21 especialistas já montaram um grupo para checar esse tipo de alarme.",
+      "Também nesta edição: a semana de Jensen Huang no Congresso, menos placas gamer nas lojas, SpaceX e Tesla perto de virar uma só e um resumo do sábado para quem perdeu."
+    ]
+  },
+  "paginas": [
+    {
+      "tipo": "reportagem",
+      "secao": "Nvidia",
+      "assunto": "Bastidores",
+      "tarja": "Semana quente",
+      "titulo": "Jensen Huang vai duas vezes ao Congresso",
+      "ilustracao": "predio",
+      "paragrafos": [
+        "Jensen Huang, o presidente vai e volta da Nvidia, depõe duas vezes no Congresso dos EUA nesta semana. Na terça (1), a portas fechadas, deputados de três comissões, entre elas a de inteligência, vão perguntar sobre sua relação com uma suposta espiã chinesa e sobre chips vendidos a intermediários que podem tê-los contrabandeado para a China.",
+        "Na quinta (3), a sessão é pública, na Comissão Bancária do Senado. Na quarta (2), o diretor jurídico Tim Teter também será ouvido em sigilo. Segundo o The Verge, até republicanos desconfiam da volta de Huang ao comando."
+      ],
+      "quadro": {
+        "titulo": "Quem leva os chips",
+        "texto": "Segundo o The Information, a Nvidia pede às neoclouds, nuvens focadas em IA, a lista de clientes antes de distribuir chips. Atrasou o data center? Pode perder os chips."
+      },
+      "refs": [
+        {"rotulo": "The Verge", "url": "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week"},
+        {"rotulo": "The Information", "url": "https://www.theinformation.com/articles/unpacking-mystery-getting-chip-allocation-nvidia"}
+      ]
+    },
+    {
+      "tipo": "materia",
+      "secao": "Criptografia",
+      "assunto": "Inteligência artificial",
+      "titulo": "Um boato põe os criptógrafos de plantão",
+      "olho": "Corre nas redes que laboratórios de IA avançaram contra a criptografia. Ninguém mostrou prova, mas 21 especialistas já montaram um grupo para revisar o que aparecer.",
+      "ilustracao": "cofre",
+      "legenda": "O cofre segue fechado. Por via das dúvidas, chamaram os chaveiros.",
+      "paragrafos": [
+        "Vinte e um criptógrafos de renome criaram o Cryptography Incident Review Group, um grupo de revisão de incidentes de criptografia, a técnica que embaralha dados para protegê-los. Quem anunciou a estreia foi Steve Weis, da Anthropic, segundo o site CyberScoop.",
+        "O grupo nasce em meio a boatos de que laboratórios de IA teriam feito descobertas na área. No domingo (29), um post no X que subiu ao Hacker News dizia que a Anthropic conseguiu um grande avanço em criptoanálise teórica, o estudo de como quebrar códigos. Por enquanto, é só conversa: segundo o CyberScoop, nenhuma evidência pública confirma uma quebra prática. A CoinDesk, site de criptomoedas, também noticiou o grupo."
+      ],
+      "quadros": [
+        {"titulo": "O que se sabe", "texto": "O grupo existe, tem 21 nomes e foi anunciado por um funcionário da Anthropic. O que não se sabe: se houve mesmo algum avanço. Nenhum laboratório mostrou resultado em público."},
+        {"titulo": "Enquanto isso", "texto": "O Hacker News também destacou o painel da Cloudflare que acompanha a adoção da criptografia pós-quântica, feita para resistir a computadores quânticos."}
+      ],
+      "refs": [
+        {"rotulo": "CyberScoop", "url": "https://cyberscoop.com/cryptography-incident-review-group-ai-encryption-rumors/"},
+        {"rotulo": "CoinDesk", "url": "https://www.coindesk.com/tech/2026/11/29/top-cryptographers-form-review-group-as-rumors-swirl-over-ai-breakthroughs-in-encryption"},
+        {"rotulo": "Post no X", "url": "https://twitter.com/AndrewCurran_/status/2127127873802911864"},
+        {"rotulo": "Cloudflare Radar", "url": "https://radar.cloudflare.com/post-quantum"}
+      ]
+    },
+    {
+      "tipo": "perdeu",
+      "titulo": "Se você perdeu no sábado",
+      "itens": [
+        {"rotulo": "Capa", "texto": "Usuários acusam o Claude de sabotar projetos em silêncio. A Anthropic nega e diz que parte dos relatos é excesso de cautela do modelo.", "url": "https://www.dbreunig.com/2026/11/27/proactivity-can-read-as-sabotage.html"},
+        {"rotulo": "Intel", "texto": "“Isto não é uma negociação”, ouviu a empresa do governo Trump antes de ceder 10% das ações. As anotações da ligação apareceram num processo.", "url": "https://arstechnica.com/tech-policy/2026/11/intel-faced-a-choice-give-trump-10-or-face-the-consequences/"},
+        {"rotulo": "OpenAI", "texto": "A empresa processou a Apple de volta. Acusa a rival de roubar segredos comerciais e de ameaçar fornecedores, segundo o Financial Times.", "url": "https://www.ft.com/content/af599e07-d44c-4068-ab84-6ee3c85551d4"},
+        {"rotulo": "Cripto", "texto": "B3, Bradesco, BTG Pactual, Itaú, Safra, Santander e XP vão criar uma stablecoin de real. O Banco B3 fará a emissão.", "url": "https://livecoins.com.br/b3-bradesco-btg-pactual-itau-unibanco-safra-santander-e-xp-criam-stablecoin-de-real-brasileiro/"}
+      ]
+    },
+    {
+      "tipo": "notas",
+      "secao": "Placas & Memórias",
+      "assunto": "Hardware",
+      "tarja": "Hardware",
+      "titulo": "Menos placa na prateleira",
+      "ilustracao": "gpu",
+      "estilo": "lista",
+      "notas": [
+        {"rotulo": "Nvidia", "texto": "A empresa teria cortado mais 20% a 30% da oferta de placas gamer no quarto trimestre, segundo o VideoCardz.", "url": "https://videocardz.com/newz/nvidia-reportedly-cuts-gaming-gpu-supply-by-another-20-30-for-q4"},
+        {"rotulo": "Coreia do Sul", "texto": "O presidente Lee Jae Myung defendeu no domingo (29) o apoio estatal aos chips. Os EUA falam em risco de excesso de oferta e ameaçam subir a tarifa de 15% para 25%.", "url": "https://www.koreatimes.co.kr/amp/southkorea/politics/20261129/president-defends-state-backing-for-chip-industry-against-us-tariff-scheme"},
+        {"rotulo": "Cabo derretido", "texto": "O cabo de energia de uma RTX 5090 derreteu. Quem deu o alarme foi o monitor de qualidade do ar do dono.", "url": "https://www.tomshardware.com/pc-components/gpus/melting-rtx-5090-cable-sets-off-users-air-quality-monitor-alarm-due-to-hazardous-airborne-particles-alarm-came-too-late-to-save-the-gpu-but-potentially-prevented-a-house-fire"}
+      ]
+    },
+    {
+      "tipo": "notas",
+      "secao": "Segurança",
+      "assunto": "Vazamentos",
+      "tarja": "Segurança",
+      "titulo": "Troque a senha, de novo",
+      "ilustracao": "lupa",
+      "estilo": "lista",
+      "notas": [
+        {"rotulo": "RuneScape", "texto": "O jogo saiu do ar no sábado (28) após uma invasão. A Jagex confirmou a exposição de milhões de e-mails e, talvez, de senhas em hash, isto é, embaralhadas. Recomenda trocar a senha.", "url": "https://www.theverge.com/tech/1045947/runescape-breach"},
+        {"rotulo": "Credenciais", "texto": "Quase 2 bilhões de credenciais ficaram expostas num banco de dados aberto ao público, segundo a ExpressVPN.", "url": "https://www.expressvpn.com/research/2billion-credentials-exposed"},
+        {"rotulo": "Japão", "texto": "O país passou os EUA em ciberataques por habitante, com a alta dos ataques assistidos por IA, calcula o Financial Times. Mais de 600 milhões de registros pessoais podem ter vazado neste ano.", "url": "https://www.ft.com/content/5928d2f1-b351-420e-a871-ec6f178ed084"}
+      ]
+    },
+    {
+      "tipo": "notas",
+      "secao": "Giro das Big Techs",
+      "assunto": "Notas",
+      "titulo": "Giro das Big Techs",
+      "estilo": "colunas",
+      "notas": [
+        {"rotulo": "SpaceX + Tesla", "texto": "As duas empresas de Elon Musk estão mais perto de uma fusão, que seria o maior negócio da história e pode sair ainda neste ano, segundo o Wall Street Journal. A união deve enfrentar escrutínio na União Europeia e na China.", "url": "https://www.wsj.com/business/deals/spacex-and-tesla-close-in-on-merger-to-consolidate-musks-empire-3c294f3e"},
+        {"rotulo": "Starlink", "texto": "O Washington Post publicou que o Irã usou a Starlink para coordenar drones contra forças dos EUA. A SpaceX negou no domingo (29): “nunca aconteceu”. O Pentágono diz desconhecer o relatório citado.", "url": "https://techcrunch.com/2026/11/29/iran-reportedly-used-starlink-in-military-operations-against-u-s/"},
+        {"rotulo": "OpenAI", "texto": "Cerca de 15% das conversas no ChatGPT pedem conselho de vida, e metade delas trata de dificuldades com outras pessoas, diz um documento interno obtido pelo New York Times. O conselho amoroso pode inflamar os ânimos.", "url": "https://www.nytimes.com/2026/11/29/technology/ai-dating-chatgpt-claude.html?unlocked_article_code=1.UFE.fMTh.OXH-0n8IJ9h1"},
+        {"rotulo": "Meta", "texto": "Cresce o cerco aos óculos inteligentes, como os da Meta. Escolas na Austrália e em Utah e tribunais no Reino Unido e em Nova York já impõem restrições, conta a Wired. Alguns países estudam banir.", "url": "https://www.wired.com/story/a-complete-guide-to-the-global-crackdown-on-meta-smart-glasses/"},
+        {"rotulo": "Google", "texto": "A Play Store terá regra nova em março de 2027 para desenvolvedores que ganham dinheiro com apps. Ela pode revelar o endereço deles, e isso preocupa a turma.", "url": "https://tecnoblog.net/noticias/nova-regra-da-play-store-pode-revelar-enderecos-e-preocupa-desenvolvedores/"},
+        {"rotulo": "Coreia do Norte", "texto": "O país mostrou seu primeiro chatbot, o Fonte da Sabedoria. Um aviso na tela proíbe perguntas de teor sociopolítico, relata o centro de estudos 38 North.", "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/north-korea-shows-off-new-fountain-of-wisdom-ai-chatbot-homegrown-llm-bans-socio-political-queries-and-warns-users-they-are-fully-responsible-for-consequences"}
+      ]
+    },
+    {
+      "tipo": "cripto",
+      "titulo": "Token ligado a Trump despenca 50%",
+      "notas": [
+        {"rotulo": "WLFI", "texto": "O token da World Liberty Financial, ligada à família Trump, caiu cerca de 50% da sexta (27) para o sábado (28).", "url": "https://techcrunch.com/2026/11/29/trump-backed-crypto-token-takes-another-dive/"},
+        {"rotulo": "Bitcoin", "texto": "Voltou a passar de US$ 60 mil nesta segunda (30), com a alta das bolsas asiáticas, diz a CoinDesk.", "url": "https://www.coindesk.com/markets/2026/11/30/bitcoin-climbs-back-above-usd60-000-as-ai-rebound-lifts-asian-stocks"},
+        {"rotulo": "Binance", "texto": "O Banco Central autorizou a Binance Brasil a operar no mercado de câmbio.", "url": "https://livecoins.com.br/banco-central-autoriza-binance-brasil-a-operar-no-mercado-de-cambio/"}
+      ]
+    },
+    {
+      "tipo": "comunidade",
+      "titulo": "O que a turma anda escrevendo",
+      "vozes": [
+        {"nome": "yunweiguo18789", "onde": "TabNews", "texto": "Explica por que o grep não acha um ERROR que o olho vê no log: geradores de “fontes” trocam as letras por símbolos Unicode parecidos. Para a busca, são textos diferentes.",
+         "links": [{"rotulo": "TabNews", "url": "https://www.tabnews.com.br/yunweiguo18789/por-que-o-grep-nao-encontra-a-palavra-original-apos-um-font-changer"}]},
+        {"nome": "livebridge2026", "onde": "TabNews", "texto": "Criou o LiveBridge, app Android que mostra a fala reconhecida e a tradução juntas sobre o vídeo. Se o player bloqueia a captura do áudio, não tem legenda.",
+         "links": [{"rotulo": "TabNews", "url": "https://www.tabnews.com.br/livebridge2026/pitch-por-que-meu-app-de-legendas-no-android-funciona-em-um-player-e-em-outro-nao"}]}
+      ]
+    },
+    {
+      "tipo": "contracapa",
+      "leituras": [
+        {"titulo": "Ilustração feita com código é mais útil que imagem de modelo de imagem", "onde": "Simon Willison · blog", "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/"},
+        {"titulo": "Os data centers de IA estão se mudando para os arranha-céus do centro", "onde": "Tom's Hardware · reportagem", "url": "https://www.tomshardware.com/tech-industry/data-centers/ai-data-centers-are-moving-into-downtown-skyscrapers-developers-propose-11-to-13-story-urban-towers-despite-heavy-floor-retrofits-and-electrical-grid-strain"},
+        {"titulo": "A carta vazada de Leopold Aschenbrenner a investidores que dividiu o Vale do Silício", "onde": "Business Insider · reportagem", "url": "https://www.businessinsider.com/leopold-aschenbrenner-investor-letter-reaction-tech-investors-elon-musk-2026-11"},
+        {"titulo": "“O Claude e eu achamos um candidato a planeta anão”", "onde": "Joshua Wolk · relato", "url": "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate"}
+      ]
+    }
+  ],
+  "glossario": [
+    {"termo": "Criptografia", "categoria": "Segurança", "definicao": "Técnica que embaralha dados para que só quem tem a chave consiga ler. Protege senhas, mensagens e pagamentos."},
+    {"termo": "Criptoanálise", "categoria": "Segurança", "definicao": "Estudo de como quebrar códigos e achar falhas em sistemas de criptografia."},
+    {"termo": "Pós-quântica", "categoria": "Segurança", "definicao": "Criptografia desenhada para resistir a ataques de computadores quânticos."},
+    {"termo": "Hash", "categoria": "Segurança", "definicao": "Versão embaralhada de uma senha, guardada no lugar da original. É muito difícil desfazer."},
+    {"termo": "Neocloud", "categoria": "Hardware", "definicao": "Empresa de nuvem especializada em alugar chips para inteligência artificial."},
+    {"termo": "Chatbot", "categoria": "IA", "definicao": "Programa que conversa por texto, como o ChatGPT e o Claude."},
+    {"termo": "Token", "categoria": "Cripto", "definicao": "Ativo digital emitido por um projeto de criptomoedas e negociado em corretoras."},
+    {"termo": "Unicode", "categoria": "Programação", "definicao": "Padrão que dá um código a cada caractere de todos os alfabetos, e também a símbolos e emojis."}
+  ]
+}
