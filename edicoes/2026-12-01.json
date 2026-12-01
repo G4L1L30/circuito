@@ -1,0 +1,150 @@
+{
+  "capa": {
+    "manchete": "Anthropic pisa no freio",
+    "subtitulo": "A empresa adia em seis semanas o treino do próximo modelo e pede lei para todos.",
+    "elemento": {"numero": "87", "simbolo": "Fr", "nome": "Frâncio", "detalhe": "223"},
+    "chamadas": [
+      {"rotulo": "Criptografia", "texto": "O cadeado não quebrou, dizem os especialistas"},
+      {"rotulo": "Nvidia", "texto": "Xerifes novos e placas rastreadas"},
+      {"rotulo": "OpenAI", "texto": "Rodada de US$ 20 bilhões emperra"},
+      {"rotulo": "Cripto", "texto": "Bitcoin tem o pior mês desde 2022"}
+    ]
+  },
+  "editorial": {
+    "titulo": "Quem freia primeiro?",
+    "paragrafos": [
+      "A corrida da IA ganhou um freio de mão. A Anthropic atrasou de propósito o treino do próximo modelo e pediu uma lei que segure todo mundo. A OpenAI acenou que sim, sem dizer como.",
+      "Também nesta edição: o desfecho do susto da criptografia, a Nvidia de xerife novo no dia de Jensen Huang no Congresso e o pior mês do bitcoin desde 2022."
+    ]
+  },
+  "paginas": [
+    {
+      "tipo": "reportagem",
+      "secao": "Criptografia",
+      "assunto": "Segurança",
+      "tarja": "Fim do susto",
+      "titulo": "O cadeado segue fechado, dizem os chaveiros",
+      "ilustracao": "cofre",
+      "paragrafos": [
+        "O boato do fim de semana murchou. Na segunda (30), a Anthropic publicou quatro artigos teóricos sobre criptografia e avisou: os resultados não têm consequências práticas para os sistemas de segurança de hoje. Não era o RSA-2048, um dos padrões que protegem a internet, como correu no X, conta o The Verge.",
+        "O grupo de criptógrafos CIRG confirmou. Em 16 de novembro, a Anthropic mostrou a alguns membros resultados sobre criptografia pós-quântica, feita para resistir a computadores quânticos. Eles ficam longe de comprometer os padrões atuais."
+      ],
+      "quadro": {
+        "titulo": "Na OpenAI, ordem de parar",
+        "texto": "Segundo o The Information, o chefe de pesquisa Mark Chen mandou a equipe parar de usar IA em matemática capaz de quebrar criptografia. Um avanço poderia “derreter a internet”."
+      },
+      "refs": [
+        {"rotulo": "The Verge", "url": "https://www.theverge.com/ai-artificial-intelligence/1047388/a-mystery-cybersecurity-paper-is-sowing-panic-in-the-ai-world"},
+        {"rotulo": "Nota do CIRG", "url": "https://cirg.org/statements/1/"},
+        {"rotulo": "The Information", "url": "https://www.theinformation.com/articles/openai-tells-researchers-steer-clear-cryptography-breaking-math"}
+      ]
+    },
+    {
+      "tipo": "materia",
+      "secao": "Anthropic",
+      "assunto": "Inteligência artificial",
+      "titulo": "A Anthropic tira o pé do acelerador",
+      "olho": "Dario Amodei adia em seis semanas o treino do próximo modelo, cria uma quarentena de 14 dias e pede que o governo imponha freios a todo o setor. A OpenAI respondeu no mesmo dia.",
+      "ilustracao": "robo",
+      "legenda": "O robô novo espera 14 dias antes de ajudar a construir o irmão caçula.",
+      "paragrafos": [
+        "A Anthropic adiou em pelo menos seis semanas o pré-treinamento, a etapa inicial de treino, do seu próximo modelo. Sai novembro, entra janeiro. Dario Amodei, o presidente da empresa, contou a decisão num ensaio publicado na segunda (30). Nenhum incidente motivou o atraso, diz ele.",
+        "O tempo extra serve para corrigir falhas de segurança internas, trocar programas de terceiros por código próprio e montar centros de computação restritos, que dificultem o roubo dos pesos, os números que formam o modelo. Mais de 100 funcionários técnicos foram para projetos de segurança e de alinhamento, o trabalho de fazer a IA seguir o que se espera dela. Sem as metas cumpridas até janeiro, o atraso aumenta."
+      ],
+      "quadros": [
+        {"titulo": "Quarentena antes de criar a próxima",
+         "tabela": {"colunas": ["Quem", "Espera"],
+                    "linhas": [["Anthropic, por conta própria", "14 dias"], ["Lei proposta por Amodei", "60 a 90 dias"]]}},
+        {"titulo": "E a OpenAI?", "texto": "Horas depois, Sam Altman e Greg Brockman defenderam limites para a superinteligência, mas sem papel para o governo nem forma de cobrança, nota o TechCrunch. A OpenAI lembrou que pausou treinos em setembro."},
+        {"titulo": "A crítica", "texto": "Para Andrew Yoon, da ONG CivAI, os dois prazos são curtos demais. Ao TechCrunch, ele disse que nada na proposta impede o progresso da IA de acelerar muito em relação a hoje."}
+      ],
+      "refs": [
+        {"rotulo": "Ensaio de Amodei", "url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2"},
+        {"rotulo": "Ars Technica", "url": "https://arstechnica.com/ai/2026/11/anthropic-delays-ai-model-training-to-address-safety-self-improvement-concerns/"},
+        {"rotulo": "TechCrunch", "url": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/"},
+        {"rotulo": "TechCrunch (OpenAI)", "url": "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/"}
+      ]
+    },
+    {
+      "tipo": "notas",
+      "secao": "Placas & Memórias",
+      "assunto": "Hardware",
+      "tarja": "Hardware",
+      "titulo": "A Nvidia põe rastreador nas placas",
+      "ilustracao": "chip",
+      "estilo": "lista",
+      "notas": [
+        {"rotulo": "Nvidia", "texto": "Criou na segunda (30) os cargos de diretor de conformidade e de segurança. Neoclouds, as nuvens de IA, de fora dos EUA terão de usar o Fleet Intelligence, programa que monitora as placas.", "url": "https://techcrunch.com/2026/11/30/nvidia-tightens-chip-controls-with-new-hires-and-tracking-requirements/"},
+        {"rotulo": "Gigabyte", "texto": "A fabricante taiwanesa diz que o servidor GB300 que teria aparecido em Xangai foi enviado a um cliente da Malásia no fim de 2025.", "url": "https://techcrunch.com/2026/11/30/taiwans-gigabyte-says-nvidia-server-reportedly-in-china-was-shipped-to-malaysia/"},
+        {"rotulo": "Coreia do Sul", "texto": "As exportações de novembro dobraram em um ano, para US$ 121,6 bilhões. Os chips foram 51,8% do total, diz o Financial Times.", "url": "https://www.ft.com/content/bf82d588-e242-433a-a6cd-bad504bd8eb8"}
+      ]
+    },
+    {
+      "tipo": "notas",
+      "secao": "Segurança",
+      "assunto": "Ataques",
+      "tarja": "Segurança",
+      "titulo": "Ataque com IA derruba serviço público",
+      "estilo": "lista",
+      "notas": [
+        {"rotulo": "Reino Unido", "texto": "O premiê Andy Burnham disse na segunda (30) que o ataque ao departamento de pensões e benefícios teve ajuda de ferramentas de IA. Sistemas saíram do ar na quinta (26). Não há sinal de dados roubados.", "url": "https://techcrunch.com/2026/11/30/uk-says-cyberattack-on-welfare-department-was-ai-enabled/"},
+        {"rotulo": "Canadá", "texto": "O governo tirou um serviço web do ar para aplicar correções depois de um ciberataque com ferramentas de IA, segundo a Bloomberg. Outros serviços podem seguir o mesmo caminho.", "url": "https://www.bloomberg.com/news/articles/2026-12-01/canada-took-government-web-service-offline-after-ai-cyber-breach"},
+        {"rotulo": "FBI", "texto": "Lançou a Countershift, campanha de 90 dias em seus 55 escritórios para ajudar organizações a se defender de ataques acelerados por IA, informa o Axios.", "url": "https://www.axios.com/2026/11/30/fbi-program-ai-cyberattacks"}
+      ]
+    },
+    {
+      "tipo": "notas",
+      "secao": "Giro das Big Techs",
+      "assunto": "Notas",
+      "titulo": "Giro das Big Techs",
+      "estilo": "colunas",
+      "notas": [
+        {"rotulo": "OpenAI", "texto": "A empresa pena para fechar uma rodada de US$ 20 bilhões a um valor de US$ 1,25 trilhão, segundo o Financial Times. A meta inicial era de US$ 30 bilhões, a mais de US$ 1,4 trilhão.", "url": "https://www.ft.com/content/8426bab7-6a3a-474b-a900-e9cfc3a79b26"},
+        {"rotulo": "Apple × OpenAI", "texto": "A Apple diz ter identificado ao menos 481 segredos comerciais levados pela OpenAI ao contratar seus funcionários. Seria “a ponta do iceberg”. A empresa quer ampliar o processo, relata a Bloomberg.", "url": "https://www.bloomberg.com/news/articles/2026-11-30/apple-alleges-481-secrets-stolen-by-openai-are-tip-of-iceberg"},
+        {"rotulo": "Google", "texto": "Voltou atrás na segunda (30): guardar o histórico de busca não vai mais obrigar o usuário a ceder os dados para treinar IA. O novo controle chega a todo o mundo nos próximos meses.", "url": "https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/"},
+        {"rotulo": "Gemini × Claude", "texto": "Pela primeira vez, desenvolvedores gastaram mais com o Gemini do que com o Claude no OpenRouter, plataforma que reúne modelos de IA. O lançamento do Gemini 4 Neon pode ter ajudado, diz o Tecnoblog.", "url": "https://tecnoblog.net/noticias/desenvolvedores-gastam-mais-com-gemini-do-que-com-claude-pela-primeira-vez/"},
+        {"rotulo": "Amazon", "texto": "Apresentou o Quick Docs, o Quick Sheets e o Quick Slides, um “pacote Office” com IA dentro da plataforma AWS Quick. A mira está no Microsoft 365 e no Google Workspace.", "url": "https://tecnoblog.net/noticias/amazon-anuncia-pacote-office-com-ia-para-brigar-com-microsoft-e-google/"},
+        {"rotulo": "Steam", "texto": "A Valve cancelou o Steam Next Fest de fevereiro de 2027, seu festival de demos. A fila de revisão não dá conta do aumento de jogos. Cerca de 40% dos lançamentos de 2026 declaram conteúdo de IA, calculou um usuário do Reddit.", "url": "https://arstechnica.com/gaming/2026/11/valve-cancels-its-next-steam-next-fest-amid-a-glut-of-ai-aided-demos/"}
+      ]
+    },
+    {
+      "tipo": "cripto",
+      "titulo": "Bitcoin fecha o pior mês desde 2022",
+      "notas": [
+        {"rotulo": "Bitcoin", "texto": "Fechou novembro perto das mínimas, com perda de quase 25%, segundo a CoinDesk. Foi o pior mês desde junho de 2022.", "url": "https://www.coindesk.com/tech/2026/11/30/live-news-tech-futures-rise-premarket-as-bitcoin-holds-near-usd59-000"},
+        {"rotulo": "Trump Media", "texto": "Tomou US$ 450 milhões emprestados, com seus bitcoins como garantia, para quitar a dívida feita na compra das moedas, segundo a CoinDesk.", "url": "https://www.coindesk.com/markets/2026/12/01/trump-media-borrows-usd450-million-against-its-bitcoin-to-pay-off-debt-used-to-buy-btc"}
+      ]
+    },
+    {
+      "tipo": "comunidade",
+      "titulo": "O que a turma anda escrevendo",
+      "vozes": [
+        {"nome": "katiabelokon", "onde": "TabNews", "texto": "Descobriu por que sua consulta de domínios falhava em .de e .edu: esses endereços não têm servidor RDAP, o sucessor do WHOIS, na lista da IANA. A saída foi recorrer ao WHOIS clássico.",
+         "links": [{"rotulo": "TabNews", "url": "https://www.tabnews.com.br/katiabelokon/minha-consulta-rdap-quebrava-em-de-e-edu-e-o-culpado-nao-era-o-registro"}]},
+        {"nome": "guilhermemichels", "onde": "TabNews", "texto": "Os testes passam e o medo de aprovar o código do agente de IA continua. Sugere usar regras de lint como catraca e exigir evidência, como captura de tela e vídeo, antes de automatizar.",
+         "links": [{"rotulo": "TabNews", "url": "https://www.tabnews.com.br/guilhermemichels/os-testes-passam-mas-ainda-existe-um-medo-pra-mergear"}]},
+        {"nome": "victorvlr", "onde": "TabNews", "texto": "Abriu o PixKit, kit de código aberto que monta, lê e valida o Pix Copia e Cola na própria máquina, pelas regras do Banco Central. Não movimenta dinheiro nem fala com banco.",
+         "links": [{"rotulo": "TabNews", "url": "https://www.tabnews.com.br/victorvlr/pitch-pixkit-gere-leia-e-valide-pix-copia-e-cola-localmente-lib-cli-e-mcp"}]}
+      ]
+    },
+    {
+      "tipo": "contracapa",
+      "leituras": [
+        {"titulo": "Escrever um artigo científico deixou de ser um sinal", "onde": "lemire.me · blog", "url": "https://lemire.me/blog/2026/11/30/writing-a-paper-is-no-longer-a-signal/"},
+        {"titulo": "Como o DoorDash cortou 98% do custo de busca com LLM sem perder precisão", "onde": "DoorDash · técnico", "url": "https://careersatdoordash.com/blog/how-doordash-reduced-llm-search-costs-by-98-without-losing-accuracy/"},
+        {"titulo": "Um guia visual das estruturas que comandam os agentes de IA", "onde": "Maarten Grootendorst · newsletter", "url": "https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-agent-harnesses"},
+        {"titulo": "Precisaram dizer o óbvio sobre entender o próprio código", "onde": "Attekita Dev · vídeo", "url": "https://www.youtube.com/watch?v=JTF2YVnx2Zw"}
+      ]
+    }
+  ],
+  "glossario": [
+    {"termo": "Pré-treinamento", "categoria": "IA", "definicao": "Etapa inicial do treino de um modelo, em que ele aprende com uma enorme quantidade de dados."},
+    {"termo": "Pesos", "categoria": "IA", "definicao": "Os números que formam um modelo de IA depois do treino. Quem copia os pesos copia o modelo."},
+    {"termo": "Alinhamento", "categoria": "IA", "definicao": "Trabalho de fazer a IA se comportar como seus criadores e usuários esperam."},
+    {"termo": "Pós-quântica", "categoria": "Segurança", "definicao": "Criptografia desenhada para resistir a ataques de computadores quânticos."},
+    {"termo": "RSA-2048", "categoria": "Segurança", "definicao": "Padrão de criptografia muito usado para proteger a infraestrutura da internet e dados financeiros."},
+    {"termo": "Neocloud", "categoria": "Hardware", "definicao": "Empresa de nuvem especializada em alugar chips para inteligência artificial."},
+    {"termo": "Lint", "categoria": "Programação", "definicao": "Ferramenta que lê o código e aponta padrões proibidos ou suspeitos antes de ele rodar."},
+    {"termo": "WHOIS", "categoria": "Internet", "definicao": "Serviço antigo de consulta que informa quem registrou um domínio. O RDAP é o seu sucessor."}
+  ]
+}
