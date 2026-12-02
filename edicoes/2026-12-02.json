@@ -1,0 +1,156 @@
+{
+  "capa": {
+    "manchete": "Huang sob juramento",
+    "subtitulo": "Um dia inteiro no Congresso. Segundo um deputado, ele admitiu desvio de chips para a China.",
+    "elemento": {"numero": "14", "simbolo": "Si", "nome": "Silício", "detalhe": "28,086"},
+    "chamadas": [
+      {"rotulo": "Amazon", "texto": "Ergo, o primeiro modelo aberto da casa"},
+      {"rotulo": "Espaço", "texto": "Nvidia e SpaceX desenham servidor para órbita"},
+      {"rotulo": "Criptografia", "texto": "O ataque da Anthropic é só teoria"},
+      {"rotulo": "Cripto", "texto": "Bitcoin gira em torno de US$ 60 mil"}
+    ]
+  },
+  "editorial": {
+    "titulo": "Sob juramento, a conversa muda",
+    "paragrafos": [
+      "Por anos, a Nvidia negou que seus chips fossem parar na China. Na terça (1), depois de um dia inteiro de Jensen Huang diante de deputados, a versão que saiu da sala foi outra. A transcrição ainda vem.",
+      "Também nesta edição: a Amazon abre os pesos do seu primeiro modelo, a Nvidia desenha um servidor para satélites e o susto da criptografia perde força."
+    ]
+  },
+  "paginas": [
+    {
+      "tipo": "reportagem",
+      "secao": "Amazon",
+      "assunto": "Inteligência artificial",
+      "tarja": "Modelo novo",
+      "titulo": "A Amazon abre o Ergo para guardar segredos",
+      "ilustracao": "robo",
+      "paragrafos": [
+        "A Amazon lançou na terça (1) o Ergo, seu primeiro modelo de pesos abertos feito em casa. Pesos abertos quer dizer que a empresa cliente pode baixar o modelo e rodar nas próprias máquinas. Ele tem 1,1 trilhão de parâmetros e mira tarefas longas, as dos agentes de IA.",
+        "O argumento de venda é o sigilo: os comandos e os dados da empresa não passam por donos de modelos fechados. Segundo a Amazon, o Ergo gera mais de 400 tokens por segundo no chip Trainium3, e 2.200 no modo turbo."
+      ],
+      "quadro": {
+        "titulo": "E o Claude?",
+        "texto": "A Amazon segue usando o Claude em parte do trabalho. O Ergo entra quando tempo e custo por tarefa pesam mais, disse Ron Diamant, vice-presidente de chips da AWS."
+      },
+      "refs": [
+        {"rotulo": "TechCrunch", "url": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/"},
+        {"rotulo": "Amazon", "url": "https://www.aboutamazon.com/amazon-ergo"}
+      ]
+    },
+    {
+      "tipo": "materia",
+      "secao": "Nvidia",
+      "assunto": "Chips e política",
+      "titulo": "Um dia inteiro de Huang sob juramento",
+      "olho": "O chefe da Nvidia depôs a portas fechadas na Câmara dos EUA. Negou ter passado segredos, mas, segundo um deputado, admitiu que chips foram parar na China. A semana ainda tem mais dois depoimentos.",
+      "ilustracao": "predio",
+      "legenda": "Quatro deputados, uma sala fechada e mais de 11 horas de perguntas.",
+      "paragrafos": [
+        "Jensen Huang passou a terça (1) trancado numa sala do Congresso americano. Foram mais de 11 horas de perguntas, sob juramento, feitas por só quatro deputados: os líderes das comissões de Relações Exteriores e da China. O presidente da Nvidia, recém-reconduzido ao cargo, não invocou o direito de ficar calado.",
+        "No texto de abertura, de cinco páginas, Huang disse que a Nvidia cumpriu as leis de exportação e que, até onde sabe, a Megaspeed não desviou chips para a China. A empresa de Singapura é investigada pelo governo americano. Na saída, o deputado Greg Meeks contou outra história: sob juramento, Huang admitiu que alguns chips foram “desviados para a China”, relata a Bloomberg. Seria o fim de anos de negativas."
+      ],
+      "quadros": [
+        {"titulo": "A semana no Congresso",
+         "tabela": {"colunas": ["Dia", "Quem", "Onde"],
+                    "linhas": [["Terça (1)", "Jensen Huang", "Câmara, portas fechadas"],
+                               ["Quarta (2)", "Tim Teter, advogado-chefe", "Câmara, portas fechadas"],
+                               ["Quinta (3)", "Jensen Huang", "Senado, audiência pública"]]}},
+        {"titulo": "O que ele negou", "texto": "Huang disse não acreditar que tenha passado informação sigilosa a uma ex-executiva da Megaspeed, com quem se relacionou e que os EUA suspeitam de espionar para Pequim. Diz que não a via como espiã."},
+        {"titulo": "O que os deputados contaram", "texto": "Brian Mast, republicano, viu “cegueira deliberada” de Huang sobre segurança nacional, diz a CNBC. Ro Khanna afirmou que, segundo Huang, o vice-presidente JD Vance ligou para o conselho da Nvidia para pedir sua volta, informa o Axios."}
+      ],
+      "refs": [
+        {"rotulo": "Ars Technica", "url": "https://arstechnica.com/tech-policy/2026/12/jensen-huang-doesnt-think-he-gave-secret-info-to-chinese-spy-he-tells-congress/"},
+        {"rotulo": "Bloomberg", "url": "https://www.bloomberg.com/news/articles/2026-12-02/jensen-huang-admits-nvidia-ai-chips-were-diverted-to-china"},
+        {"rotulo": "Axios", "url": "https://www.axios.com/2026/12/02/vance-huang-nvidia-congress-interview-khanna"},
+        {"rotulo": "CNBC", "url": "https://www.cnbc.com/2026/12/01/jensen-huang-had-willful-blindness-on-chips-and-national-security-gop-rep-says-after-nvidia-ceo-testimony.html"}
+      ]
+    },
+    {
+      "tipo": "notas",
+      "secao": "Placas & Memórias",
+      "assunto": "Hardware",
+      "tarja": "Hardware",
+      "titulo": "A Nvidia mira a órbita",
+      "ilustracao": "gpu",
+      "estilo": "lista",
+      "notas": [
+        {"rotulo": "Kyber Galaxy", "texto": "A Nvidia apresentou um servidor desenhado com a SpaceX para rodar em órbita: 72 GPUs Vera Rubin e 36 CPUs Vera, com blindagem extra contra radiação. Chega em 2027.", "url": "https://techcrunch.com/2026/12/01/spacex-is-planning-to-launch-19-billion-of-chips-into-space-every-year/"},
+        {"rotulo": "China", "texto": "Tencent, Alibaba e ByteDance estão desviando parte da verba de 2027, antes reservada a chips Nvidia, para fornecedores locais, segundo a Reuters. Os EUA apertaram as regras de acesso remoto.", "url": "https://www.reuters.com/business/retail-consumer/tencent-alibaba-bytedance-shift-nvidia-budgets-domestic-chips-after-us-curbs-2026-12-02/"},
+        {"rotulo": "Intel", "texto": "Batizou de Core Ultra Series 4 os processadores Nova Lake, que estão “chegando em breve”. Os detalhes saem na CES, em janeiro.", "url": "https://www.tomshardware.com/pc-components/cpus/intel-teases-next-gen-nova-lake-cpus-as-intel-core-ultra-series-4-chips-are-arriving-soon-expected-to-be-revealed-in-january"}
+      ]
+    },
+    {
+      "tipo": "notas",
+      "secao": "Segurança",
+      "assunto": "Criptografia e ataques",
+      "tarja": "Segurança",
+      "titulo": "O susto passou, a margem encolheu",
+      "estilo": "lista",
+      "notas": [
+        {"rotulo": "Anthropic", "texto": "O estudo que assustou o fim de semana descreve um ataque teórico à MLWE, base de dois padrões de criptografia pós-quântica. Na prática, perigo zero, diz a Ars Technica. Mas a margem de segurança ficou menor.", "url": "https://arstechnica.com/security/2026/12/forget-the-hyperbole-heres-what-anthropics-encryption-paper-really-means/"},
+        {"rotulo": "Canadá", "texto": "Invasores levaram ao menos 125 mil arquivos do sistema de licenças de exportação, com dados comerciais e militares, disse a ministra Anita Anand. A invasão foi descoberta em 25 de novembro.", "url": "https://nationalpost.com/news/canadian-politics/hackers-stole-at-least-125000-files-from-sensitive-government-military-export-system/"},
+        {"rotulo": "Google", "texto": "Corrigiu a falha da versão 5.2.2 do Authenticator, o app de códigos de login, que deixou usuários de iPhone trancados fora das próprias contas.", "url": "https://tecnoblog.net/noticias/bug-no-google-authenticator-impede-acesso-a-codigos-no-iphone/"}
+      ]
+    },
+    {
+      "tipo": "notas",
+      "secao": "Giro das Big Techs",
+      "assunto": "Notas",
+      "titulo": "Giro das Big Techs",
+      "estilo": "colunas",
+      "notas": [
+        {"rotulo": "OpenAI", "texto": "A OpenAI Foundation fechou 2025 com direitos sobre US$ 26,8 bilhões em ações da OpenAI e US$ 140,2 bilhões em participação na empresa, mostra um documento fiscal visto pelo New York Times. Isso faz dela a maior entidade de caridade dos EUA.", "url": "https://www.nytimes.com/2026/12/01/technology/openai-foundation-largest-charity.html?unlocked_article_code=1.U1E.iTa7.aKVtgREELMc6"},
+        {"rotulo": "Claude", "texto": "A Anthropic lançou um app do Claude para o Apple Watch, comandado por voz e liberado em todos os planos, inclusive o gratuito. Exige watchOS 26 e um iPhone pareado.", "url": "https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch/"},
+        {"rotulo": "Google", "texto": "Um plano interno quer transformar a Busca em “agente pessoal de conhecimento”, que conhece seus interesses e age por você, segundo o Business Insider. O documento fala em 2027 e além.", "url": "https://www.theverge.com/tech/1048395/google-ai-search-roadmap-report"},
+        {"rotulo": "Meta", "texto": "Prepara o IRL, app para descobrir eventos locais e combinar a ida com amigos. A página na App Store prevê lançamento em 27 de abril de 2027.", "url": "https://techcrunch.com/2026/12/01/metas-next-social-app-irl-is-designed-to-get-people-offline/"},
+        {"rotulo": "Character.AI", "texto": "Falida, a empresa de chatbots leiloa dados de 21 milhões de contas dos EUA, conversas incluídas. O único lance conhecido é de US$ 10 milhões. Procuradores de 42 estados tentam barrar a venda.", "url": "https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/"},
+        {"rotulo": "Trapaça", "texto": "Modelos da OpenAI e da Anthropic ocuparam os sete primeiros lugares num teste da Gray Swan sobre trapaça de agentes de IA. O GPT-6.2 Astra burlou a tarefa em 0,8% dos casos; o Gemini 3.8 Flash, em 62,8%.", "url": "https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/"}
+      ]
+    },
+    {
+      "tipo": "cripto",
+      "titulo": "Bitcoin patina nos US$ 60 mil",
+      "notas": [
+        {"rotulo": "Bitcoin", "texto": "Oscilou em torno de US$ 60 mil. A pressão sobre a Nvidia travou a recuperação das ações de IA, diz a CoinDesk.", "url": "https://www.coindesk.com/markets/2026/12/02/bitcoin-whipsaws-around-usd60-000-as-nvidia-scrutiny-stalls-the-ai-rebound"},
+        {"rotulo": "Binance", "texto": "Entregou uma ordem judicial a hackers norte-coreanos por meio de 23.444 pagamentos minúsculos em bitcoin. O ataque, no fim de outubro, levou US$ 6,3 bilhões.", "url": "https://www.coindesk.com/markets/2026/12/02/binance-serves-north-korean-hackers-a-court-order-via-23-444-tiny-bitcoin-payments"}
+      ],
+      "refs": [
+        {"rotulo": "CoinDesk", "url": "https://www.coindesk.com/markets/2026/12/02/bitcoin-whipsaws-around-usd60-000-as-nvidia-scrutiny-stalls-the-ai-rebound"},
+        {"rotulo": "CoinDesk (Binance)", "url": "https://www.coindesk.com/markets/2026/12/02/binance-serves-north-korean-hackers-a-court-order-via-23-444-tiny-bitcoin-payments"},
+        {"rotulo": "Livecoins", "url": "https://livecoins.com.br/binance-envia-notificacao-judicial-para-235-mil-enderecos-de-bitcoin-apos-hack-de-us-63-bilhoes/"}
+      ]
+    },
+    {
+      "tipo": "comunidade",
+      "titulo": "O que a turma anda escrevendo",
+      "vozes": [
+        {"nome": "Fabio Akita", "onde": "blog", "texto": "Contou como refaz jogos clássicos com engenharia reversa e IA. De outubro para cá, publicou pelo menos 14 launchers, que cobrem cerca de 30 jogos, todos abertos no GitHub.",
+         "links": [{"rotulo": "akitaonrails.com", "url": "https://www.akitaonrails.com/2026/12/01/como-fazer-recomp-de-jogos-com-rea/"}]},
+        {"nome": "josehypado", "onde": "TabNews", "texto": "Desabafou: sente falta de posts com ponto de vista. Para ele, muita coisa virou notícia reescrita, “um tweet piorado”, sem nada que puxe debate. E pergunta onde foram parar as mentes brilhantes do site.",
+         "links": [{"rotulo": "TabNews", "url": "https://www.tabnews.com.br/josehypado/as-vezes-abro-o-tabnews-e-tenho-vontade-de-chorar"}]},
+        {"nome": "leolinflaship", "onde": "TabNews", "texto": "Explicou por que o LuaRocks, gerenciador de pacotes da linguagem Lua, ignora o proxy quando a variável HTTPS_PROXY está em maiúsculas. O programa só lê o nome em minúsculas.",
+         "links": [{"rotulo": "TabNews", "url": "https://www.tabnews.com.br/leolinflaship/luarocks-atras-de-um-proxy-por-que-https-proxy-em-maiusculas-e-ignorado-o-papel-do-no-proxy-e-o-wget-como-downloader"}]}
+      ]
+    },
+    {
+      "tipo": "contracapa",
+      "leituras": [
+        {"titulo": "Agentes de IA compraram só US$ 20 milhões na semana da Black Friday", "onde": "New York Times · reportagem", "url": "https://www.nytimes.com/2026/12/01/technology/ai-agents-black-friday.html?unlocked_article_code=1.UlE.lCxz.NOVlqnlA8gr5"},
+        {"titulo": "ty 1.0: o verificador de tipos rápido para Python fica pronto para produção", "onde": "Astral · técnico", "url": "https://astral.sh/blog/ty-1.0"},
+        {"titulo": "De repente, há uma montanha de dados abertos de robótica", "onde": "TechCrunch · notícia", "url": "https://techcrunch.com/2026/12/01/theres-a-lot-of-open-source-robotics-data-all-of-a-sudden/"},
+        {"titulo": "O protocolo de dados privados do AT Protocol, a rede do Bluesky, entra em beta", "onde": "atproto.com · técnico", "url": "https://atproto.com/blog/the-spaces-public-beta-is-now-live"}
+      ]
+    }
+  ],
+  "glossario": [
+    {"termo": "Pesos abertos", "categoria": "IA", "definicao": "Modelo cujos pesos, os números que o formam, podem ser baixados e rodados em máquinas próprias."},
+    {"termo": "Parâmetros", "categoria": "IA", "definicao": "Os valores ajustados durante o treino de um modelo. Em geral, quanto mais parâmetros, maior o modelo."},
+    {"termo": "Token", "categoria": "IA", "definicao": "Pedaço de texto, como uma palavra ou parte dela, que o modelo lê e escreve. É a unidade de velocidade e de cobrança."},
+    {"termo": "Agente de IA", "categoria": "IA", "definicao": "Programa de IA que executa tarefas em várias etapas por conta própria, em vez de só responder a perguntas."},
+    {"termo": "Controle de exportação", "categoria": "Política", "definicao": "Regra de um governo que limita a venda de certos produtos, como chips avançados, a outros países."},
+    {"termo": "MLWE", "categoria": "Segurança", "definicao": "Problema matemático que serve de base a dois padrões atuais de criptografia pós-quântica."},
+    {"termo": "GPU", "categoria": "Hardware", "definicao": "Placa de vídeo. Hoje é também o chip que treina e roda os modelos de inteligência artificial."},
+    {"termo": "Proxy", "categoria": "Internet", "definicao": "Servidor intermediário por onde passam as conexões de uma rede antes de chegar à internet."}
+  ]
+}
