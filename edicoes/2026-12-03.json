@@ -1,0 +1,152 @@
+{
+  "capa": {
+    "manchete": "Gemini 4 Live",
+    "subtitulo": "A voz do Gemini responde 3 vezes mais rápido, diz a Google. O que muda.",
+    "elemento": {"numero": "32", "simbolo": "Ge", "nome": "Germânio", "detalhe": "72,630"},
+    "chamadas": [
+      {"rotulo": "Criptografia", "texto": "NSA manda migrar já para a pós-quântica"},
+      {"rotulo": "Nvidia", "texto": "Deputados: advogado contradiz Jensen Huang"},
+      {"rotulo": "Hardware", "texto": "AMD prevê queda na receita de PCs"},
+      {"rotulo": "Cripto", "texto": "Bitcoin cai abaixo de US$ 57 mil"}
+    ]
+  },
+  "editorial": {
+    "titulo": "A voz, o cadeado e o juramento",
+    "paragrafos": [
+      "Hoje a conversa com a máquina ganha velocidade: o Gemini 4 Live promete responder três vezes mais rápido. Já o cadeado que protege a internet ganhou um aviso da NSA para trocar de modelo. E em Washington, o advogado da Nvidia deu uma versão diferente da do chefe."
+    ]
+  },
+  "paginas": [
+    {
+      "tipo": "reportagem",
+      "secao": "Segurança",
+      "assunto": "Criptografia",
+      "tarja": "Alerta",
+      "titulo": "A NSA manda trocar o cadeado da internet",
+      "ilustracao": "cofre",
+      "paragrafos": [
+        "A NSA, agência de segurança dos EUA, recomendou na quinta (3) a “transição imediata” para a criptografia pós-quântica, desenhada para resistir a computadores quânticos. Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI e Oracle apoiaram o guia do governo, segundo a Anthropic.",
+        "O chefe da Cloudflare, Matthew Prince, disse que foi informado de algo grande, mas que ainda não pode dar detalhes. Seu conselho: assuma que tudo que usa RSA ou curvas elípticas, os cadeados de hoje, está afetado."
+      ],
+      "quadro": {
+        "titulo": "Pós-quântica ou pós-IA?",
+        "texto": "Prince sugere que o nome mais certo seria “pós-IA”. Segundo a CoinDesk, o aviso americano fala em descobertas de IA que afetam a criptografia em uso."
+      },
+      "refs": [
+        {"rotulo": "NSA", "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/"},
+        {"rotulo": "Anthropic", "url": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography"},
+        {"rotulo": "Simon Willison", "url": "https://simonwillison.net/2026/Dec/3/matthew-prince/"}
+      ]
+    },
+    {
+      "tipo": "materia",
+      "secao": "Google",
+      "assunto": "Inteligência artificial",
+      "titulo": "A Google acelera a voz do Gemini",
+      "olho": "O Gemini 4 Live, novo modelo de voz da Google, responde três vezes mais rápido que o anterior, segundo a empresa. E agora ele também pode vigiar uma câmera e avisar quando algo muda.",
+      "ilustracao": "robo",
+      "legenda": "A voz do Gemini ganha pressa, vídeo e sotaque brasileiro.",
+      "paragrafos": [
+        "A Google lançou na quarta (2) o Gemini 4 Live, nova versão do seu modelo de voz. Segundo a empresa, ele responde três vezes mais rápido que a geração anterior. Já está no app Gemini e no Search Live, a busca por voz e câmera.",
+        "Para desenvolvedores, chega o “vídeo proativo”: o modelo observa uma câmera ao vivo ou a tela e avisa quando algo muda. A Aira, serviço de apoio a pessoas cegas, já testa o recurso. Também dá para escolher o nível de raciocínio: rápido nas tarefas simples, mais lento nas de vários passos. Todo áudio leva a marca d’água SynthID, que o identifica como gerado por IA."
+      ],
+      "quadros": [
+        {"titulo": "Gemini 4 Live Translate",
+         "tabela": {"colunas": ["Espera pela tradução", "Antes", "Agora"],
+                    "linhas": [["Segundos", "mais de 3", "2"]]}},
+        {"titulo": "E pra você?", "texto": "O Translate chega aos apps do Google Tradutor no Android e no iPhone. No app Gemini, há vozes com sotaque de vários países, o Brasil entre eles."},
+        {"titulo": "Óculos a caminho", "texto": "A Google lança sua linha de óculos inteligentes na quinta (10), diz o Verge. Eles usam o Gemini para identificar o que o usuário vê, dar direções e traduzir fala."}
+      ],
+      "refs": [
+        {"rotulo": "Google", "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/"},
+        {"rotulo": "The Verge", "url": "https://www.theverge.com/tech/1048977/google-gemini-4-live-launch"},
+        {"rotulo": "Ars Technica", "url": "https://arstechnica.com/ai/2026/12/google-reveals-gemini-4-live-and-gemini-4-live-translate-with-a-major-speed-boost/"}
+      ]
+    },
+    {
+      "tipo": "notas",
+      "secao": "Placas & Memórias",
+      "assunto": "Hardware",
+      "tarja": "Hardware",
+      "titulo": "A RAM cara muda o jogo",
+      "ilustracao": "memoria",
+      "estilo": "lista",
+      "notas": [
+        {"rotulo": "AMD", "texto": "O diretor de tecnologia, Mark Papermaster, disse que a receita de PCs da AMD deve cair no próximo ano com a memória cara. Otimista, afirmou que isso libera RAM para servidores.", "url": "https://www.tomshardware.com/pc-components/cpus/amd-cto-says-high-ram-prices-will-free-up-for-memory-for-servers-as-desktop-pc-market-declines-warns-of-decline-across-its-entire-set-of-skus-due-to-memory-shortage"},
+        {"rotulo": "Zen 6", "texto": "Vazamento dos chips Zen 6 “Olympic Ridge” mostra controle de overclock, a aceleração além do padrão, por chiplet e pisos de clock por núcleo, diz o Tom’s Hardware.", "url": "https://www.tomshardware.com/pc-components/cpus/leaked-amd-zen-6-olympic-ridge-overclocking-features-reveal-per-chiplet-control-and-individual-core-clock-floors-potentially-significant-features-for-stability-and-higher-overclocking-limits"},
+        {"rotulo": "Fios", "texto": "A Ars Technica explica como novos materiais podem vencer o cobre nas ligações internas dos chips, hoje um gargalo de desempenho.", "url": "https://arstechnica.com/science/2026/12/building-nanowires-that-conduct-better-as-they-get-thinner/"}
+      ]
+    },
+    {
+      "tipo": "notas",
+      "secao": "Nvidia",
+      "assunto": "Chips e política",
+      "tarja": "Congresso",
+      "titulo": "A Nvidia segue na berlinda",
+      "ilustracao": "predio",
+      "estilo": "lista",
+      "notas": [
+        {"rotulo": "Teter", "texto": "O advogado-chefe da Nvidia, Tim Teter, depôs por 9 horas na quarta (2). Deputados dizem que a versão dele contradiz a de Jensen Huang, que não se lembrou de muita coisa.", "url": "https://www.theverge.com/policy/1049204/tim-teter-jensen-huang-congress-interview"},
+        {"rotulo": "Senado", "texto": "Huang deve dizer aos senadores na quinta (3) que a Nvidia não vendeu chips avançados de IA de caso pensado, segundo a CBS. Ele promete “ir até o fundo” do caso Megaspeed.", "url": "https://www.cbsnews.com/news/nvidia-ceo-jensen-huang-opening-statement-senate-banking-committee/"},
+        {"rotulo": "Megaspeed", "texto": "A DayOne cortou laços com a unidade malaia da Megaspeed, que entrou na lista de entidades dos EUA, segundo fontes da Bloomberg.", "url": "https://www.bloomberg.com/news/articles/2026-12-03/dayone-cuts-ties-with-megaspeed-unit-following-us-chip-curbs"}
+      ]
+    },
+    {
+      "tipo": "notas",
+      "secao": "Giro das Big Techs",
+      "assunto": "Notas",
+      "titulo": "Giro das Big Techs",
+      "estilo": "colunas",
+      "notas": [
+        {"rotulo": "Google", "texto": "Vai investir US$ 17 bilhões num novo campus de data centers em Columbia County, na Geórgia, segundo a própria empresa.", "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/columbia-county-georgia/"},
+        {"rotulo": "Claude", "texto": "A AWS vai oferecer o Claude dentro dos data centers dos clientes pela primeira vez, por meio do AI Factories, serviço gerenciado de infraestrutura de IA.", "url": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/"},
+        {"rotulo": "OpenAI", "texto": "Liberou o agente Dots para assinantes do ChatGPT Plus. O app de celular ganhou uma aba só para os dots.", "url": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/"},
+        {"rotulo": "Discovery Loop", "texto": "A startup de Jeff Dean levantou US$ 1,2 bilhão numa rodada semente. Ele não revelou os produtos, mas disse que a equipe construiu toda a infraestrutura com agentes.", "url": "https://techcrunch.com/2026/12/02/jeff-deans-new-startup-discovery-loop-raises-whopping-1-2b-seed/"},
+        {"rotulo": "Perplexity", "texto": "Flagrou um hacker autônomo de IA tentando roubar tokens. O ataque usou o Cairn, ferramenta aberta parecida com a Artex.", "url": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/"},
+        {"rotulo": "Salesforce", "texto": "Deixou de informar a receita recorrente do Agentforce no 3º trimestre. Em vez dela, relatou 7,2 bilhões de “unidades de trabalho agênticas”, contra 4 bilhões no 2º.", "url": "https://www.implicator.ai/salesforce-reports-q3-revenue-up-13-yoy-11-6b-vs-11-5b-est/"}
+      ]
+    },
+    {
+      "tipo": "cripto",
+      "titulo": "Bitcoin cai com o susto quântico",
+      "notas": [
+        {"rotulo": "Bitcoin", "texto": "Caiu abaixo de US$ 57 mil, com medo do efeito da computação quântica e de novas apostas em alta de 0,5 ponto nos juros dos EUA, diz a CoinDesk.", "url": "https://www.coindesk.com/markets/2026/12/03/bitcoin-falls-under-usd58-000-as-50-basis-point-fed-hike-talk-resurfaces"},
+        {"rotulo": "ETFs", "texto": "Os ETFs de bitcoin à vista somam 10 dias seguidos de saída de dinheiro, informa a CoinDesk.", "url": "https://www.coindesk.com/markets/2026/12/02/spot-bitcoin-etf-outflow-streak-hits-10-days-as-price-rebound-fades"}
+      ]
+    },
+    {
+      "tipo": "comunidade",
+      "titulo": "O que a turma anda escrevendo",
+      "vozes": [
+        {"nome": "edfreitas", "onde": "TabNews", "texto": "Testou 13 modelos de IA em pedidos de mudança de código (PRs) reais, para medir a qualidade da revisão feita por máquina.",
+         "links": [{"rotulo": "TabNews", "url": "https://www.tabnews.com.br/edfreitas/testamos-13-llms-em-prs-reais-para-avaliar-a-qualidade-do-code-review"}]},
+        {"nome": "kenimo49", "onde": "TabNews", "texto": "Montou um checklist de RAG empresarial, técnica que deixa a IA consultar documentos da empresa, com 2 camadas. Descobriu que a LGPD pede 7.",
+         "links": [{"rotulo": "TabNews", "url": "https://www.tabnews.com.br/kenimo49/fiz-o-checklist-do-rag-empresarial-achando-que-2-camadas-bastavam-a-lgpd-quer-7"}]},
+        {"nome": "JoaoPster", "onde": "TabNews", "texto": "Escreveu um texto com o título direto: a IA não transforma ninguém em desenvolvedor.",
+         "links": [{"rotulo": "TabNews", "url": "https://www.tabnews.com.br/JoaoPster/a-ia-nao-transforma-ninguem-em-desenvolvedor"}]},
+        {"nome": "aureliowozhiak", "onde": "TabNews", "texto": "Criou o Trilha.tech, um mapa de estudos para quem trabalha ou quer trabalhar com tecnologia.",
+         "links": [{"rotulo": "TabNews", "url": "https://www.tabnews.com.br/aureliowozhiak/criei-o-trilha-tech-um-mapa-de-estudos-para-quem-trabalha-ou-quer-trabalhar-com-tecnologia"}]}
+      ]
+    },
+    {
+      "tipo": "contracapa",
+      "leituras": [
+        {"titulo": "A IA acabou de quebrar a matemática de 49 anos que protege a internet?", "onde": "Fireship · vídeo", "url": "https://www.youtube.com/watch?v=_uakNjlJ718"},
+        {"titulo": "WireGuard pós-quântico, WireGuard v2 e as descobertas de IA", "onde": "Lista do WireGuard · técnico", "url": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html"},
+        {"titulo": "Anthropic e OpenAI deveriam liberar seus modelos internos secretos", "onde": "Dwarkesh · opinião", "url": "https://www.dwarkesh.com/p/no-internal-external-gap"},
+        {"titulo": "Datasette Charts: o plugin que sugere gráficos sozinho", "onde": "Simon Willison · técnico", "url": "https://simonwillison.net/2026/Dec/2/datasette-charts/"}
+      ]
+    }
+  ],
+  "glossario": [
+    {"termo": "Pós-quântica", "categoria": "Segurança", "definicao": "Códigos de proteção feitos para resistir até a computadores quânticos, máquinas capazes de quebrar a criptografia de hoje."},
+    {"termo": "RSA", "categoria": "Segurança", "definicao": "Um dos cadeados matemáticos mais usados da internet, que protege conexões e assinaturas digitais."},
+    {"termo": "Curva elíptica", "categoria": "Segurança", "definicao": "Outro tipo de cadeado matemático, mais leve que o RSA, usado em apps, sites e carteiras de cripto."},
+    {"termo": "SynthID", "categoria": "IA", "definicao": "Marca d’água invisível da Google que identifica texto, imagem ou áudio gerado por IA."},
+    {"termo": "Lista de entidades", "categoria": "Política", "definicao": "Relação do governo dos EUA de empresas que não podem receber certos produtos americanos, como chips avançados."},
+    {"termo": "Overclock", "categoria": "Hardware", "definicao": "Fazer o processador rodar mais rápido que o padrão de fábrica, ao custo de mais calor."},
+    {"termo": "Chiplet", "categoria": "Hardware", "definicao": "Pedaço de chip que, combinado com outros no mesmo encapsulamento, forma um processador completo."},
+    {"termo": "RAG", "categoria": "IA", "definicao": "Técnica em que a IA consulta documentos externos antes de responder, em vez de depender só do que aprendeu."},
+    {"termo": "ETF", "categoria": "Cripto", "definicao": "Fundo negociado em bolsa. Os de bitcoin permitem investir no preço da moeda sem comprá-la diretamente."}
+  ]
+}
