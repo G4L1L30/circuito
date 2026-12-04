@@ -1,0 +1,97 @@
+{
+  "capa": {
+    "manchete": "Huang no Senado",
+    "subtitulo": "O chefe da Nvidia fala em “vazamentos” de chips para a China. O que ele disse.",
+    "elemento": {"numero": "14", "simbolo": "Si", "nome": "Silício", "detalhe": "28,085"},
+    "chamadas": [
+      {"rotulo": "Criptografia", "texto": "O boato de que a IA quebrou o RSA"},
+      {"rotulo": "Meta", "texto": "Agente Muse chega de graça ao Brasil"},
+      {"rotulo": "Hardware", "texto": "Driver aberto da Nvidia ganha 26% de banda"},
+      {"rotulo": "Cripto", "texto": "Bitcoin cai para US$ 51 mil"}
+    ]
+  },
+  "editorial": {
+    "titulo": "Chips em fuga e cadeados em dúvida",
+    "paragrafos": [
+      "Sexta de muita conversa e pouca prova. No Senado americano, o chefe da Nvidia explicou como chips de ponta foram parar na China. Na internet, um boato dizia que a IA tinha quebrado a criptografia, e não era bem assim. Vamos separar o que é fato do que é barulho."
+    ]
+  },
+  "paginas": [
+    {"tipo": "reportagem", "secao": "Segurança", "assunto": "Criptografia", "tarja": "Boato", "titulo": "O boato de que a IA quebrou o RSA", "ilustracao": "cofre",
+     "paragrafos": [
+      "Nos últimos dias, circulou que um laboratório de IA tinha quebrado o RSA, a criptografia mais usada da internet. Segundo a Tom’s Hardware, o artigo da Anthropic, de segunda (30), nem trata de RSA: só mostra ataques teóricos a dois padrões pós-quânticos, que ainda exigiriam um computador quântico gigante.",
+      "O boato cresceu com o clima do ano, de provas matemáticas feitas com ajuda de IA, e com comentários de especialistas e de Elon Musk. Segundo a CISA, as ameaças não são imediatas nem generalizadas."
+     ],
+     "quadro": {"titulo": "Pós-quântica, rapidinho", "texto": "É a criptografia desenhada para resistir a computadores quânticos. Big techs pedem a troca, mas sem pânico."},
+     "refs": [
+      {"rotulo": "Tom’s Hardware", "url": "https://www.tomshardware.com/tech-industry/cyber-security/anthropic-paper-leaves-rsa-encryption-intact-as-global-cybersecurity-panic-intensifies-november-30-study-addresses-theoretical-attacks-on-post-quantum-algorithms"},
+      {"rotulo": "The Verge", "url": "https://www.theverge.com/ai-artificial-intelligence/1049852/encryption-ai-cracked-rumors"},
+      {"rotulo": "TabNews", "url": "https://www.tabnews.com.br/semk/anthropic-quebrou-o-rsa-2048-o-que-realmente-aconteceu-e-por-que-a-internet-nao-vai-acabar-hoje"}
+     ]},
+
+    {"tipo": "materia", "secao": "Nvidia", "assunto": "Placas de vídeo", "titulo": "Huang vai ao Senado e fala em “vazamentos”",
+     "olho": "Durante cerca de três horas, o CEO da Nvidia foi cobrado por senadores dos dois partidos sobre chips de IA que acabaram na China. Ele diz que a cadeia de vendas é complexa demais.",
+     "ilustracao": "gpu", "legenda": "Huang diz que nenhuma empresa sozinha consegue barrar o contrabando de chips.",
+     "paragrafos": [
+      "O CEO da Nvidia, Jensen Huang, depôs na quinta (3) à Comissão Bancária do Senado dos EUA. Huang deixou o cargo em 12 de novembro e foi readmitido semanas depois pelo conselho. Os senadores quiseram saber como chips proibidos de ir à China chegaram lá.",
+      "Segundo a TechCrunch, Huang disse acreditar que a Nvidia nunca vendeu chips a clientes que achava que os desviariam. A senadora Elizabeth Warren o confrontou com falas anteriores sobre a Megaspeed, cliente que teria comprado US$ 4,6 bilhões em chips."
+     ],
+     "quadros": [
+      {"titulo": "O que a Nvidia mudou", "texto": "Segundo Huang, a empresa criou cargos de segurança e governança na diretoria. E agora exige que clientes de nuvem de fora dos EUA usem o Fleet Intelligence, programa aberto que rastreia GPUs depois da instalação."},
+      {"titulo": "E agora?", "texto": "Segundo a Bloomberg, o Congresso americano se aproxima de regras mais duras para vender chips de IA à China. Ainda não está decidido."}
+     ],
+     "refs": [
+      {"rotulo": "TechCrunch", "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling/"},
+      {"rotulo": "The Verge", "url": "https://www.theverge.com/tech/1049951/jensen-huang-congress-testimony-biggest-moments"},
+      {"rotulo": "Bloomberg", "url": "https://www.bloomberg.com/news/articles/2026-12-04/congress-moves-closer-to-adopting-tougher-china-ai-chip-curbs"}
+     ]},
+
+    {"tipo": "notas", "secao": "Placas & Memórias", "assunto": "Hardware", "tarja": "Hardware", "titulo": "Chips, drivers e texturas", "ilustracao": "gpu", "estilo": "lista",
+     "notas": [
+      {"rotulo": "Nemotron 4 Super", "texto": "A Nvidia anunciou esse modelo de IA aberto, que gera tokens (pedaços de texto) até 5 vezes mais rápido, diz a empresa. Chega em 2027.", "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/nvidia-debuts-new-ai-models-at-gtc-washington-including-nemotron-4-super-and-jev-like-decision-model-own-your-own-intelligence-company-says-in-the-wake-of-heightened-export-controls"},
+      {"rotulo": "Driver aberto", "texto": "Novo driver Linux aberto da Nvidia libera 26% mais banda de VRAM, a memória da placa, em placas Tesla V100.", "url": "https://www.tomshardware.com/pc-components/gpus/new-open-source-linux-nvidia-gpu-driver-unlocks-hidden-performance-and-features-26-percent-vram-bandwidth-boost-on-tesla-v100-cards-unlocks-sr-iov-vgpu-and-peer-to-peer-pcie-driver-written-in-rust"},
+      {"rotulo": "DirectStorage 1.4", "texto": "A Microsoft adicionou compressão Zstd e texturas até 50% menores em jogos de PC. Os estúdios precisam refazer os títulos.", "url": "https://www.tomshardware.com/video-games/pc-gaming/directstorage-1-4-brings-zstd-compression-and-up-to-50-percent-smaller-textures-to-pc-games-developers-must-rebuild-titles-and-some-gpus-still-fall-back-to-cpu-decompression"}
+     ]},
+
+    {"tipo": "notas", "secao": "Giro das Big Techs", "assunto": "Notas", "titulo": "Giro das Big Techs", "estilo": "colunas",
+     "notas": [
+      {"rotulo": "Meta", "texto": "O Muse, agente de IA que redige e-mails e acompanha preços, é grátis no Brasil, com apps e WhatsApp.", "url": "https://tecnoblog.net/noticias/meta-peita-chatgpt-e-libera-agente-24x7-de-graca-no-brasil/"},
+      {"rotulo": "OpenAI", "texto": "Fechou novembro com US$ 50 bilhões em receita anualizada, quase igual a dois meses antes, segundo o Wall Street Journal.", "url": "https://www.wsj.com/tech/ai/anthropic-ipo-openai-funding-a98add56"},
+      {"rotulo": "GPT", "texto": "Uma versão preliminar resolveu em horas um desafio do instituto britânico de segurança de IA, por cerca de US$ 50 em tokens.", "url": "https://tecnoblog.net/noticias/gpt-surpreende-pesquisadores-e-resolve-em-horas-desafio-criado-em-meses/"},
+      {"rotulo": "Anthropic", "texto": "Entra no índice Nasdaq 100 na segunda (21), antes da abertura do mercado, segundo a Bloomberg.", "url": "https://www.bloomberg.com/news/articles/2026-12-04/anthropic-to-join-nasdaq-100-at-annual-index-review"},
+      {"rotulo": "Google", "texto": "Lançou o MedGemma 2, seu modelo aberto mais avançado para saúde.", "url": "https://blog.google/innovation-and-ai/technology/health/medgemma-2/"},
+      {"rotulo": "PL das Big Techs", "texto": "A Câmara aprovou o projeto que dá mais poder ao Cade para regular plataformas. Falta o Senado.", "url": "https://tecnoblog.net/noticias/camara-aprova-pl-das-big-techs-para-fiscalizar-plataformas-digitais/"}
+     ]},
+
+    {"tipo": "cripto", "titulo": "Bitcoin recua com o medo quântico",
+     "notas": [
+      {"rotulo": "Queda", "texto": "O bitcoin caiu para cerca de US$ 51 mil depois do alerta dos EUA sobre criptografia, segundo a Livecoins.", "url": "https://livecoins.com.br/bitcoin-cai-para-us-51-000-apos-eua-publicar-alerta-sobre-criptografia/"},
+      {"rotulo": "Resposta", "texto": "Devs do Bitcoin Core prometem propostas contra a ameaça quântica até o fim de janeiro de 2027, segundo a CoinDesk.", "url": "https://www.coindesk.com/markets/2026/12/03/bitcoin-core-developers-promise-quantum-fix-proposals-by-end-january-2027"}
+     ]},
+
+    {"tipo": "comunidade", "titulo": "O que a turma anda escrevendo",
+     "vozes": [
+      {"nome": "Fabio Akita", "onde": "blog", "texto": "Escreveu sobre o ARTEX, ferramenta para checar a segurança de aplicativos web, depois do alerta da CISA sobre agentes autônomos de ataque.",
+       "links": [{"rotulo": "akitaonrails.com", "url": "https://www.akitaonrails.com/2026/12/03/checando-seguranca-de-seus-web-apps-com-artex/"}]},
+      {"nome": "Fabio Akita", "onde": "blog", "texto": "Testou o WSM, projeto aberto que roda apps de macOS em janelas individuais no Windows, de forma parecida com o WSLg do Linux.",
+       "links": [{"rotulo": "akitaonrails.com", "url": "https://www.akitaonrails.com/2026/12/03/rodando-apps-de-macos-em-windows-e-linux/"}]},
+      {"nome": "Attekita Dev", "onde": "YouTube", "texto": "Em vídeo novo, pergunta: programar com IA está te deixando mais cansado?",
+       "links": [{"rotulo": "YouTube", "url": "https://www.youtube.com/watch?v=81L4Ht1IBnY"}]}
+     ]},
+
+    {"tipo": "contracapa",
+     "leituras": [
+      {"titulo": "Quão atrás estão os modelos de pesos abertos?", "onde": "Sebastian Raschka · técnico", "url": "https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html"},
+      {"titulo": "Os boatos do apocalipse da criptografia por IA não param", "onde": "The Verge · geral", "url": "https://www.theverge.com/ai-artificial-intelligence/1049852/encryption-ai-cracked-rumors"},
+      {"titulo": "Troca de chaves pós-quântica no Tailscale v1.106", "onde": "Tailscale · técnico", "url": "https://tailscale.com/blog/pqc-key-exchange"}
+     ]}
+  ],
+  "glossario": [
+    {"termo": "RSA", "categoria": "Segurança", "definicao": "Método de criptografia muito usado na internet, que se apoia na dificuldade de fatorar números enormes."},
+    {"termo": "Pós-quântica", "categoria": "Segurança", "definicao": "Criptografia pensada para resistir até a computadores quânticos."},
+    {"termo": "VRAM", "categoria": "Hardware", "definicao": "A memória da placa de vídeo, usada para jogos e IA."},
+    {"termo": "Token", "categoria": "IA", "definicao": "Pedaço de texto, como uma sílaba ou palavra curta, que o modelo lê e escreve."},
+    {"termo": "Modelo aberto", "categoria": "IA", "definicao": "Modelo cujos pesos são públicos, e qualquer pessoa pode baixar e rodar."},
+    {"termo": "Receita anualizada", "categoria": "Mercado", "definicao": "Quanto a empresa faturaria em um ano se mantivesse o ritmo de um mês."}
+  ]
+}
