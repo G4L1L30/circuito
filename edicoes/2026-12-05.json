@@ -1,0 +1,294 @@
+{
+ "capa": {
+  "manchete": "Nvidia culpa a diretoria",
+  "subtitulo": "Documento enviado à SEC admite falha de gestão e revê remessas de chips a Taiwan.",
+  "elemento": {
+   "numero": "14",
+   "simbolo": "Si",
+   "nome": "Silício",
+   "detalhe": "28,085"
+  },
+  "chamadas": [
+   {
+    "rotulo": "Segurança",
+    "texto": "Chrome vai barrar certificados P-256 em março"
+   },
+   {
+    "rotulo": "OpenAI",
+    "texto": "Receita anual parada em US$ 50 bilhões"
+   },
+   {
+    "rotulo": "Hardware",
+    "texto": "TSMC põe mais US$ 100 bi no Arizona"
+   },
+   {
+    "rotulo": "Cripto",
+    "texto": "Bitcoin cai para US$ 45 mil"
+   }
+  ]
+ },
+ "editorial": {
+  "titulo": "Sábado de ressaca nos chips",
+  "paragrafos": [
+   "A semana da Nvidia terminou com confissão por escrito: a própria empresa diz que a diretoria falhou. Enquanto isso, o Bitcoin despenca e a Google prepara uma mudança grande na segurança da web. Vamos às notas, com café e sem pressa."
+  ]
+ },
+ "paginas": [
+  {
+   "tipo": "reportagem",
+   "secao": "Bastidores",
+   "assunto": "Segurança",
+   "tarja": "Cadeado em xeque",
+   "titulo": "O Chrome vai desconfiar de um cadeado popular",
+   "ilustracao": "lupa",
+   "paragrafos": [
+    "A Google vai parar de confiar, em 15 de março de 2027, em autoridades de certificação que usam chaves ECDSA P-256. Sites com esse cadeado vão mostrar aviso de tela cheia no Chrome. Segundo a Ars Technica, 27,5% dos certificados novos emitidos em novembro eram assinados assim.",
+    "O risco real ainda é nebuloso. Bruce Schneier escreveu que uma fonte confiável lhe disse que o P-256 estaria quebrado, mas ninguém mostrou um ataque pronto."
+   ],
+   "quadro": {
+    "titulo": "Autoridade de certificação?",
+    "texto": "É a entidade que assina o cadeado dos sites e garante que você está no endereço certo."
+   },
+   "refs": [
+    {
+     "rotulo": "Ars Technica",
+     "url": "https://arstechnica.com/security/2026/12/chrome-will-stop-trusting-popular-https-certificates-in-march/"
+    },
+    {
+     "rotulo": "Schneier",
+     "url": "https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html"
+    }
+   ]
+  },
+  {
+   "tipo": "materia",
+   "secao": "Nvidia",
+   "assunto": "Big Techs",
+   "titulo": "Nvidia diz que faltou exemplo lá de cima",
+   "olho": "Ao explicar por que atrasou o balanço, a Nvidia citou falhas de controle e disse que a alta gestão não deu o tom certo. A empresa revê remessas a Taiwan.",
+   "ilustracao": "predio",
+   "legenda": "Nvidia: balanço atrasado e investigação interna.",
+   "paragrafos": [
+    "Na sexta (4), a Nvidia perdeu o prazo do relatório trimestral (10-Q) e pediu mais tempo à SEC, a comissão que fiscaliza empresas na bolsa dos EUA. O aviso foi direto: a diretoria falhou em dar o exemplo, o que a empresa chama de “tone at the top”.",
+    "O conselho investiga o relacionamento de Jensen Huang, presidente-executivo, com alguém que foi executivo da Megaspeed, cliente de Singapura suspeito de enviar chips à China. Huang reconheceu o caso, renunciou em novembro e foi reconduzido. A Nvidia admite “fraquezas materiais” nos controles financeiros, sem erro nos balanços já publicados.",
+    "A empresa revê remessas a Taiwan e seus comunicados após as audiências. O novo prazo é quarta (9)."
+   ],
+   "quadros": [
+    {
+     "titulo": "O que é “fraqueza material”?",
+     "texto": "É uma falha nas salvaguardas contábeis grave o bastante para um erro importante passar sem ser notado a tempo."
+    },
+    {
+     "titulo": "Próximos capítulos",
+     "texto": "Segundo o TechCrunch, o secretário de Comércio, Howard Lutnick, depõe em 17 de dezembro."
+    }
+   ],
+   "refs": [
+    {
+     "rotulo": "TechCrunch · SEC",
+     "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/"
+    },
+    {
+     "rotulo": "TechCrunch · depoimento",
+     "url": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/"
+    },
+    {
+     "rotulo": "Bloomberg",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-05/nvidia-flags-taiwan-chip-shipments-in-us-compliance-review"
+    }
+   ]
+  },
+  {
+   "tipo": "notas",
+   "secao": "Placas & Memórias",
+   "assunto": "Hardware",
+   "tarja": "Hardware",
+   "titulo": "Fábricas, redes e coolers",
+   "ilustracao": "chip",
+   "estilo": "lista",
+   "notas": [
+    {
+     "rotulo": "TSMC",
+     "texto": "A fabricante taiwanesa anunciou mais US$ 100 bilhões no campus do Arizona, na cerimônia da quinta fábrica. Segundo a empresa, o total já chega a US$ 265 bilhões.",
+     "url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/"
+    },
+    {
+     "rotulo": "UALink",
+     "texto": "A Marvell abandonou os switches nativos de UALink, padrão aberto rival do NVLink. Segundo a empresa, clientes migraram para redes Ethernet.",
+     "url": "https://www.tomshardware.com/networking/ualink-adopters-drop-the-technology-as-marvell-cancels-native-ualink-switches-as-they-say-in-the-networking-business-ethernet-always-wins-says-ceo-during-earnings-call"
+    },
+    {
+     "rotulo": "Nova Lake",
+     "texto": "Os próximos processadores da Intel exigem placa-mãe nova, mas devem aceitar os coolers atuais do soquete LGA 1851.",
+     "url": "https://www.tomshardware.com/pc-components/cooling/intels-nova-lake-processors-will-not-require-new-cpu-cooler-chips-require-new-motherboard-but-existing-lga-1851-hardware-gets-compatibility-support"
+    }
+   ]
+  },
+  {
+   "tipo": "notas",
+   "secao": "Giro das Big Techs",
+   "assunto": "Notas",
+   "titulo": "Giro das Big Techs",
+   "estilo": "colunas",
+   "notas": [
+    {
+     "rotulo": "OpenAI",
+     "texto": "A receita anualizada ficou perto de US$ 50 bilhões no fim de novembro, quase igual à de dois meses antes, segundo o Wall Street Journal. O crescimento ficou abaixo do previsto.",
+     "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/"
+    },
+    {
+     "rotulo": "OpenAI · avaliadores",
+     "texto": "Um executivo da Apollo Research diz que a OpenAI restringe os avaliadores independentes que hospeda em seu laboratório.",
+     "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/"
+    },
+    {
+     "rotulo": "Google",
+     "texto": "A primeira beta do Android 18 saiu, e as atualizações passam a ser quinzenais, em vez de mensais, segundo o 9to5Google.",
+     "url": "https://9to5google.com/2026/12/04/android-18-beta-1-pixel/"
+    },
+    {
+     "rotulo": "Amazon",
+     "texto": "A SemiAnalysis detalha os chips do re:Invent 2026, como Trainium4 e Graviton5, enquanto a Amazon se prepara para vender chips a terceiros.",
+     "url": "https://newsletter.semianalysis.com/p/the-everything-store-now-sells-annapurna"
+    },
+    {
+     "rotulo": "Califórnia",
+     "texto": "Desde 2027, grandes empresas precisam passar o cliente a uma pessoa em até 15 minutos ou agendar uma ligação.",
+     "url": "https://arstechnica.com/tech-policy/2026/12/california-to-chatbot-weary-customers-starting-in-2027-you-can-demand-a-human-agent/"
+    },
+    {
+     "rotulo": "Chamberlain",
+     "texto": "A fabricante de portões de garagem inclui nos termos uma licença permanente sobre seus dados, que pode servir para treinar IA, diz o The Verge.",
+     "url": "https://www.theverge.com/tech/1050757/chamberlain-garage-door-smart-home-camera-tos-terms-service-train-ai-license"
+    }
+   ]
+  },
+  {
+   "tipo": "cripto",
+   "titulo": "Bitcoin furou os US$ 50 mil",
+   "notas": [
+    {
+     "rotulo": "Queda",
+     "texto": "O Bitcoin caiu abaixo de US$ 50 mil, menor nível desde fevereiro de 2024.",
+     "url": "https://livecoins.com.br/bitcoin-cai-abaixo-dos-us-50-000-sendo-negociado-em-seu-menor-preco-desde-fevereiro-de-2024/"
+    },
+    {
+     "rotulo": "Chamadas de margem",
+     "texto": "A Trump Media enviou US$ 25 milhões para cobrir uma chamada de margem (cobrança de garantia extra), segundo a Reuters.",
+     "url": "https://www.reuters.com/world/trump-media-transfers-25-million-cover-blockchaincom-margin-call-source-says-2026-12-04/"
+    },
+    {
+     "rotulo": "Ethereum",
+     "texto": "A rede priorizou a segurança contra computadores quânticos e adiou a peça central da atualização de 2027.",
+     "url": "https://www.coindesk.com/tech/2026/12/04/ethereum-puts-quantum-security-first-shelves-centerpiece-of-its-2027-upgrade"
+    }
+   ]
+  },
+  {
+   "tipo": "comunidade",
+   "titulo": "O que a turma anda escrevendo",
+   "vozes": [
+    {
+     "nome": "Fabio Akita",
+     "onde": "blog",
+     "texto": "Publicou mais um benchmark de modelos abertos para rodar em casa e aponta o Qwen 4 35B como o novo campeão.",
+     "links": [
+      {
+       "rotulo": "akitaonrails.com",
+       "url": "https://www.akitaonrails.com/2026/12/04/llm-open-source-benchmark-qwen-4-35b-o-novo-campeao/"
+      }
+     ]
+    },
+    {
+     "nome": "lkt226",
+     "onde": "TabNews",
+     "texto": "Contou como rodou 5 modelos de IA numa GPU L4, sem PyTorch, e reduziu o custo de R$ 55 para US$ 1,12 por hora.",
+     "links": [
+      {
+       "rotulo": "TabNews",
+       "url": "https://www.tabnews.com.br/lkt226/como-rodei-5-modelos-de-ia-na-mesma-gpu-l4-sem-pytorch-100-por-cento-onnx-llama-cpp-e-derrubei-o-custo-de-r-55-h-para-us-1-12-h"
+      }
+     ]
+    },
+    {
+     "nome": "Código Fonte TV",
+     "onde": "YouTube",
+     "texto": "Novo vídeo sobre a pressa em adotar criptografia pós-quântica.",
+     "links": [
+      {
+       "rotulo": "YouTube",
+       "url": "https://www.youtube.com/watch?v=fn9Ys2fDRJs"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "contracapa",
+   "leituras": [
+    {
+     "titulo": "Medindo capacidades de modelos para acompanhar a fronteira",
+     "onde": "Anthropic · pesquisa",
+     "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier"
+    },
+    {
+     "titulo": "A Amazon agora vende chips da Annapurna",
+     "onde": "SemiAnalysis · técnico",
+     "url": "https://newsletter.semianalysis.com/p/the-everything-store-now-sells-annapurna"
+    },
+    {
+     "titulo": "Como encontrar e trocar chaves SSH e PGP com P-256",
+     "onde": "Seth Larson · técnico",
+     "url": "https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys"
+    },
+    {
+     "titulo": "O espectro entre programar e “vibe coding”",
+     "onde": "Dmitry Frank · técnico",
+     "url": "https://dmitryfrank.com/articles/ai_for_coding_in_2026"
+    }
+   ]
+  }
+ ],
+ "glossario": [
+  {
+   "termo": "10-Q",
+   "categoria": "Finanças",
+   "definicao": "Relatório trimestral que empresas de capital aberto entregam à SEC, sem auditoria completa."
+  },
+  {
+   "termo": "SEC",
+   "categoria": "Finanças",
+   "definicao": "Comissão que fiscaliza empresas e mercado de ações nos Estados Unidos."
+  },
+  {
+   "termo": "P-256",
+   "categoria": "Segurança",
+   "definicao": "Curva de criptografia muito usada em certificados de sites e chaves de acesso."
+  },
+  {
+   "termo": "Certificado HTTPS",
+   "categoria": "Segurança",
+   "definicao": "O cadeado do navegador: prova que o site é quem diz ser e protege a conexão."
+  },
+  {
+   "termo": "UALink",
+   "categoria": "Hardware",
+   "definicao": "Padrão aberto para ligar muitos aceleradores de IA, criado como alternativa ao NVLink."
+  },
+  {
+   "termo": "NVLink",
+   "categoria": "Hardware",
+   "definicao": "Conexão proprietária da Nvidia para ligar GPUs entre si em alta velocidade."
+  },
+  {
+   "termo": "Chamada de margem",
+   "categoria": "Cripto",
+   "definicao": "Cobrança de garantia extra quando o ativo dado em empréstimo perde valor."
+  },
+  {
+   "termo": "Receita anualizada",
+   "categoria": "Finanças",
+   "definicao": "Receita recente multiplicada para projetar o que seria um ano inteiro."
+  }
+ ]
+}
