@@ -1,0 +1,326 @@
+{
+ "capa": {
+  "manchete": "Furos na criptografia",
+  "subtitulo": "Anthropic e OpenAI acharam fraquezas na criptografia da internet. Dizem que não há risco imediato.",
+  "elemento": {
+   "numero": "24",
+   "simbolo": "Cr",
+   "nome": "Cromo",
+   "detalhe": "51,996"
+  },
+  "chamadas": [
+   {
+    "rotulo": "Nvidia",
+    "texto": "Huang: “não me lembro” 138 vezes"
+   },
+   {
+    "rotulo": "Hardware",
+    "texto": "Micron sai da memória de celular"
+   },
+   {
+    "rotulo": "OpenAI",
+    "texto": "Brockman vira o número 2 da empresa"
+   },
+   {
+    "rotulo": "Cripto",
+    "texto": "Bitcoin sobe 10%, mas o medo segue extremo"
+   }
+  ]
+ },
+ "editorial": {
+  "titulo": "Segunda com criptografia em alerta",
+  "paragrafos": [
+   "Bem-vindo à segunda. A edição cobre o fim de semana inteiro: dois laboratórios de IA mexendo na criptografia, Jensen Huang sem lembrar de nada e um Bitcoin que respira depois da queda. Pegue o café, que o jargão a gente explica no caminho."
+  ]
+ },
+ "paginas": [
+  {
+   "tipo": "reportagem",
+   "secao": "Bastidores",
+   "assunto": "Big Techs",
+   "tarja": "Caso de Congresso",
+   "titulo": "Huang não se lembra de quase nada",
+   "ilustracao": "lupa",
+   "paragrafos": [
+    "Jensen Huang disse “não me lembro” 138 vezes e “não sei” 122 em depoimento fechado à Câmara dos EUA, segundo o comitê. Os presidentes da comissão falaram em “cegueira deliberada” sobre segurança nacional. Huang admitiu o relacionamento com uma ex-executiva da Megaspeed, mas disse nunca ter achado que ela fosse espiã.",
+    "No domingo (6), o procurador-geral Todd Blanche disse não ter evidência de crime da Nvidia. A senadora Elizabeth Warren sugeriu que Huang mentiu ao Congresso."
+   ],
+   "quadro": {
+    "titulo": "Quem é a Megaspeed?",
+    "texto": "Empresa de Singapura que acessa chips da Nvidia como parceira de nuvem. Huang diz que houve triagem padrão de clientes."
+   },
+   "refs": [
+    {
+     "rotulo": "TechCrunch · depoimento",
+     "url": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/"
+    },
+    {
+     "rotulo": "TechCrunch · Blanche",
+     "url": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/"
+    }
+   ]
+  },
+  {
+   "tipo": "materia",
+   "secao": "Anthropic · OpenAI",
+   "assunto": "Inteligência artificial",
+   "titulo": "Anthropic e OpenAI acharam furos na criptografia",
+   "olho": "Ao testar modelos ainda inéditos, pesquisadores das duas empresas acharam fraquezas em parte da criptografia da internet. Elas dizem que não há ameaça imediata e antecipam a troca dos próprios sistemas.",
+   "ilustracao": "cofre",
+   "legenda": "A criptografia é o cofre de quase tudo na rede.",
+   "paragrafos": [
+    "No sábado (5), Anthropic e OpenAI publicaram um comunicado conjunto: ao testar modelos ainda não lançados, pesquisadores das duas empresas, separadamente, acharam fraquezas em parte da criptografia que protege a internet. Segundo elas, as falhas estão na matemática e sempre existiram.",
+    "As empresas dizem que os achados não afetam os padrões pós-quânticos do NIST e não são ameaça imediata ao público. Elas avisaram o governo americano, que citou as descobertas na quarta (2), e afirmam que vão migrar os próprios sistemas para a nova criptografia no primeiro semestre de 2027. Os métodos não serão divulgados."
+   ],
+   "quadros": [
+    {
+     "titulo": "Pós-quântica?",
+     "texto": "É a criptografia nova, baseada em outra matemática e pensada para resistir a computadores quânticos. As fraquezas achadas não a atingem, segundo as empresas."
+    },
+    {
+     "titulo": "Efeito no mercado",
+     "texto": "Segundo o TechCrunch, a especulação sobre o que estaria vulnerável coincidiu com uma venda geral de Bitcoin e outras moedas."
+    }
+   ],
+   "refs": [
+    {
+     "rotulo": "Anthropic · comunicado",
+     "url": "https://www.anthropic.com/news/joint-statement-cryptography"
+    },
+    {
+     "rotulo": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/"
+    }
+   ]
+  },
+  {
+   "tipo": "perdeu",
+   "titulo": "Se você perdeu no sábado",
+   "itens": [
+    {
+     "rotulo": "Capa",
+     "texto": "A Nvidia admitiu em documento à SEC que a diretoria falhou em dar o exemplo e revê remessas de chips a Taiwan.",
+     "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/"
+    },
+    {
+     "rotulo": "Segurança",
+     "texto": "O Chrome vai deixar de confiar em autoridades com chaves P-256 em 15 de março de 2027.",
+     "url": "https://arstechnica.com/security/2026/12/chrome-will-stop-trusting-popular-https-certificates-in-march/"
+    },
+    {
+     "rotulo": "OpenAI",
+     "texto": "A receita anualizada ficou perto de US$ 50 bilhões, quase igual à de dois meses antes, segundo o Wall Street Journal.",
+     "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/"
+    },
+    {
+     "rotulo": "Hardware",
+     "texto": "A TSMC anunciou mais US$ 100 bilhões no campus do Arizona, segundo a empresa.",
+     "url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/"
+    }
+   ]
+  },
+  {
+   "tipo": "notas",
+   "secao": "Placas & Memórias",
+   "assunto": "Hardware",
+   "tarja": "Hardware",
+   "titulo": "Memória, chips e contrabando",
+   "ilustracao": "memoria",
+   "estilo": "lista",
+   "notas": [
+    {
+     "rotulo": "Micron",
+     "texto": "O CEO disse que a empresa está “praticamente fora” da memória NAND para celulares e foca em SSDs de data center.",
+     "url": "https://www.tomshardware.com/pc-components/ssds/micron-exits-mobile-nand-after-dropping-its-crucial-retail-business-ceo-shifts-3d-nand-output-to-high-margin-data-center-ssds-keeps-lpddr5x-and-lpddr6"
+    },
+    {
+     "rotulo": "Intel",
+     "texto": "A Intel confirmou uma falha de hyper-threading em várias gerações de CPUs, segundo o TechPowerUp.",
+     "url": "https://www.techpowerup.com/355512/intel-confirms-hyper-threading-flaw-across-multiple-cpu-generations-no-fix-planned"
+    },
+    {
+     "rotulo": "Nvidia no Windows",
+     "texto": "O driver aberto da Nvidia, do Linux, ganha uma versão para Windows focada em jogos.",
+     "url": "https://www.tomshardware.com/pc-components/gpu-drivers/windows-is-getting-the-open-source-nvidia-gpu-driver-that-unlocks-huge-performance-gains-and-locked-features-in-linux-targets-desktop-and-gaming-use-while-unlocking-software-limitations"
+    },
+    {
+     "rotulo": "Rússia",
+     "texto": "Ao menos 300 empresas enviaram US$ 108 milhões em chips da Nvidia à Rússia, apesar das sanções, diz a emissora Yle.",
+     "url": "https://www.tomshardware.com/tech-industry/policy/at-least-300-companies-routed-usd108-million-in-nvidia-gpus-to-russia-despite-sanctions-chips-later-found-in-ai-drones-and-cruise-missiles-jetson-chips-discovered-in-wreckage"
+    }
+   ]
+  },
+  {
+   "tipo": "notas",
+   "secao": "Giro das Big Techs",
+   "assunto": "Notas",
+   "titulo": "Giro das Big Techs",
+   "estilo": "colunas",
+   "notas": [
+    {
+     "rotulo": "OpenAI",
+     "texto": "Greg Brockman virou o número dois de fato da empresa e supervisiona mais da metade dela, segundo o Financial Times.",
+     "url": "https://www.ft.com/content/e75dabaf-1e94-41b7-8d85-8e10d5e69cf8"
+    },
+    {
+     "rotulo": "Anthropic",
+     "texto": "Dario Amodei defendeu a pressão da empresa por regulação de IA e rejeitou a ideia de que ela aceitou uma lei “diluída”, a SB 53.",
+     "url": "https://x.com/darioamodei"
+    },
+    {
+     "rotulo": "xAI",
+     "texto": "Um gasoduto que alimenta o data center Colossus 2 liberou 219 toneladas de gás natural em 20 minutos, numa ventilação de emergência.",
+     "url": "https://www.tomshardware.com/tech-industry/data-centers/pipeline-feeding-xais-colossus-2-data-center-vents-219-tons-of-natural-gas-to-the-atmosphere-loss-of-air-pressure-in-safety-systems-triggered-emergency-discharge"
+    },
+    {
+     "rotulo": "Apple",
+     "texto": "Segundo a Bloomberg, a Apple pode criar uma App Store para agentes de IA, ligada ao novo Siri.",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store"
+    },
+    {
+     "rotulo": "YouTube",
+     "texto": "A plataforma vai cortar faixas “totalmente IA” dos pagamentos da assinatura, mas sem removê-las.",
+     "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/"
+    },
+    {
+     "rotulo": "Anything",
+     "texto": "A startup de “vibe coding” fechou seu app de criação, um ano após valer US$ 100 milhões, e indica a Replit aos clientes.",
+     "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/"
+    }
+   ]
+  },
+  {
+   "tipo": "cripto",
+   "titulo": "Bitcoin rebate, mas o medo segue",
+   "notas": [
+    {
+     "rotulo": "Liquidação",
+     "texto": "O mercado teve a quarta maior liquidação da história: US$ 4,4 bilhões.",
+     "url": "https://livecoins.com.br/mercado-de-criptomoedas-registra-a-quarta-maior-liquidacao-da-historia-com-us-44-bilhoes-liquidados/"
+    },
+    {
+     "rotulo": "Pós-quântica",
+     "texto": "Binance e OKX prometeram US$ 10 milhões cada para segurança pós-quântica.",
+     "url": "https://livecoins.com.br/binance-anuncia-investimento-de-us10-milhoes-para-avancar-a-seguranca-pos-quantica-na-industria-blockchain/"
+    }
+   ]
+  },
+  {
+   "tipo": "comunidade",
+   "titulo": "O que a turma anda escrevendo",
+   "vozes": [
+    {
+     "nome": "katiabelokon",
+     "onde": "TabNews",
+     "texto": "Contou que seu verificador de SPF reclamava do registro SPF do próprio Google.",
+     "links": [
+      {
+       "rotulo": "TabNews",
+       "url": "https://www.tabnews.com.br/katiabelokon/meu-verificador-de-spf-reclamava-do-registro-spf-do-proprio-google"
+      }
+     ]
+    },
+    {
+     "nome": "Tomaz",
+     "onde": "TabNews",
+     "texto": "Escreveu sobre por onde começar a migração para a criptografia pós-quântica.",
+     "links": [
+      {
+       "rotulo": "TabNews",
+       "url": "https://www.tabnews.com.br/Tomaz/o-relogio-do-dado-por-onde-comecar-a-migracao-pos-quantica"
+      }
+     ]
+    },
+    {
+     "nome": "diogocostadev",
+     "onde": "TabNews",
+     "texto": "Relatou o que migrou do .NET 8, que saiu de suporte, para o .NET 10 e o que quebrou.",
+     "links": [
+      {
+       "rotulo": "TabNews",
+       "url": "https://www.tabnews.com.br/diogocostadev/o-net-8-saiu-de-suporte-o-que-eu-migrei-para-o-net-10-e-o-que-quebrou"
+      }
+     ]
+    },
+    {
+     "nome": "Tecnoblog",
+     "onde": "site",
+     "texto": "A Anatel vai ter um velocímetro oficial de banda larga, que servirá de evidência para contestar as operadoras.",
+     "links": [
+      {
+       "rotulo": "Tecnoblog",
+       "url": "https://tecnoblog.net/noticias/sua-banda-larga-esta-lenta-brasil-tera-velocimetro-oficial/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "contracapa",
+   "leituras": [
+    {
+     "titulo": "Os “cheiros” de interface em apps com LLM e como evitá-los",
+     "onde": "Simon Willison · técnico",
+     "url": "https://simonwillison.net/2026/Dec/7/llm-ui-smells/"
+    },
+    {
+     "titulo": "A lição amarga da memória de agentes",
+     "onde": "Hatchery · técnico",
+     "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory"
+    },
+    {
+     "titulo": "Quanto tempo leva para quebrar uma curva elíptica?",
+     "onde": "ecdlp.live · técnico",
+     "url": "https://ecdlp.live/"
+    },
+    {
+     "titulo": "32 dos 100 problemas de matemática mais estudados caíram desde maio",
+     "onde": "Defenses in Depth · análise",
+     "url": "https://defensesindepth.bio/quantifying-the-mathocalypse/"
+    }
+   ]
+  }
+ ],
+ "glossario": [
+  {
+   "termo": "Pós-quântica",
+   "categoria": "Segurança",
+   "definicao": "Embaralhamento de dados baseado em matemática pensada para resistir a computadores quânticos."
+  },
+  {
+   "termo": "NIST",
+   "categoria": "Segurança",
+   "definicao": "Instituto americano de padrões, que define normas de criptografia usadas no mundo todo."
+  },
+  {
+   "termo": "NAND",
+   "categoria": "Hardware",
+   "definicao": "Tipo de memória flash que guarda dados em SSDs e celulares, mesmo sem energia."
+  },
+  {
+   "termo": "LPDDR",
+   "categoria": "Hardware",
+   "definicao": "Memória RAM de baixo consumo, usada em celulares e notebooks finos."
+  },
+  {
+   "termo": "Hyper-threading",
+   "categoria": "Hardware",
+   "definicao": "Recurso da Intel que faz cada núcleo do processador cuidar de duas tarefas ao mesmo tempo."
+  },
+  {
+   "termo": "SB 53",
+   "categoria": "Regulação",
+   "definicao": "Lei da Califórnia sobre segurança de IA de ponta, citada por Dario Amodei."
+  },
+  {
+   "termo": "Liquidação",
+   "categoria": "Cripto",
+   "definicao": "Fechamento forçado de apostas alavancadas quando o preço anda contra o investidor."
+  },
+  {
+   "termo": "Data center",
+   "categoria": "Infraestrutura",
+   "definicao": "Prédio cheio de servidores que roda sites, nuvem e modelos de IA."
+  }
+ ]
+}

@@ -1,0 +1,14 @@
+{
+  "execucao_id": "20261207T061107-302de4e0",
+  "execucao": "2026-12-07T06:11:14-03:00",
+  "robo": "circuito_diario",
+  "fonte": "tomshardware",
+  "nome": "Tom's Hardware",
+  "tipo": "rss",
+  "url": "https://www.tomshardware.com/feeds/all",
+  "status": "ok",
+  "itens_lidos": 25,
+  "itens_na_janela": 21,
+  "erro": null,
+  "duracao_ms": 855
+}
