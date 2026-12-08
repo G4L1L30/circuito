@@ -1,0 +1,86 @@
+{
+  "capa": {
+    "manchete": "Claude e as conjecturas",
+    "subtitulo": "Pesquisador da Anthropic diz ter provado problemas famosos da matemática com ajuda da IA.",
+    "elemento": {"numero": "01", "simbolo": "Qed", "nome": "Prova", "detalhe": "abc"},
+    "chamadas": [
+      {"rotulo": "Nvidia", "texto": "O acordo secreto com Pequim"},
+      {"rotulo": "Hardware", "texto": "TSMC: não sobra wafer"},
+      {"rotulo": "Big Techs", "texto": "Tesla e SpaceX desistem da fusão"},
+      {"rotulo": "Cripto", "texto": "Bitcoin a US$ 47,7 mil, medo extremo"}
+    ]
+  },
+  "editorial": {
+    "titulo": "Terça de provas e acordos secretos",
+    "paragrafos": ["Bom dia! Hoje tem um pesquisador da Anthropic dizendo que o Claude ajudou a provar conjecturas famosas, um acordo escondido entre a Nvidia e Pequim, e Tesla e SpaceX desistindo de casar. Pegue o café, que o jargão a gente explica no caminho."]
+  },
+  "paginas": [
+    {"tipo": "reportagem", "secao": "Bastidores", "assunto": "Big Techs", "tarja": "Caso de Congresso",
+     "titulo": "O acordo não público da Nvidia com Pequim", "ilustracao": "lupa",
+     "paragrafos": ["Em 2019, a Nvidia quis comprar a Mellanox, empresa de redes ultrarrápidas para servidores de GPU, por US$ 6,9 bilhões. Segundo o TechCrunch, reguladores chineses só aprovaram com cláusulas não públicas que garantiam acesso chinês à tecnologia.", "Em 2024, a DeepSeek descreveu como usou essas redes para compensar a lentidão dos chips H800 ao treinar o V3. A Nvidia não respondeu ao TechCrunch."],
+     "quadro": {"titulo": "O que é InfiniBand?", "texto": "Padrão de rede ultrarrápida que conecta GPUs entre servidores. A DeepSeek usou placas de 400G por nó para compensar o gargalo."},
+     "refs": [{"rotulo": "TechCrunch", "url": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/"}]},
+
+    {"tipo": "materia", "secao": "Anthropic", "assunto": "Inteligência artificial",
+     "titulo": "Pesquisador diz ter provado conjecturas com o Claude",
+     "olho": "Um pesquisador da Anthropic afirma que, com ajuda pesada do Claude, obteve provas de problemas famosos da matemática. Por ora, é uma alegação publicada no X, sem revisão externa.",
+     "ilustracao": "robo", "legenda": "Provas de IA ainda precisam passar pelo crivo dos matemáticos.",
+     "paragrafos": ["Levent Alpöge, da Anthropic, publicou no X que ele e um colega, ainda não identificado, obtiveram “usando muito” o Claude provas para uma lista de conjecturas da teoria dos números. Entre elas: abc, Roth efetivo, Mordell efetivo e Vojta.",
+                    "A postagem bombou no Hacker News, com 243 pontos e 139 comentários. Nos links desta edição não há checagem independente nem posição da Anthropic. Provas assim precisam ser conferidas por outros matemáticos. Se resistirem, será um exemplo forte de IA na pesquisa de ponta. Por ora, trate como alegação."],
+     "quadros": [
+       {"titulo": "O que é conjectura?", "texto": "Afirmação matemática que se acredita verdadeira, mas ainda sem prova aceita pela comunidade."},
+       {"titulo": "Matemática e segredos", "texto": "Segundo a Bloomberg, autoridades americanas pediram que OpenAI e Anthropic passem pelo governo descobertas matemáticas de IA que possam afetar a criptografia."}
+     ],
+     "refs": [{"rotulo": "Postagem no X", "url": "https://x.com/__alpoge__"}, {"rotulo": "Bloomberg", "url": "https://www.bloomberg.com/news/features/2026-12-08/ai-quantum-computing-discoveries-presents-threats-to-world-s-secrets"}]},
+
+    {"tipo": "notas", "secao": "Placas & Memórias", "assunto": "Hardware", "tarja": "Hardware",
+     "titulo": "Falta chip, sobra aperto", "ilustracao": "chip", "estilo": "lista",
+     "notas": [
+       {"rotulo": "TSMC", "texto": "C.C. Wei disse a clientes e a CEOs de fabricantes de máquinas que não há wafer sobrando. A causa seria a falta de ferramentas de fábrica.", "url": "https://www.tomshardware.com/tech-industry/semiconductors/remember-his-face-tsmc-leader-puts-ceos-of-asml-lam-research-and-applied-materials-on-the-spot-for-global-compute-shortage-points-out-that-fab-chipmaking-tool-shortages-are-root-cause-of-maxed-out-wafer-supply"},
+       {"rotulo": "Docusign", "texto": "Sem conseguir servidores novos, levou 300 TB de contratos para a nuvem Azure, da Microsoft.", "url": "https://www.tomshardware.com/tech-industry/data-centers/docusign-forced-to-move-300-tb-of-data-to-the-cloud-due-to-hardware-shortages-contracting-data-moved-to-azure-as-server-demand-squeezes-enterprise"},
+       {"rotulo": "NAND na China", "texto": "Regra em rascunho exigiria licença para exportar tecnologia de memória 3D NAND, o que ameaça acordos de patentes da Samsung e da SK hynix.", "url": "https://www.tomshardware.com/tech-industry/semiconductors/chinas-draft-export-rule-threatens-samsung-and-sk-hynixs-reported-patent-licensing-deals-with-countrys-premier-flash-fab-exporting-3d-nand-wafer-bonding-tech-would-need-beijings-approval"}
+     ]},
+
+    {"tipo": "notas", "secao": "Giro das Big Techs", "assunto": "Notas", "titulo": "Giro das Big Techs",
+     "estilo": "colunas",
+     "notas": [
+       {"rotulo": "Tesla e SpaceX", "texto": "Cancelaram a fusão por discordar do valor da Tesla. A Tesla também dissolveu o comitê especial criado para cuidar do negócio.", "url": "https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/"},
+       {"rotulo": "NYT x SpaceXSI", "texto": "O New York Times processou a SpaceXSI, unidade de IA da SpaceX, por uso não autorizado de artigos para criar a IA que move o Grok.", "url": "https://www.nytimes.com/2026/12/08/business/media/spacex-ai-new-york-times.html?unlocked_article_code=1.WVE.18y3.J0d3qjQR3Ayj"},
+       {"rotulo": "Nvidia", "texto": "Segundo a Semafor, a equipe financeira espera concluir o balanço atrasado em 9 de dezembro, mas alguns conselheiros avaliam adiar de novo.", "url": "https://www.semafor.com/article/12/07/2026/nvidia-races-to-meet-earnings-report-deadline-as-directors-mull-further-delay"},
+       {"rotulo": "OpenAI", "texto": "Pediu o arquivamento dos processos do tiroteio escolar de Tumbler Ridge, negando responsabilidade. Dias antes, um juiz negou manter conversas do ChatGPT em sigilo.", "url": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/"},
+       {"rotulo": "DoorDash", "texto": "Vazamento expôs endereços de mais de 273 milhões de usuários. O Have I Been Pwned recebeu cópia dos dados roubados.", "url": "https://techcrunch.com/2026/12/07/doordash-data-breach-leaks-over-273m-users-addresses/"},
+       {"rotulo": "Amazon", "texto": "Confirmou testes, em Austin, de robôs de entrega que sobem escadas, da Rivr. Por enquanto, com um humano acompanhando.", "url": "https://www.geekwire.com/2026/amazon-confirms-its-testing-rolling-delivery-robots-that-climb-stairs-after-sightings-in-austin/"}
+     ]},
+
+    {"tipo": "cripto", "titulo": "Bitcoin cai, e o medo é extremo",
+     "notas": [
+       {"rotulo": "Pós-quântica", "texto": "Strategy, BlackRock, Coinbase e outras apoiam assinaturas pós-quânticas no Bitcoin.", "url": "https://livecoins.com.br/strategy-blackrock-coinbase-e-outras-gigantes-declaram-apoio-a-assinaturas-pos-quanticas-no-bitcoin/"},
+       {"rotulo": "Trump Media", "texto": "A queda do bitcoin disparou chamada de margem num empréstimo de US$ 450 milhões da empresa.", "url": "https://techcrunch.com/2026/12/07/the-plummeting-price-of-bitcoin-has-put-trump-media-in-a-difficult-spot/"}
+     ]},
+
+    {"tipo": "comunidade", "titulo": "O que a turma anda escrevendo",
+     "vozes": [
+       {"nome": "Fabio Akita", "onde": "blog", "texto": "Testou o Qwen4-35B-A3B no benchmark próprio: 99,9 de 100. Segundo ele, o modelo cabe inteiro nos 32 GB da RTX 5090 com llama.cpp.",
+        "links": [{"rotulo": "akitaonrails.com", "url": "https://www.akitaonrails.com/2026/12/07/tentando-usar-qwen-4-35bi-num-projeto-de-engenharia-reversa-com-rea/"}]},
+       {"nome": "Simon Willison", "onde": "blog", "texto": "Mostrou em vídeo o LLM, sua ferramenta de linha de comando: agora exibe os tokens de raciocínio dos modelos e integra com o Datasette.",
+        "links": [{"rotulo": "simonwillison.net", "url": "https://simonwillison.net/2026/Dec/7/llm/"}]}
+     ]},
+
+    {"tipo": "contracapa",
+     "leituras": [
+       {"titulo": "Como achar uma falha de execução remota no codec de vídeo do Zoom", "onde": "mrbruh.com · técnico", "url": "https://mrbruh.com/zoom/"},
+       {"titulo": "Falha de 21 anos no kernel do Linux permite driblar firewall com pacotes IPv6", "onde": "Orca Security · técnico", "url": "https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/"},
+       {"titulo": "Import AI 484: pesquisa de IA semiautônoma e o LLM de células do Google", "onde": "Import AI · newsletter", "url": "https://importai.substack.com/p/import-ai-484-semi-autonomous-ai"}
+     ]}
+  ],
+  "glossario": [
+    {"termo": "Wafer", "categoria": "Hardware", "definicao": "Disco fino de silício no qual os chips são fabricados."},
+    {"termo": "InfiniBand", "categoria": "Hardware", "definicao": "Padrão de rede de altíssima velocidade para ligar servidores com GPUs."},
+    {"termo": "GPU", "categoria": "Hardware", "definicao": "Placa de vídeo, hoje também usada para treinar e rodar IA."},
+    {"termo": "NAND 3D", "categoria": "Hardware", "definicao": "Tipo de memória flash empilhada em camadas, usada em SSDs."},
+    {"termo": "Conjectura", "categoria": "Ciência", "definicao": "Afirmação matemática que se crê verdadeira, mas ainda sem prova aceita."},
+    {"termo": "Chamada de margem", "categoria": "Finanças", "definicao": "Exigência de pagar ou repor garantia quando o ativo dado em garantia perde valor."},
+    {"termo": "Pós-quântica", "categoria": "Cripto", "definicao": "Criptografia pensada para resistir a computadores quânticos."},
+    {"termo": "Token", "categoria": "IA", "definicao": "Pedaço de texto que o modelo de IA lê e escreve, como uma sílaba ou palavra."}
+  ]
+}
