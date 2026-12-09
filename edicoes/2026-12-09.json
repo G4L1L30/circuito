@@ -1,0 +1,310 @@
+{
+ "capa": {
+  "manchete": "Nano Banana 3 chega",
+  "subtitulo": "O gerador de imagens da Google agora separa a foto em camadas, como num editor profissional.",
+  "elemento": {
+   "numero": "03",
+   "simbolo": "Nb",
+   "nome": "Banana",
+   "detalhe": "3 camadas"
+  },
+  "chamadas": [
+   {
+    "rotulo": "Nvidia",
+    "texto": "Três acusados de desviar chips para a China"
+   },
+   {
+    "rotulo": "Anthropic",
+    "texto": "Claude não ajuda mais a quebrar criptografia"
+   },
+   {
+    "rotulo": "Memória",
+    "texto": "Preços de DRAM e NAND começam a esfriar"
+   },
+   {
+    "rotulo": "Cripto",
+    "texto": "Bitcoin a US$ 48,4 mil, medo extremo"
+   }
+  ]
+ },
+ "editorial": {
+  "titulo": "Cinco minutos, um café e o mundo",
+  "paragrafos": [
+   "Hoje a Google mostra um gerador de imagens que trabalha em camadas, e a Justiça americana avança no caso dos chips da Nvidia desviados para a China.",
+   "Na memória, os preços dão sinais de cansaço. No cripto, o medo segue no máximo. Bom café e boa leitura."
+  ]
+ },
+ "paginas": [
+  {
+   "tipo": "reportagem",
+   "secao": "Bastidores",
+   "assunto": "Chips",
+   "tarja": "Caso de polícia",
+   "titulo": "A acusação que mira os chips da Nvidia",
+   "ilustracao": "chip",
+   "paragrafos": [
+    "Promotores de Nova York divulgaram uma nova acusação contra três homens, sob suspeita de desviar chips da Nvidia para a empresa Megaspeed, para uso na China.",
+    "Segundo a denúncia, eles compraram cerca de US$ 2,5 bilhões em servidores, incluindo GPUs B200 e H200, para revendê-los em violação às regras de exportação dos EUA. A Nvidia diz que coopera com as autoridades.",
+    "A denúncia não acusa ninguém da Nvidia nem da Megaspeed: só os intermediários."
+   ],
+   "quadro": {
+    "titulo": "Rota de fuga",
+    "texto": "Segundo a Tom's Hardware, com a Nvidia exigindo licença de exportação no Sudeste Asiático, contrabandistas estariam migrando para a Europa."
+   },
+   "refs": [
+    {
+     "rotulo": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/"
+    },
+    {
+     "rotulo": "The Verge",
+     "url": "https://www.theverge.com/tech/1052234/megaspeed-chip-diversion-indictment-us-doj"
+    },
+    {
+     "rotulo": "Tom's Hardware",
+     "url": "https://www.tomshardware.com/tech-industry/semiconductors/chinese-smugglers-turn-to-europe-as-nvidia-ends-shipments-to-southeast-asia-ai-gpu-shortage-in-china-threatening-to-slow-ai-development"
+    }
+   ]
+  },
+  {
+   "tipo": "materia",
+   "secao": "Google",
+   "assunto": "Inteligência artificial",
+   "titulo": "Google lança o Nano Banana 3, com camadas",
+   "olho": "O novo modelo de imagens da Google reconhece cada objeto da foto, separa tudo em camadas e deixa você mexer em um elemento sem estragar o resto.",
+   "ilustracao": "robo",
+   "legenda": "O Nano Banana 3 estreia no app Gemini.",
+   "paragrafos": [
+    "A Google lançou na terça (8) o Nano Banana 3, seu modelo mais novo para criar e editar imagens. Segundo a empresa, ele entende melhor o que há em cada foto e permite edições precisas, objeto por objeto.",
+    "O modelo gera fundo transparente, bom para adesivos e ícones. Segundo o TechCrunch, separa a imagem em camadas e exporta SVG (imagem vetorial, que não perde qualidade ao ampliar).",
+    "O Gemini ganhou editor novo, com galeria e estilos salvos: chame o seu com @nome. Segundo a Google, toda imagem leva a marca SynthID, que indica o que foi feito por IA."
+   ],
+   "quadros": [
+    {
+     "titulo": "Onde encontrar",
+     "tabela": {
+      "colunas": [
+       "Produto",
+       "Quem usa"
+      ],
+      "linhas": [
+       [
+        "App Gemini",
+        "Maiores de 18 anos"
+       ],
+       [
+        "Google Pics, Docs e Slides",
+        "Planos Pro e Ultra"
+       ],
+       [
+        "API (AI Studio)",
+        "Desenvolvedores"
+       ]
+      ]
+     }
+    },
+    {
+     "titulo": "E pra você?",
+     "texto": "Se você faz convite, panfleto ou post, o recurso de camadas evita refazer a imagem inteira por causa de um detalhe. Os limites de uso variam conforme o plano."
+    }
+   ],
+   "refs": [
+    {
+     "rotulo": "Blog da Google",
+     "url": "https://blog.google/innovation-and-ai/products/gemini-app/nano-banana-3-gemini-app/"
+    },
+    {
+     "rotulo": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/"
+    }
+   ]
+  },
+  {
+   "tipo": "notas",
+   "secao": "Placas & Memórias",
+   "assunto": "Hardware",
+   "tarja": "Hardware",
+   "titulo": "A memória começa a esfriar",
+   "ilustracao": "memoria",
+   "estilo": "lista",
+   "notas": [
+    {
+     "rotulo": "Supercírculo em xeque",
+     "texto": "Segundo análise da Bloomberg, os preços de contrato de DRAM e NAND desaceleram, estabilizam ou até caem, e os de NAND à vista caem há meses.",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-08/cracks-emerge-in-memory-supercycle-after-threats-to-ai-demand"
+    },
+    {
+     "rotulo": "Micron e o celular",
+     "texto": "A Micron vai deixar de fornecer memória NAND para celulares e priorizar SSDs para data centers de IA.",
+     "url": "https://tecnoblog.net/noticias/micron-abandona-chips-nand-de-celulares-para-focar-em-data-centers/"
+    },
+    {
+     "rotulo": "Carro mais caro",
+     "texto": "Segundo reportagem, os data centers de IA devem somar em média US$ 300 ao preço dos carros novos em 2027, por falta de chips.",
+     "url": "https://arstechnica.com/cars/2026/12/ai-fueled-chip-shortage-will-add-300-to-new-car-prices-by-2027-report-says/"
+    }
+   ]
+  },
+  {
+   "tipo": "notas",
+   "secao": "Giro das Big Techs",
+   "assunto": "Notas",
+   "titulo": "Giro das Big Techs",
+   "estilo": "colunas",
+   "notas": [
+    {
+     "rotulo": "Anthropic",
+     "texto": "A política de uso agora proíbe usar o Claude para criar métodos novos ou melhores de quebrar criptografia amplamente usada. A empresa citou avanços recentes de seus modelos em achar falhas.",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research"
+    },
+    {
+     "rotulo": "Microsoft",
+     "texto": "Brad Smith, presidente da empresa, disse em Washington que a humanidade perdeu o controle da IA e defendeu pressa do Congresso para legislar.",
+     "url": "https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety"
+    },
+    {
+     "rotulo": "NYT x SpaceXAI",
+     "texto": "O New York Times processou a SpaceXAI, acusando a empresa de treinar o Grok com seus textos protegidos por direitos autorais.",
+     "url": "https://techcrunch.com/2026/12/08/the-new-york-times-sues-spacexai-for-allegedly-training-grok-on-its-copyrighted-work/"
+    },
+    {
+     "rotulo": "Meta",
+     "texto": "A Meta abandonou os acordos de confidencialidade em obras de data centers de IA, o que deixa autoridades locais falarem do assunto com a população.",
+     "url": "https://www.tomshardware.com/tech-industry/data-centers/facebook-owner-meta-abandons-use-of-ndas-for-ai-data-center-building-tech-giant-joins-amazon-microsoft-as-secretive-projects-face-backlash-from-communities"
+    },
+    {
+     "rotulo": "Spotify",
+     "texto": "O Spotify demite cerca de 400 pessoas, 5% de sua força de trabalho. Outras 250 vagas podem cair no ano que vem.",
+     "url": "https://www.theverge.com/entertainment/1052696/spotify-layoffs-5-percent-global-workforce"
+    },
+    {
+     "rotulo": "Mottu",
+     "texto": "A Mottu, de aluguel de motos, virou unicórnio brasileiro: recebeu US$ 125 milhões em rodada liderada pela Uber, a US$ 1,2 bilhão de valor.",
+     "url": "https://techcrunch.com/2026/12/08/uber-backs-brazils-newest-unicorn-mottu-in-125m-deal/"
+    }
+   ]
+  },
+  {
+   "tipo": "cripto",
+   "titulo": "Bitcoin a US$ 48,4 mil, medo persiste",
+   "notas": [
+    {
+     "rotulo": "Trump Media",
+     "texto": "Segundo o Financial Times, a aposta de US$ 2,5 bi em bitcoin da empresa sofre com a queda e já teve chamadas de margem.",
+     "url": "https://www.ft.com/content/16d2bb74-57a5-4391-8149-ed98c8385c58"
+    },
+    {
+     "rotulo": "SEC",
+     "texto": "A SEC propôs regras para facilitar a custódia de criptomoedas por corretoras tradicionais.",
+     "url": "https://livecoins.com.br/sec-propoe-novas-regras-para-facilitar-custodia-de-bitcoin-e-outras-criptomoedas-por-corretoras-tradicionais/"
+    },
+    {
+     "rotulo": "Mineradora",
+     "texto": "Uma mineradora vai vender seus 2.991 bitcoins e migrar para IA.",
+     "url": "https://livecoins.com.br/mineradora-anuncia-a-venda-de-todos-os-seus-2-991-bitcoins-enquanto-migra-para-o-setor-de-ia/"
+    }
+   ]
+  },
+  {
+   "tipo": "comunidade",
+   "titulo": "O que a turma anda escrevendo",
+   "vozes": [
+    {
+     "nome": "Simon Willison",
+     "onde": "blog",
+     "texto": "Mostrou o Earshot, que transcreve voz no próprio navegador: um modelo de 933 MB foi reduzido a cerca de 290 MB e roda sem enviar áudio para a nuvem.",
+     "links": [
+      {
+       "rotulo": "simonwillison.net",
+       "url": "https://simonwillison.net/2026/Dec/8/earshot/"
+      }
+     ]
+    },
+    {
+     "nome": "diogocostadev",
+     "onde": "TabNews",
+     "texto": "Conta por que continua com servidor próprio: oito servidores por R$ 402 ao mês.",
+     "links": [
+      {
+       "rotulo": "TabNews",
+       "url": "https://www.tabnews.com.br/diogocostadev/8-servidores-por-r-402-por-mes-por-que-eu-continuo-com-servidor-proprio"
+      }
+     ]
+    },
+    {
+     "nome": "renatoximenes",
+     "onde": "TabNews",
+     "texto": "Criou uma ferramenta de código aberto que responde perguntas sobre documentos, com citação das fontes.",
+     "links": [
+      {
+       "rotulo": "TabNews",
+       "url": "https://www.tabnews.com.br/renatoximenes/criei-uma-ferramenta-open-source-para-responder-perguntas-sobre-documentos-com-citacoes"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "contracapa",
+   "leituras": [
+    {
+     "titulo": "Como o Claude Fable 5.2 achou um candidato a planeta-anão em dados públicos",
+     "onde": "Anthropic · pesquisa",
+     "url": "https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data"
+    },
+    {
+     "titulo": "Como a OpenAI usa o Codex para coordenar a resposta a falhas críticas",
+     "onde": "OpenAI · técnico",
+     "url": "https://openai.com/index/vulnerability-response-with-ai"
+    },
+    {
+     "titulo": "datasette 1.0a48: novo filtro de tabelas e tokens restritos",
+     "onde": "Simon Willison · técnico",
+     "url": "https://simonwillison.net/2026/Dec/9/datasette/"
+    }
+   ]
+  }
+ ],
+ "glossario": [
+  {
+   "termo": "GPU",
+   "categoria": "Hardware",
+   "definicao": "Chip gráfico, hoje muito usado para treinar e rodar IA."
+  },
+  {
+   "termo": "DRAM",
+   "categoria": "Hardware",
+   "definicao": "Memória de trabalho do computador: rápida, mas apaga ao desligar."
+  },
+  {
+   "termo": "NAND",
+   "categoria": "Hardware",
+   "definicao": "Memória flash que guarda dados em SSDs e celulares, mesmo sem energia."
+  },
+  {
+   "termo": "SVG",
+   "categoria": "Imagem",
+   "definicao": "Formato de imagem vetorial: pode ser ampliado sem perder qualidade."
+  },
+  {
+   "termo": "SynthID",
+   "categoria": "IA",
+   "definicao": "Marca d'água invisível da Google para identificar imagens feitas por IA."
+  },
+  {
+   "termo": "Criptografia",
+   "categoria": "Segurança",
+   "definicao": "Embaralhamento que protege dados e comunicações na internet."
+  },
+  {
+   "termo": "Controle de exportação",
+   "categoria": "Política",
+   "definicao": "Regras que limitam a venda de tecnologia sensível a certos países."
+  },
+  {
+   "termo": "Chamada de margem",
+   "categoria": "Cripto",
+   "definicao": "Exigência de mais garantias quando um investimento feito com empréstimo perde valor."
+  }
+ ]
+}

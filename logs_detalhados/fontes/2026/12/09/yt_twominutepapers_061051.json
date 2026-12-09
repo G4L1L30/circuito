@@ -1,0 +1,14 @@
+{
+  "execucao_id": "20261209T061033-d8c239ed",
+  "execucao": "2026-12-09T06:10:51-03:00",
+  "robo": "circuito_diario",
+  "fonte": "yt_twominutepapers",
+  "nome": "Two Minute Papers (YouTube)",
+  "tipo": "youtube",
+  "url": "https://www.youtube.com/@TwoMinutePapers/videos",
+  "status": "ok",
+  "itens_lidos": 3,
+  "itens_na_janela": 1,
+  "erro": null,
+  "duracao_ms": 818
+}
