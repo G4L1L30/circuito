@@ -1,0 +1,14 @@
+{
+  "execucao_id": "20261210T061042-a855e9d2",
+  "execucao": "2026-12-10T06:10:52-03:00",
+  "robo": "circuito_diario",
+  "fonte": "coindesk",
+  "nome": "CoinDesk",
+  "tipo": "rss",
+  "url": "https://www.coindesk.com/arc/outboundfeeds/rss/",
+  "status": "falha",
+  "itens_lidos": 0,
+  "itens_na_janela": 0,
+  "erro": "HTTPError: 429 Client Error: Too Many Requests for url: https://www.coindesk.com/arc/outboundfeeds/rss/",
+  "duracao_ms": 266
+}

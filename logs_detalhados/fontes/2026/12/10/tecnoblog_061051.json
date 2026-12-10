@@ -1,0 +1,14 @@
+{
+  "execucao_id": "20261210T061042-a855e9d2",
+  "execucao": "2026-12-10T06:10:51-03:00",
+  "robo": "circuito_diario",
+  "fonte": "tecnoblog",
+  "nome": "Tecnoblog",
+  "tipo": "rss",
+  "url": "https://tecnoblog.net/feed/",
+  "status": "ok",
+  "itens_lidos": 25,
+  "itens_na_janela": 21,
+  "erro": null,
+  "duracao_ms": 1040
+}

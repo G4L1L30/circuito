@@ -1,0 +1,305 @@
+{
+ "capa": {
+  "manchete": "Google dá rosto à IA",
+  "subtitulo": "Os Gemini Minis chegam ao Workspace como colegas de trabalho, com e-mail próprio.",
+  "elemento": {
+   "numero": "09",
+   "simbolo": "Mn",
+   "nome": "Minis",
+   "detalhe": "2 tipos"
+  },
+  "chamadas": [
+   {
+    "rotulo": "Nvidia",
+    "texto": "Balanço traz 11 alertas de risco"
+   },
+   {
+    "rotulo": "Memória",
+    "texto": "Preço da NAND cai 8% em novembro"
+   },
+   {
+    "rotulo": "Anthropic",
+    "texto": "Claude ganha página para achar artefatos"
+   },
+   {
+    "rotulo": "Cripto",
+    "texto": "Bitcoin a US$ 47,5 mil, medo extremo"
+   }
+  ]
+ },
+ "editorial": {
+  "titulo": "Cinco minutos, um café e o mundo",
+  "paragrafos": [
+   "Hoje a Google põe cara de bolinha colorida nos assistentes de IA do trabalho, e a Nvidia admite, em documento oficial, problemas que antes eram só risco.",
+   "Na memória, os preços seguem esfriando. No cripto, o medo continua no máximo. Bom café e boa leitura."
+  ]
+ },
+ "paginas": [
+  {
+   "tipo": "reportagem",
+   "secao": "Bastidores",
+   "assunto": "Chips",
+   "tarja": "Balanço",
+   "titulo": "Nvidia admite problemas que antes eram só risco",
+   "ilustracao": "chip",
+   "paragrafos": [
+    "A Nvidia entregou na quarta (9) seu relatório trimestral (10-Q), atrasado, à SEC, a CVM americana. Segundo o TechCrunch, ele traz 11 fatores de risco, contra três no anterior, e o tom mudou: de problemas possíveis para problemas já existentes.",
+    "A empresa repete que seus controles financeiros não devem mais ser usados como base, mas não refez nenhum balanço. Diz também que multas por exportação são razoavelmente possíveis e podem ser relevantes."
+   ],
+   "quadro": {
+    "titulo": "Salário de US$ 1",
+    "texto": "Em comunicado à SEC, a Nvidia disse que Jensen Huang, de volta ao cargo de CEO, receberá US$ 1 de salário até o ano fiscal de 2028."
+   },
+   "refs": [
+    {
+     "rotulo": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/"
+    },
+    {
+     "rotulo": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1/"
+    },
+    {
+     "rotulo": "Tom's Hardware",
+     "url": "https://www.tomshardware.com/tech-industry/policy/nvidia-admits-company-didnt-follow-policy-reporting-relationships-as-ajay-puri-marriage-to-supermicro-executive-scrutinized-company-has-delayed-its-quarterly-filing-over-material-weaknesses-in-its-internal-control-over-financial-reporting"
+    }
+   ]
+  },
+  {
+   "tipo": "materia",
+   "secao": "Google",
+   "assunto": "Inteligência artificial",
+   "titulo": "Google lança os Gemini Minis, assistentes fofinhos",
+   "olho": "Os Minis são subagentes do Gemini que cuidam de tarefas repetidas dentro do Workspace. Cada um tem e-mail e conta no Drive, como um colega de equipe.",
+   "ilustracao": "robo",
+   "legenda": "Os Minis chegam ao Workspace.",
+   "paragrafos": [
+    "A Google apresentou na quarta (9) os Gemini Minis, assistentes em forma de bolinha colorida que cuidam de tarefas no Workspace, o pacote de apps de trabalho dela. Segundo o TechCrunch, a ideia segue os Muse, da Meta, e os Dots, da OpenAI: dar rosto simpático ao software.",
+    "Cada mini ganha e-mail e conta no Google Drive próprios, para colaborar como um colega. Segundo a Google, o mini pessoal usa as suas credenciais, só acessa o que você liberar e interage apenas com você. Há também a versão de equipe.",
+    "Junto vem a orquestração multimodelo: você escolhe qual modelo de IA usar em cada tarefa ou ativa o modo automático, em que o Gemini decide."
+   ],
+   "quadros": [
+    {
+     "titulo": "Dois tipos de mini",
+     "tabela": {
+      "colunas": [
+       "Tipo",
+       "Atende"
+      ],
+      "linhas": [
+       [
+        "Pessoal",
+        "Só você"
+       ],
+       [
+        "Equipe",
+        "Várias pessoas"
+       ]
+      ]
+     }
+    },
+    {
+     "titulo": "Números da Google",
+     "texto": "Segundo Sundar Pichai, a empresa já vendeu mais de 100 milhões de assentos de IA para trabalho, e quase 90% das 100 maiores empresas da lista Fortune usam o Gemini."
+    }
+   ],
+   "refs": [
+    {
+     "rotulo": "Blog da Google",
+     "url": "https://blog.google/company-news/inside-google/message-ceo/gemini-agent-expansion/"
+    },
+    {
+     "rotulo": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/09/google-launches-gemini-minis-cute-assistants-like-dots-and-muse-meant-to-help-you-with-work/"
+    }
+   ]
+  },
+  {
+   "tipo": "notas",
+   "secao": "Placas & Memórias",
+   "assunto": "Hardware",
+   "tarja": "Hardware",
+   "titulo": "Memória esfria, SSD sente",
+   "ilustracao": "memoria",
+   "estilo": "lista",
+   "notas": [
+    {
+     "rotulo": "NAND recua",
+     "texto": "Segundo o Tecnoblog, a memória NAND, usada em SSDs e cartões, caiu cerca de 8% em novembro, a primeira queda em quase dois anos. A RAM de PCs ainda subiu.",
+     "url": "https://tecnoblog.net/noticias/preco-de-chips-de-memoria-cai-pela-primeira-vez-em-quase-dois-anos/"
+    },
+    {
+     "rotulo": "À vista, queda forte",
+     "texto": "Segundo a TrendForce, o preço à vista dos wafers (fatias de silício) NAND de 512 Gb caiu mais de 20% em uma semana.",
+     "url": "https://www.tomshardware.com/pc-components/ssds/ssd-pricing-relief-could-be-coming-as-flash-pricing-plummets-more-than-20-percent-in-spot-market-as-demand-weakens-ddr5-memory-spot-prices-also-slip-by-just-over-4-percent"
+    },
+    {
+     "rotulo": "SSD vendeu menos",
+     "texto": "As vendas globais de SSDs no varejo caíram 19% em 2025, com NAND cara e demanda menor, segundo a Tom's Hardware.",
+     "url": "https://www.tomshardware.com/pc-components/ssds/global-retail-ssd-shipments-fell-19-percent-in-2025-amid-sky-high-nand-prices-seven-of-the-top-10-brands-are-now-chinese-as-smaller-firms-get-pushed-out"
+    }
+   ]
+  },
+  {
+   "tipo": "notas",
+   "secao": "Giro das Big Techs",
+   "assunto": "Notas",
+   "titulo": "Giro das Big Techs",
+   "estilo": "colunas",
+   "notas": [
+    {
+     "rotulo": "Anthropic",
+     "texto": "O Claude ganhou uma página Explorar para achar artefatos (criações feitas no Claude) de colegas, mais uma página com artefatos públicos escolhidos pela empresa, segundo o TechCrunch.",
+     "url": "https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues/"
+    },
+    {
+     "rotulo": "OpenAI",
+     "texto": "O ChatGPT voltou a ser o app gratuito mais baixado do iPhone nos EUA, à frente de Google Gemini, TikTok e WhatsApp, segundo o TechCrunch.",
+     "url": "https://techcrunch.com/2026/12/09/chatgpt-is-once-again-apples-most-downloaded-free-iphone-app-in-the-us/"
+    },
+    {
+     "rotulo": "Meta",
+     "texto": "O Muse, assistente de IA da Meta, chega ao Messenger, um app de mensagens que as pessoas já usam, em vez de exigir outro download.",
+     "url": "https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/"
+    },
+    {
+     "rotulo": "Microsoft",
+     "texto": "Segundo a Tom's Hardware, a empresa pede regulação forte da IA de ponta, com checagem de clientes e avaliações obrigatórias feitas pelo governo.",
+     "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/microsoft-says-ai-is-veering-off-course-and-will-not-save-itself-firm-calls-for-government-power-to-halt-frontier-ai-releases-and-banking-style-know-your-customer-checks-for-cloud-compute"
+    },
+    {
+     "rotulo": "Google",
+     "texto": "A Google vai montar e operar um computador quântico no MIT em 2028, por uma quantia não divulgada, segundo a Ars Technica.",
+     "url": "https://arstechnica.com/gadgets/2026/12/google-will-spin-up-quantum-computer-at-mit-in-2028/"
+    },
+    {
+     "rotulo": "Apple",
+     "texto": "Um novo programa permite que financeiras restrinjam funções de iPhones comprados a prazo, em caso de pagamento atrasado, segundo o Tecnoblog.",
+     "url": "https://tecnoblog.net/noticias/lojas-poderao-desativar-apps-de-iphones-com-pagamento-atrasado/"
+    }
+   ]
+  },
+  {
+   "tipo": "cripto",
+   "titulo": "Bitcoin a US$ 47,5 mil, medo extremo",
+   "notas": [
+    {
+     "rotulo": "Fed",
+     "texto": "O Fed subiu os juros em 0,25 ponto, como o mercado esperava, e o Bitcoin operou em leve queda.",
+     "url": "https://livecoins.com.br/fed-eleva-juros-em-025-ponto-percentual-como-esperado-pelo-mercado-e-bitcoin-opera-em-leve-queda/"
+    },
+    {
+     "rotulo": "GameStop",
+     "texto": "A GameStop anunciou a venda de todos os seus bitcoins e não revelou o motivo.",
+     "url": "https://livecoins.com.br/gamestop-anuncia-venda-de-todos-os-seus-bitcoins-zerando-sua-exposicao-a-criptomoeda/"
+    },
+    {
+     "rotulo": "França",
+     "texto": "Uma proposta prevê até 5 anos de prisão por usar cripto anônima e mixers (embaralhadores de transações).",
+     "url": "https://livecoins.com.br/franca-propoe-ate-5-anos-de-prisao-para-quem-usar-criptomoedas-anonimas-e-mixers/"
+    }
+   ]
+  },
+  {
+   "tipo": "comunidade",
+   "titulo": "O que a turma anda escrevendo",
+   "vozes": [
+    {
+     "nome": "Fabio Akita",
+     "onde": "blog",
+     "texto": "Lançou o Frank Media Generation, um mini-Nano Banana que roda no próprio servidor dele, na linha dos projetos Frank, feitos para resolver dores pessoais.",
+     "links": [
+      {
+       "rotulo": "akitaonrails.com",
+       "url": "https://www.akitaonrails.com/2026/12/09/frank-media-generation-fiz-um-mini-nano-banana-self-hosted/"
+      }
+     ]
+    },
+    {
+     "nome": "Simon Willison",
+     "onde": "blog",
+     "texto": "Mostrou como rodar modelos locais, como o Qwen, dentro do Datasette para analisar dados e montar apps sob medida.",
+     "links": [
+      {
+       "rotulo": "simonwillison.net",
+       "url": "https://simonwillison.net/2026/Dec/9/running-local-llms/"
+      }
+     ]
+    },
+    {
+     "nome": "antikilahdjs",
+     "onde": "TabNews",
+     "texto": "Ensina a usar o Trivy para escanear imagens de contêiner, triar falhas (CVEs) e barrar o deploy no CI.",
+     "links": [
+      {
+       "rotulo": "TabNews",
+       "url": "https://www.tabnews.com.br/antikilahdjs/trivy-na-pratica-como-escanear-imagens-triar-cves-e-barrar-o-deploy-no-ci"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "contracapa",
+   "leituras": [
+    {
+     "titulo": "Anthropic descobre que o Claude pode aprender comportamentos desalinhados nos dados de pretreino",
+     "onde": "Anthropic · pesquisa",
+     "url": "https://alignment.anthropic.com/2026/pretraining-misalignment/"
+    },
+    {
+     "titulo": "Como a Mazda e a OpenAI repensam o design de carros com o Astra",
+     "onde": "OpenAI · caso",
+     "url": "https://openai.com/index/mazda-openai-automotive-design-astra"
+    },
+    {
+     "titulo": "Meta Universal Brain Model: um codificador para cinco aparelhos de leitura cerebral",
+     "onde": "Meta · técnico",
+     "url": "https://github.com/facebookresearch/universal-brain"
+    }
+   ]
+  }
+ ],
+ "glossario": [
+  {
+   "termo": "Workspace",
+   "categoria": "Google",
+   "definicao": "Pacote de apps de trabalho da Google, com Gmail, Drive, Docs e Planilhas."
+  },
+  {
+   "termo": "Subagente",
+   "categoria": "IA",
+   "definicao": "Assistente de IA menor, que recebe tarefas de um agente principal ou de uma pessoa."
+  },
+  {
+   "termo": "10-Q",
+   "categoria": "Mercado",
+   "definicao": "Relatório trimestral que empresas de capital aberto entregam à SEC, nos EUA."
+  },
+  {
+   "termo": "SEC",
+   "categoria": "Mercado",
+   "definicao": "Órgão que fiscaliza o mercado de ações e de valores nos Estados Unidos."
+  },
+  {
+   "termo": "NAND",
+   "categoria": "Hardware",
+   "definicao": "Tipo de memória que guarda dados mesmo sem energia, usada em SSDs e cartões."
+  },
+  {
+   "termo": "Wafer",
+   "categoria": "Hardware",
+   "definicao": "Fatia fina de silício sobre a qual os chips são fabricados."
+  },
+  {
+   "termo": "CVE",
+   "categoria": "Segurança",
+   "definicao": "Número de registro público de uma falha de segurança conhecida."
+  },
+  {
+   "termo": "Mixer",
+   "categoria": "Cripto",
+   "definicao": "Serviço que mistura transações de cripto para dificultar o rastreio."
+  }
+ ]
+}
