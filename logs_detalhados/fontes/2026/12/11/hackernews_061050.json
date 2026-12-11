@@ -1,0 +1,14 @@
+{
+  "execucao_id": "20261211T061049-4007ce20",
+  "execucao": "2026-12-11T06:10:50-03:00",
+  "robo": "circuito_diario",
+  "fonte": "hackernews",
+  "nome": "Hacker News",
+  "tipo": "hackernews",
+  "url": "https://hacker-news.firebaseio.com/v0/topstories.json",
+  "status": "ok",
+  "itens_lidos": 16,
+  "itens_na_janela": 14,
+  "erro": null,
+  "duracao_ms": 1423
+}

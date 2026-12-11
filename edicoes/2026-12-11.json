@@ -1,0 +1,306 @@
+{
+ "capa": {
+  "manchete": "Gemini 4 chega ao Notebook",
+  "subtitulo": "A Google diz que o Notebook alucina 93% menos. Veja os números e a letra miúda.",
+  "elemento": {
+   "numero": "04",
+   "simbolo": "G4",
+   "nome": "Gemini",
+   "detalhe": "600 fontes"
+  },
+  "chamadas": [
+   {
+    "rotulo": "Anthropic",
+    "texto": "Data center da Anthropic para no meio da obra"
+   },
+   {
+    "rotulo": "Hardware",
+    "texto": "Rapidus e Nvidia querem desafiar a TSMC"
+   },
+   {
+    "rotulo": "Nvidia",
+    "texto": "Huang promete manter a posse dos sistemas"
+   },
+   {
+    "rotulo": "Cripto",
+    "texto": "Medo extremo e a corrida contra o quântico"
+   }
+  ]
+ },
+ "editorial": {
+  "titulo": "Cinco minutos, um café e o mundo",
+  "paragrafos": [
+   "Hoje a Google diz que o Notebook errou bem menos com o Gemini 4, e um data center ligado à Anthropic parou por falta de dinheiro.",
+   "Na Nvidia, o dia foi de Congresso e promessas. No cripto, o assunto é proteger o Bitcoin contra computadores quânticos. Bom café e boa leitura."
+  ]
+ },
+ "paginas": [
+  {
+   "tipo": "reportagem",
+   "secao": "Bastidores",
+   "assunto": "Data centers",
+   "tarja": "Obra parada",
+   "titulo": "Data center da Anthropic para por falta de dinheiro",
+   "ilustracao": "predio",
+   "paragrafos": [
+    "A Nscale, empresa britânica de data centers, começou na quinta (10) a desacelerar a obra do Monarch, em West Virginia, enquanto busca financiamento. Segundo o TechCrunch, ela esperava um acordo no primeiro trimestre e já adiou sua estreia na bolsa para o ano que vem.",
+    "A Nscale entregaria à Anthropic cerca de um terço da capacidade inicial do campus, de 1,38 gigawatt. Segundo o Financial Times, ela também avalia vender o terreno."
+   ],
+   "quadro": {
+    "titulo": "O banco da Nvidia",
+    "texto": "Segundo o TechCrunch, a Nvidia teria investido mais de US$ 40 bilhões em outras empresas de IA este ano. Agora ela revê esse modelo de financiamento."
+   },
+   "refs": [
+    {
+     "rotulo": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/"
+    },
+    {
+     "rotulo": "Financial Times",
+     "url": "https://www.ft.com/content/96aabc48-589f-44c3-8452-8213f2cddba3"
+    }
+   ]
+  },
+  {
+   "tipo": "materia",
+   "secao": "Google",
+   "assunto": "Inteligência artificial",
+   "titulo": "Notebook ganha Gemini 4 e promete errar menos",
+   "olho": "O Gemini Notebook, antigo NotebookLM, passou a usar os modelos Gemini 4. Segundo a Google, as alucinações, respostas inventadas pela IA, caíram 93% no teste interno da empresa.",
+   "ilustracao": "robo",
+   "legenda": "O Notebook ganha o Gemini 4.",
+   "paragrafos": [
+    "A Google migrou o Gemini Notebook, ferramenta de pesquisa em cima das suas próprias fontes, para os modelos Gemini 4. Segundo a Google, no teste interno NotebookBench as alucinações caíram 93% e a precisão das citações subiu 21%.",
+    "Segundo a Google, testadores preferiram as respostas novas quase 90% das vezes, e o Notebook aceita até 600 fontes.",
+    "A empresa diz que o Gemini 4 responde 13% mais rápido em perguntas simples e 33% nas complexas. O Ars Technica duvidou da promessa de zero erros graves.",
+    "Um botão novo liga ou desliga a busca na web, para todos. O Gemini 4 só vem na assinatura Google AI."
+   ],
+   "quadros": [
+    {
+     "titulo": "Segundo a Google",
+     "tabela": {
+      "colunas": [
+       "Medida",
+       "Mudança"
+      ],
+      "linhas": [
+       [
+        "Alucinações",
+        "−93%"
+       ],
+       [
+        "Citações corretas",
+        "+21%"
+       ],
+       [
+        "Resposta simples",
+        "13% mais rápida"
+       ],
+       [
+        "Resposta complexa",
+        "33% mais rápida"
+       ]
+      ]
+     }
+    },
+    {
+     "titulo": "E pra você?",
+     "texto": "Só quem tem a assinatura Google AI usa o Gemini 4 no Notebook. A chave da busca na web já está liberada para todos."
+    }
+   ],
+   "refs": [
+    {
+     "rotulo": "Ars Technica",
+     "url": "https://arstechnica.com/ai/2026/12/gemini-notebook-upgrade-promises-93-fewer-hallucinations/"
+    }
+   ]
+  },
+  {
+   "tipo": "notas",
+   "secao": "Placas & Memórias",
+   "assunto": "Hardware",
+   "tarja": "Hardware",
+   "titulo": "Chips e promessas",
+   "ilustracao": "gpu",
+   "estilo": "lista",
+   "notas": [
+    {
+     "rotulo": "Rapidus + Nvidia",
+     "texto": "A Rapidus, fábrica de chips apoiada pelo Japão, se uniu à Nvidia para desafiar a TSMC. A aposta é a velocidade, não o volume.",
+     "url": "https://www.tomshardware.com/tech-industry/semiconductors/rapidus-teams-up-with-nvidia-to-challenge-tsmc-japan-backed-startup-to-focus-on-speed-instead-of-volume"
+    },
+    {
+     "rotulo": "Zen 6 no verão",
+     "texto": "A HP confirmou que os processadores AMD Zen 6 para notebooks chegam até o verão americano do ano que vem.",
+     "url": "https://www.tomshardware.com/pc-components/cpus/hp-confirms-next-gen-amd-zen-6-mobile-processors-will-arrive-by-summer-next-year-elitebook-x-g3-launches-with-amd-and-intel-nova-lake-in-2027"
+    },
+    {
+     "rotulo": "Nvidia e multas",
+     "texto": "A Nvidia avisou que pode levar multas de exportação por vendas a um cliente de Taiwan. Diz que vai se denunciar se achar falhas.",
+     "url": "https://www.tomshardware.com/tech-industry/policy/nvidia-warns-it-may-face-export-control-fines-over-shipments-to-taiwan-customer-company-vows-to-self-report-any-violations-says-penalties-reasonably-possible-and-could-be-material"
+    }
+   ]
+  },
+  {
+   "tipo": "notas",
+   "secao": "Giro das Big Techs",
+   "assunto": "Notas",
+   "titulo": "Giro das Big Techs",
+   "estilo": "colunas",
+   "notas": [
+    {
+     "rotulo": "Anthropic",
+     "texto": "Editoras de música processam a Anthropic em US$ 107 milhões. Segundo o Tom's Hardware, o caso diz que músicas piratas vieram junto com livros baixados para treinar a IA.",
+     "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/lawsuit-claims-anthropic-ceo-dario-amodei-admitted-to-authorizing-torrented-music-for-use-training-ai-being-sued-for-usd107-million-over-700-works-identified-as-torrented-with-a-further-20-000-allegedly-illegally-used-for-ai-training"
+    },
+    {
+     "rotulo": "OpenAI",
+     "texto": "Um estudo da OpenAI estima que cada pedido ao ChatGPT ou ao Codex gasta em média 0,97 ml de água e 2,9 Wh de energia. A empresa também contratou uma diretora de marketing, vinda da Uber.",
+     "url": "https://tecnoblog.net/noticias/openai-revela-quanto-o-chatgpt-consome-de-agua-e-energia-por-pedido/"
+    },
+    {
+     "rotulo": "Google",
+     "texto": "O Gemini no Chrome agora aplica sozinho as \"skills\", instruções salvas, e deixa você criar uma conversando e anexar arquivos de apoio.",
+     "url": "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/"
+    },
+    {
+     "rotulo": "Nvidia",
+     "texto": "Em audiência no Congresso, Jensen Huang disse que a Nvidia vai manter a posse dos sistemas que fornece a nuvens regionais, para combater o contrabando de chips.",
+     "url": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing"
+    },
+    {
+     "rotulo": "Apple",
+     "texto": "O HomeView, tela inteligente da Apple, ganhou a versão 27.3. Agora ele conversa com apps de IA de terceiros, como ChatGPT, Claude e Gemini.",
+     "url": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants"
+    },
+    {
+     "rotulo": "Meta",
+     "texto": "A Meta criou um plano pago para o Edits, seu app de edição de vídeo, com mais espaço e limites maiores de IA. Haverá também um plano grátis, com 10 GB.",
+     "url": "https://techcrunch.com/2026/12/10/meta-adds-paid-plan-to-edits-with-more-storage-and-higher-ai-limits/"
+    }
+   ]
+  },
+  {
+   "tipo": "cripto",
+   "titulo": "Cripto olha para o risco quântico",
+   "notas": [
+    {
+     "rotulo": "Coinbase",
+     "texto": "A Coinbase vai migrar carteiras de Bitcoin para se proteger de ataques quânticos, sem risco imediato.",
+     "url": "https://livecoins.com.br/coinbase-anuncia-migracao-de-carteiras-de-bitcoin-para-se-proteger-de-possiveis-ataques-quanticos/"
+    },
+    {
+     "rotulo": "Consórcio",
+     "texto": "BlackRock, Strategy e Blockstream lideram consórcio de US$ 15 milhões para blindar o Bitcoin contra IA e computação quântica.",
+     "url": "https://livecoins.com.br/blackrock-strategy-e-blockstream-lideram-alianca-de-us-15-milhoes-para-blindar-bitcoin-contra-ia-e-quantico/"
+    },
+    {
+     "rotulo": "Nubank",
+     "texto": "O CEO do Nubank comparou stablecoins ao Pix em carta sobre os cinco anos do banco na bolsa.",
+     "url": "https://livecoins.com.br/ceo-do-nubank-compara-stablecoins-ao-pix-apos-banco-alcancar-143-milhoes-de-clientes-em-5-anos-na-nyse/"
+    }
+   ]
+  },
+  {
+   "tipo": "comunidade",
+   "titulo": "O que a turma anda escrevendo",
+   "vozes": [
+    {
+     "nome": "Fabio Akita",
+     "onde": "blog",
+     "texto": "Reescreveu o FrankMega, clone do Mega para o home server dele, de Rails para Rust com Topcoat. O projeto original foi feito em umas 3 horas com o Claude Code.",
+     "links": [
+      {
+       "rotulo": "akitaonrails.com",
+       "url": "https://www.akitaonrails.com/2026/12/10/reescrevi-meu-frank-mega-de-rails-pra-rust-topcoat/"
+      }
+     ]
+    },
+    {
+     "nome": "rfoel",
+     "onde": "TabNews",
+     "texto": "Deu memória a uma rede neural de truco para ela ler o adversário. Ela ficou mais forte, mas por outro motivo.",
+     "links": [
+      {
+       "rotulo": "TabNews",
+       "url": "https://www.tabnews.com.br/rfoel/dei-memoria-a-uma-rede-neural-de-truco-para-ela-ler-o-adversario-ela-ficou-mais-forte-por-outro-motivo"
+      }
+     ]
+    },
+    {
+     "nome": "Attekita",
+     "onde": "YouTube",
+     "texto": "Vídeo pergunta como Lauren Tan chegou a 2.500 PRs, propostas de mudança no código, usando agentes de IA.",
+     "links": [
+      {
+       "rotulo": "YouTube",
+       "url": "https://www.youtube.com/watch?v=JQwHKVeFC9E"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "contracapa",
+   "leituras": [
+    {
+     "titulo": "Atualização das avaliações de risco de alinhamento e de P&D de IA",
+     "onde": "Anthropic · relatório",
+     "url": "https://www.anthropic.com/news/risk-report-updates"
+    },
+    {
+     "titulo": "Transcrição precisa e robusta para áudio do mundo real",
+     "onde": "Google DeepMind · pesquisa",
+     "url": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/"
+    },
+    {
+     "titulo": "A IA da NVIDIA deixou a física dos jogos muito mais rápida",
+     "onde": "Two Minute Papers · vídeo",
+     "url": "https://www.youtube.com/watch?v=BsfkD3cw1fU"
+    }
+   ]
+  }
+ ],
+ "glossario": [
+  {
+   "termo": "Alucinação",
+   "categoria": "IA",
+   "definicao": "Quando a IA inventa uma resposta que parece certa, mas não tem base nos fatos."
+  },
+  {
+   "termo": "Gigawatt",
+   "categoria": "Hardware",
+   "definicao": "Unidade de potência elétrica. Um data center grande pode consumir vários."
+  },
+  {
+   "termo": "Neocloud",
+   "categoria": "Big Techs",
+   "definicao": "Empresa de nuvem criada para alugar chips de IA, como a Nscale."
+  },
+  {
+   "termo": "IPO",
+   "categoria": "Big Techs",
+   "definicao": "Estreia de uma empresa na bolsa de valores, quando ela vende ações ao público."
+  },
+  {
+   "termo": "Foundry",
+   "categoria": "Hardware",
+   "definicao": "Fábrica que produz chips projetados por outras empresas, como a TSMC."
+  },
+  {
+   "termo": "Stablecoin",
+   "categoria": "Cripto",
+   "definicao": "Criptomoeda criada para valer o mesmo que uma moeda tradicional, como o dólar."
+  },
+  {
+   "termo": "Computação quântica",
+   "categoria": "Cripto",
+   "definicao": "Computadores futuros que poderiam quebrar parte da criptografia usada hoje."
+  },
+  {
+   "termo": "PR",
+   "categoria": "Dev",
+   "definicao": "Pull request: proposta de mudança no código de um projeto, para outras pessoas revisarem."
+  }
+ ]
+}

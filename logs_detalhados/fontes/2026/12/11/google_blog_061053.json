@@ -1,0 +1,14 @@
+{
+  "execucao_id": "20261211T061049-4007ce20",
+  "execucao": "2026-12-11T06:10:53-03:00",
+  "robo": "circuito_diario",
+  "fonte": "google_blog",
+  "nome": "Google",
+  "tipo": "rss",
+  "url": "https://blog.google/rss/",
+  "status": "ok",
+  "itens_lidos": 20,
+  "itens_na_janela": 15,
+  "erro": null,
+  "duracao_ms": 357
+}
