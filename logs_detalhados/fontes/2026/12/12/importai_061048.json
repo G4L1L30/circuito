@@ -1,0 +1,14 @@
+{
+  "execucao_id": "20261212T061039-caff22e6",
+  "execucao": "2026-12-12T06:10:48-03:00",
+  "robo": "circuito_diario",
+  "fonte": "importai",
+  "nome": "Import AI (Jack Clark)",
+  "tipo": "rss",
+  "url": "https://importai.substack.com/feed",
+  "status": "ok",
+  "itens_lidos": 20,
+  "itens_na_janela": 0,
+  "erro": null,
+  "duracao_ms": 474
+}

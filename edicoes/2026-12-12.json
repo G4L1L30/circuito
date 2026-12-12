@@ -1,0 +1,319 @@
+{
+ "capa": {
+  "manchete": "GPT-6.3 Astra chega",
+  "subtitulo": "A OpenAI lança o modelo que vê e ouve vídeo direto. Veja os números.",
+  "elemento": {
+   "numero": "63",
+   "simbolo": "A6",
+   "nome": "Astra",
+   "detalhe": "3x o uso"
+  },
+  "chamadas": [
+   {
+    "rotulo": "Nvidia",
+    "texto": "Huang volta ao Congresso e sai criticado"
+   },
+   {
+    "rotulo": "Memória",
+    "texto": "Preço dos SSDs pode cair com o flash barato"
+   },
+   {
+    "rotulo": "Energia",
+    "texto": "Texas freia data centers sem cliente"
+   },
+   {
+    "rotulo": "Cripto",
+    "texto": "Bitcoin tenta se firmar, e o medo é extremo"
+   }
+  ]
+ },
+ "editorial": {
+  "titulo": "Cinco minutos, um café e o mundo",
+  "paragrafos": [
+   "Hoje a OpenAI lançou o GPT-6.3 Astra, que entende vídeo e áudio de forma direta. A Nvidia, por sua vez, teve mais um dia difícil no Congresso americano.",
+   "Tem ainda SSD mais barato no radar e o Texas de olho na conta de luz dos data centers. Bom café e boa leitura."
+  ]
+ },
+ "paginas": [
+  {
+   "tipo": "reportagem",
+   "secao": "Bastidores",
+   "assunto": "Nvidia",
+   "tarja": "Pressão em Brasília",
+   "titulo": "Huang sai do Congresso sob críticas",
+   "ilustracao": "lupa",
+   "paragrafos": [
+    "O chefe da Nvidia, Jensen Huang, foi à Câmara dos EUA na quinta (10) para uma audiência fechada. Segundo o TechCrunch, o deputado Pat Fallon disse não saber se era “atividade criminosa ou pura negligência”.",
+    "Segundo o Wall Street Journal, os deputados querem agora investigar como o Departamento de Comércio cuida do controle de exportação de chips."
+   ],
+   "quadro": {
+    "titulo": "O plano da Nvidia",
+    "texto": "Para evitar revenda à China, a Nvidia diz que vai alugar chips avançados a nuvens regionais, em vez de vendê-los."
+   },
+   "refs": [
+    {
+     "rotulo": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/11/jensen-huang-had-another-bad-day-in-congress/"
+    },
+    {
+     "rotulo": "Tom's Hardware",
+     "url": "https://www.tomshardware.com/tech-industry/policy/lawmakers-say-jensen-huang-should-not-be-nvidia-ceo-after-another-closed-door-hearing-house-permanent-select-committee-on-intelligence-reps-saddened-and-concerned-by-answers-to-questions-on-national-security-alice-huang"
+    }
+   ]
+  },
+  {
+   "tipo": "materia",
+   "secao": "OpenAI",
+   "assunto": "Inteligência artificial",
+   "titulo": "OpenAI lança o GPT-6.3 Astra",
+   "olho": "O novo modelo principal da OpenAI entende vídeo e áudio de forma direta, sem transformar tudo em fotos e texto antes. Segundo a empresa, ele supera rivais num teste de tarefas longas.",
+   "ilustracao": "robo",
+   "legenda": "O Astra vê e ouve ao mesmo tempo.",
+   "paragrafos": [
+    "A OpenAI começou a liberar o GPT-6.3 Astra no ChatGPT e no Codex, seu app de programar com IA. Segundo a empresa, ele percebe áudio e vídeo de forma nativa: antes, ferramentas quebravam tudo em imagens paradas e transcrições.",
+    "Isso deixa o vídeo mais rápido e barato de analisar, diz a OpenAI. Um modo “persistente” trabalha numa tarefa por mais de 24 horas.",
+    "No Terminal-Bench 4.1, teste de tarefas longas, a OpenAI diz que o Astra supera o Gemini 4 Neon e o Claude Fable 5.2. Já a Artificial Analysis põe o Fable 5.2 um ponto à frente, porém bem mais caro por tarefa."
+   ],
+   "quadros": [
+    {
+     "titulo": "Segundo a OpenAI",
+     "tabela": {
+      "colunas": [
+       "Medida",
+       "Mudança"
+      ],
+      "linhas": [
+       [
+        "Uso no ChatGPT",
+        "3x maior"
+       ],
+       [
+        "Velocidade na API",
+        "25% mais rápida"
+       ],
+       [
+        "Modo persistente",
+        "até 24 h"
+       ]
+      ]
+     }
+    },
+    {
+     "titulo": "E pra você?",
+     "texto": "Planos Plus, Pro, Business, Edu e Enterprise do ChatGPT já recebem o modelo."
+    }
+   ],
+   "refs": [
+    {
+     "rotulo": "The Verge",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra"
+    },
+    {
+     "rotulo": "Simon Willison",
+     "url": "https://simonwillison.net/2026/Dec/11/gpt-63-astra/"
+    },
+    {
+     "rotulo": "Artificial Analysis",
+     "url": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence"
+    }
+   ]
+  },
+  {
+   "tipo": "notas",
+   "secao": "Placas & Memórias",
+   "assunto": "Hardware",
+   "tarja": "Hardware",
+   "titulo": "Flash cai, data center espera",
+   "ilustracao": "memoria",
+   "estilo": "lista",
+   "notas": [
+    {
+     "rotulo": "SSD mais barato",
+     "texto": "Um relatório aponta queda de 20% no preço à vista dos wafers de memória flash TLC. O Tom's Hardware vê espaço para SSDs mais baratos.",
+     "url": "https://www.tomshardware.com/pc-components/ssds/with-flash-prices-dropping-ssds-are-primed-to-get-cheaper-steep-declines-in-spot-pricing-are-set-to-collide-with-more-capacity-coming-online"
+    },
+    {
+     "rotulo": "Texas sem cliente",
+     "texto": "Segundo a Bloomberg, 286 de 429 projetos de data center no Texas ainda não têm cliente. O operador da rede atrasa 18 deles, que somam 11 GW.",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-11/most-data-centers-planned-for-texas-don-t-yet-have-customers"
+    },
+    {
+     "rotulo": "Muro de 20 metros",
+     "texto": "A SpaceX vai erguer um muro de 64 pés (cerca de 20 m) em volta do Colossus, seu data center, por causa de queixas de barulho.",
+     "url": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/"
+    }
+   ]
+  },
+  {
+   "tipo": "notas",
+   "secao": "Giro das Big Techs",
+   "assunto": "Notas",
+   "titulo": "Giro das Big Techs",
+   "estilo": "colunas",
+   "notas": [
+    {
+     "rotulo": "OpenAI",
+     "texto": "A OpenAI só mostra seu aparelho em 2027, e não em 2026 como planejado, sem explicar o atraso.",
+     "url": "https://fortune.com/2026/12/11/openai-will-not-reveal-hardware-device-in-2026-as-planned-ceo-sam-altman-says-leaks-could-start-to-happen/"
+    },
+    {
+     "rotulo": "Vendas",
+     "texto": "Segundo o Wall Street Journal, balanços vazados mostram a OpenAI abaixo da meta de receita em novembro, 42% atrás no produto para empresas.",
+     "url": "https://www.wsj.com/tech/ai/openai-financials-show-just-how-much-it-has-riding-on-new-model-launches-e6b6ac98"
+    },
+    {
+     "rotulo": "Anthropic",
+     "texto": "Segundo o TechCrunch, Tom Brown, cofundador da Anthropic, dará uma fatia da empresa a cada criança americana nascida de 2022 a 2026.",
+     "url": "https://techcrunch.com/2026/12/11/anthropic-co-founder-tom-brown-is-giving-kids-a-piece-of-the-ai-boom/"
+    },
+    {
+     "rotulo": "Google",
+     "texto": "O detector SynthID, da Google, agora também reconhece credenciais C2PA, que indicam mídia feita ou editada por IA.",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video"
+    },
+    {
+     "rotulo": "MiniMax",
+     "texto": "A chinesa MiniMax reduziu capacidades do modelo M4 após avanços dele em pesquisas de criptografia, segundo o Tecnoblog.",
+     "url": "https://tecnoblog.net/noticias/laboratorio-na-china-restringe-ia-por-riscos-a-criptografia-da-internet/"
+    },
+    {
+     "rotulo": "Mercor",
+     "texto": "Segundo a Forbes, a Google suspendeu o trabalho com a Mercor, empresa que rotula dados para IA. A Mercor nega vender dados a laboratórios chineses.",
+     "url": "http://www.forbes.com/sites/rashishrivastava/2026/12/11/google-pauses-work-with-ai-data-labeler-mercor/"
+    }
+   ]
+  },
+  {
+   "tipo": "cripto",
+   "titulo": "Bitcoin tenta se firmar, e o Brasil regula",
+   "notas": [
+    {
+     "rotulo": "ETFs",
+     "texto": "Na quinta (10), o Bitcoin voltou a operar abaixo de US$ 46 mil, com ETFs sem compras líquidas.",
+     "url": "https://livecoins.com.br/bitcoin-volta-a-operar-abaixo-dos-us-46-000-apos-etfs-interromperem-compras/"
+    },
+    {
+     "rotulo": "Quântico",
+     "texto": "A Arkham listou 14,1 milhões de endereços de Bitcoin com chave pública exposta, alvo possível de ataques quânticos.",
+     "url": "https://livecoins.com.br/arkham-divulga-lista-com-141-milhoes-de-enderecos-de-bitcoin-vulneraveis-a-ataques-quanticos/"
+    },
+    {
+     "rotulo": "Ledger",
+     "texto": "A Ledger investiga uma falha em carteiras Taproot e recomenda migrar os fundos.",
+     "url": "https://livecoins.com.br/ledger-investiga-falha-em-suas-carteiras-de-bitcoin-do-tipo-taproot-e-recomenda-migracao-de-fundos/"
+    }
+   ]
+  },
+  {
+   "tipo": "comunidade",
+   "titulo": "O que a turma anda escrevendo",
+   "vozes": [
+    {
+     "nome": "kevinjh07",
+     "onde": "TabNews",
+     "texto": "Mostra como o Bazzite, sistema Linux para jogos, saiu de 120 Hz sem VRR para 4K a 144 Hz com VRR numa TV TCL, ligando um parâmetro de kernel.",
+     "links": [
+      {
+       "rotulo": "tabnews.com.br",
+       "url": "https://www.tabnews.com.br/kevinjh07/bazzite-numa-tv-tcl-c6k-de-120-hz-sem-vrr-a-4k-144-hz-com-vrr-com-um-parametro-de-kernel-que-vinha-desligado"
+      }
+     ]
+    },
+    {
+     "nome": "damtaipu",
+     "onde": "TabNews",
+     "texto": "Apresenta o minicdc, uma ferramenta leve em Go que leva o binlog do MySQL para o RabbitMQ, sem Debezium e sem Kafka.",
+     "links": [
+      {
+       "rotulo": "tabnews.com.br",
+       "url": "https://www.tabnews.com.br/damtaipu/minicdc-cdc-leve-em-go-mysql-binlog-rabbitmq-sem-debezium-e-sem-kafka"
+      }
+     ]
+    },
+    {
+     "nome": "Lucas Montano",
+     "onde": "YouTube",
+     "texto": "Novo vídeo sobre a “flipagem de token” no Brasil.",
+     "links": [
+      {
+       "rotulo": "youtube.com",
+       "url": "https://www.youtube.com/watch?v=jco1fPYd1A8"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "contracapa",
+   "leituras": [
+    {
+     "titulo": "PostHog foi atacada e conta o que fará a respeito",
+     "onde": "PostHog · segurança",
+     "url": "https://posthog.com/blog/posthog-attack-dec-2026"
+    },
+    {
+     "titulo": "Dados de passaporte de líderes mundiais ficaram expostos por falhas em sistemas de fronteira",
+     "onde": "Ars Technica · segurança",
+     "url": "https://arstechnica.com/security/2026/12/the-passport-data-of-world-leaders-was-exposed-by-flaws-in-border-systems/"
+    },
+    {
+     "titulo": "Memória DDR5 de 4800 a 8000 MT/s: vale pagar mais?",
+     "onde": "Tom's Hardware · hardware",
+     "url": "https://www.tomshardware.com/pc-components/ddr5/testing-memory-speeds-on-the-ryzen-9-9900x-and-ryzen-7-9800x3d-from-jedec-to-8000-mt-s-is-buying-faster-ram-worth-it"
+    },
+    {
+     "titulo": "Datasette ganha suporte a GraphQL",
+     "onde": "Simon Willison · técnico",
+     "url": "https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/"
+    }
+   ]
+  }
+ ],
+ "glossario": [
+  {
+   "termo": "Benchmark",
+   "categoria": "IA",
+   "definicao": "Teste padronizado para comparar o desempenho de modelos de IA."
+  },
+  {
+   "termo": "Multimodal",
+   "categoria": "IA",
+   "definicao": "Modelo que entende mais de um tipo de dado, como texto, imagem, áudio e vídeo."
+  },
+  {
+   "termo": "Token",
+   "categoria": "IA",
+   "definicao": "Pedaço de texto, como uma sílaba ou palavra curta, que a IA lê e escreve."
+  },
+  {
+   "termo": "Controle de exportação",
+   "categoria": "Política",
+   "definicao": "Regra de um país que limita a venda de tecnologia sensível para outros."
+  },
+  {
+   "termo": "Gigawatt (GW)",
+   "categoria": "Energia",
+   "definicao": "Mil megawatts. Mede a potência elétrica que um data center puxa da rede."
+  },
+  {
+   "termo": "Memória flash TLC",
+   "categoria": "Hardware",
+   "definicao": "Tipo de memória de SSD que guarda três bits em cada célula."
+  },
+  {
+   "termo": "ETF",
+   "categoria": "Cripto",
+   "definicao": "Fundo negociado em bolsa que acompanha o preço de um ativo, como o Bitcoin."
+  },
+  {
+   "termo": "Taproot",
+   "categoria": "Cripto",
+   "definicao": "Tipo mais novo de endereço do Bitcoin."
+  },
+  {
+   "termo": "Chave pública",
+   "categoria": "Cripto",
+   "definicao": "Código aberto que identifica uma carteira. A chave privada, secreta, autoriza os gastos."
+  }
+ ]
+}
