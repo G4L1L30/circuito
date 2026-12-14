@@ -1,0 +1,101 @@
+{
+ "capa": {
+  "manchete": "Anthropic ouve 490 mil",
+  "subtitulo": "A maior pesquisa com usuários do Claude pede, antes de tudo, uma IA mais segura.",
+  "elemento": {"numero": "32", "simbolo": "Sg", "nome": "Segurança", "detalhe": "32% pedem"},
+  "chamadas": [
+    {"rotulo": "Contrabando", "texto": "Baidu pode ter treinado IA com chips Nvidia proibidos"},
+    {"rotulo": "Memória", "texto": "Seagate vendeu todos os HDs de 2027"},
+    {"rotulo": "Matemática", "texto": "Anthropic resolve problema clássico, diz a Quanta"},
+    {"rotulo": "Cripto", "texto": "Bitcoin a US$ 46,9 mil e medo extremo"}
+  ]
+ },
+ "editorial": {
+  "titulo": "Cinco minutos, um café e o mundo",
+  "paragrafos": [
+   "Hoje a Anthropic mostrou o que quase meio milhão de usuários do Claude querem dela: uma IA mais segura. Tem ainda um bug no GitHub que pode ter entregado chips proibidos na China.",
+   "No resto: HD esgotado até o fim de 2027 e um fim de semana de notas para você não ficar para trás. Bom café e boa leitura."
+  ]
+ },
+ "paginas": [
+  {"tipo": "reportagem", "secao": "Bastidores", "assunto": "Nvidia", "tarja": "Chips proibidos",
+   "titulo": "Um bug no GitHub pode ter entregado o Baidu",
+   "ilustracao": "lupa",
+   "paragrafos": [
+    "Um engenheiro da Baidu citou “768 nós B30Z” num relato de erro no GitHub e apagou a linha minutos depois. Segundo o Tom's Hardware, B30Z seria apelido do B300, chip da Nvidia que os EUA proíbem de vender à China. Pelas contas do site, são 6.144 chips, três vezes os 2.048 H800 que a DeepSeek usou no V3.",
+    "Não há prova de crime: empresas chinesas podem alugar servidores no exterior, e não se sabe onde os chips estão."
+   ],
+   "quadro": {"titulo": "Contrabando na mira", "texto": "Segundo o TechCrunch, um grupo de 60 pessoas em Washington ajudou a abrir o caso Megaspeed e diz que o problema é bem maior."},
+   "refs": [
+    {"rotulo": "Tom's Hardware", "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/deleted-github-bug-report-posts-suggest-baidu-trained-ai-models-on-6-144-banned-nvidia-b300-gpus-disguised-b30z-cluster-packs-3x-the-chips-deepseek-used-for-v3"},
+    {"rotulo": "TechCrunch", "url": "https://techcrunch.com/2026/12/13/the-quiet-dc-outfit-that-helped-crack-open-megaspeed-says-its-just-the-tip-of-the-iceberg/"}
+   ]},
+  {"tipo": "materia", "secao": "Anthropic", "assunto": "Inteligência artificial",
+   "titulo": "Anthropic ouviu 490 mil usuários do Claude",
+   "olho": "O pedido número 1 dos usuários é uma IA desenvolvida com mais segurança. Segundo a Anthropic, é o maior estudo qualitativo já feito. Quem vive de mídia, design e arte foi quem mais se sentiu prejudicado.",
+   "ilustracao": "robo", "legenda": "Quase meio milhão de respostas, de 180 países.",
+   "paragrafos": [
+    "A Anthropic divulgou o que 490.074 usuários do Claude e do Claude Code responderam numa pesquisa. Segundo a empresa, é o maior estudo qualitativo já feito. Cada participante topou uma entrevista de 15 minutos, e as respostas vieram de 180 países.",
+    "Perguntados sobre o que a Anthropic deveria mudar, 32% pediram uma IA desenvolvida com mais segurança. Em seguida vieram 27%, que querem mais acesso à IA. Quanto mais rico o país, mais gente pediu segurança; quanto mais pobre, mais gente achou a IA cara demais. A própria empresa avisa que a amostra não representa o público geral: só responderam usuários dela, que quiseram participar."
+   ],
+   "quadros": [
+    {"titulo": "Quem ganhou com a IA",
+     "tabela": {"colunas": ["Área", "Saldo"],
+                "linhas": [["Trabalho manual e de serviços", "+79%"], ["Software e TI", "+5%"], ["Mídia, design e artes", "−14%"]]}},
+    {"titulo": "E em volta de você?", "texto": "Os participantes descreveram o efeito econômico da IA sobre as pessoas ao redor como negativo em mais de 80% das vezes, mesmo vendo ganho na própria vida."}
+   ],
+   "refs": [{"rotulo": "TechCrunch", "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/"}]},
+  {"tipo": "perdeu", "titulo": "Se você perdeu no sábado",
+   "itens": [
+    {"rotulo": "Capa", "texto": "A OpenAI começou a liberar o GPT-6.3 Astra, que entende vídeo e áudio de forma direta, no ChatGPT e no Codex.", "url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra"},
+    {"rotulo": "Nvidia", "texto": "Jensen Huang foi à Câmara dos EUA e saiu criticado por deputados, segundo o TechCrunch.", "url": "https://techcrunch.com/2026/12/11/jensen-huang-had-another-bad-day-in-congress/"},
+    {"rotulo": "SSD", "texto": "Um relatório aponta queda de 20% no preço à vista dos wafers de memória flash TLC, o que abre espaço para SSDs mais baratos.", "url": "https://www.tomshardware.com/pc-components/ssds/with-flash-prices-dropping-ssds-are-primed-to-get-cheaper-steep-declines-in-spot-pricing-are-set-to-collide-with-more-capacity-coming-online"},
+    {"rotulo": "Texas", "texto": "Segundo a Bloomberg, 286 de 429 projetos de data center no Texas ainda não têm cliente.", "url": "https://www.bloomberg.com/news/articles/2026-12-11/most-data-centers-planned-for-texas-don-t-yet-have-customers"}
+   ]},
+  {"tipo": "notas", "secao": "Placas & Memórias", "assunto": "Hardware", "tarja": "Hardware",
+   "titulo": "HD esgotado, chip novo", "ilustracao": "memoria", "estilo": "lista",
+   "notas": [
+    {"rotulo": "HD esgotado", "texto": "A Seagate vendeu toda a produção de HDs do próximo ano e segue subindo preços. Segundo o CFO, ainda não achou o teto.", "url": "https://www.tomshardware.com/pc-components/hdds/seagate-has-sold-out-all-of-next-years-hdd-supply-keeps-raising-prices-to-test-demand-and-still-hasnt-hit-a-price-ceiling-margins-surge-from-20-percent-to-60-percent-amid-14-quarter-shortage"},
+    {"rotulo": "HBM da Huawei", "texto": "A Huawei vai detalhar na ISSCC 2027 uma HBM (memória ultrarrápida dos chips de IA) própria, com interface de 4.096 bits.", "url": "https://www.tomshardware.com/pc-components/dram/huawei-to-detail-new-64-channel-4-096-bit-custom-hbm-at-trade-show-5-layer-hybrid-bonded-design-doubles-hbm4-width-to-bypass-chinas-process-limits"},
+    {"rotulo": "Intel com cache", "texto": "Um Core Ultra 9 4970K, chip de jogos com cache L3 enorme, apareceu no Geekbench. Ganha do Ryzen 9 9950X3D2 em um núcleo e perde em vários.", "url": "https://www.tomshardware.com/pc-components/cpus/intels-next-gen-core-ultra-9-4970k-bfc-cpu-breaks-cover-in-early-geekbench-results-unreleased-bllc-chip-leads-9950x3d2-in-single-threaded-perf-but-trails-in-multi-threaded-work"}
+   ]},
+  {"tipo": "notas", "secao": "Giro das Big Techs", "assunto": "Notas", "titulo": "Giro das Big Techs",
+   "estilo": "colunas",
+   "notas": [
+    {"rotulo": "Anthropic", "texto": "Em entrevista ao 60 Minutes, Dario Amodei, chefe da Anthropic, disse que gente da “tecnologia tradicional” não entende a natureza da IA e que usa o Claude para decidir.", "url": "https://www.cbsnews.com/news/9-takeaways-anthropic-ceo-dario-amodeis-60-minutes-interview/"},
+    {"rotulo": "Matemática", "texto": "Segundo a Quanta Magazine, a Anthropic resolveu o problema do subespaço invariante, numa semana de reviravoltas na matemática.", "url": "https://www.quantamagazine.org/the-ai-avalanche-continues-to-sweep-over-math-20261211/"},
+    {"rotulo": "OpenAI", "texto": "Segundo o TechCrunch, a OpenAI perdeu a maior parte das metas de receita de novembro.", "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/"},
+    {"rotulo": "Energia", "texto": "A OpenAI diz que uma pergunta ao ChatGPT gasta 0,33 Wh na mediana, uns 15 segundos de TV ligada. O The Verge critica: falta mostrar o peso dos data centers nas comunidades.", "url": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures"},
+    {"rotulo": "Apple", "texto": "Segundo o TechCrunch, a Apple pode lançar óculos inteligentes e muitos iPhones em 2027, nos 20 anos do aparelho.", "url": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/"},
+    {"rotulo": "Google", "texto": "A Google pode ter pausado o trabalho com a Mercor, empresa que rotula dados para IA, diz o TechCrunch.", "url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/"}
+   ]},
+  {"tipo": "cripto", "titulo": "Bitcoin cai, e o medo é extremo",
+   "notas": [
+    {"rotulo": "Quântico", "texto": "A Solana quer proteção pós-quântica (contra computadores quânticos) na rede principal até março de 2027.", "url": "https://livecoins.com.br/solana-antecipa-cronograma-de-protecao-criptografica-contra-ameacas-quanticas/"},
+    {"rotulo": "Taproot", "texto": "Uma carteira automática drenou 97 endereços Bitcoin Taproot em 12 horas.", "url": "https://livecoins.com.br/carteira-varredora-drena-97-enderecos-bitcoin-taproot-em-12-horas-e-concentra-mais-de-4-mil-inscricoes-ordinals/"},
+    {"rotulo": "Golpe", "texto": "Cinco prisões por golpe de R$ 1 milhão em cripto contra um idoso.", "url": "https://livecoins.com.br/golpe-de-r-1-milhao-em-criptomoedas-contra-idoso-de-75-anos-leva-a-5-prisoes-e-trava-de-r-12-milhoes-no-mato-grosso/"}
+   ]},
+  {"tipo": "comunidade", "titulo": "O que a turma anda escrevendo",
+   "vozes": [
+    {"nome": "Simon Willison", "onde": "blog", "texto": "Diz que o GPT-6.3 Astra é “uma fera” em vídeo e modelagem 3D, e mostra os próprios testes de animação.", "links": [{"rotulo": "simonwillison.net", "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/"}]},
+    {"nome": "prodready", "onde": "TabNews", "texto": "Explica, com saídas reais do curl, o que acontece quando você digita uma URL e aperta Enter.", "links": [{"rotulo": "TabNews", "url": "https://www.tabnews.com.br/prodready/o-que-acontece-quando-voce-digita-uma-url-e-aperta-enter-com-saidas-reais-do-curl"}]},
+    {"nome": "josedercysilva", "onde": "TabNews", "texto": "Implementou um processador MIPS de 32 bits com pipeline de 5 estágios em Verilog, numa FPGA.", "links": [{"rotulo": "TabNews", "url": "https://www.tabnews.com.br/josedercysilva/implementei-um-processador-mips-32-bits-pipeline-de-5-estagios-em-verilog-na-fpga-hazards-58-25-mhz-e-quando-perde-pro-monociclo"}]}
+   ]},
+  {"tipo": "contracapa",
+   "leituras": [
+    {"titulo": "AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors", "onde": "mlq.ai · técnico", "url": "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/"},
+    {"titulo": "Opus and Sonnet keep breaking written rules in skills", "onde": "Blog de Ajay Chavda · técnico", "url": "https://ajaychavda.com/blog/turn-off-superpowers-frontier-models"},
+    {"titulo": "Deterministic BitTorrent Infohashes for Open-Weight Models", "onde": "GitHub · técnico", "url": "https://github.com/pirateface/pirateface_cli/blob/main/docs/PACKING_SPEC.md"}
+   ]}
+ ],
+ "glossario": [
+  {"termo": "HBM", "categoria": "Hardware", "definicao": "Memória empilhada e ultrarrápida, colada nos chips de IA."},
+  {"termo": "B300", "categoria": "Hardware", "definicao": "Chip de IA topo de linha da Nvidia, com venda à China proibida pelos EUA."},
+  {"termo": "Cache L3", "categoria": "Hardware", "definicao": "Memória rápida dentro do processador, que guarda dados usados com frequência."},
+  {"termo": "HAMR", "categoria": "Hardware", "definicao": "Tecnologia de HD que esquenta o disco com laser para gravar mais dados."},
+  {"termo": "Geekbench", "categoria": "Hardware", "definicao": "Teste popular de desempenho de processadores, com resultados públicos."},
+  {"termo": "Taproot", "categoria": "Cripto", "definicao": "Tipo moderno de endereço do Bitcoin, criado numa atualização da rede."},
+  {"termo": "Pós-quântica", "categoria": "Cripto", "definicao": "Criptografia pensada para resistir a futuros computadores quânticos."},
+  {"termo": "FPGA", "categoria": "Hardware", "definicao": "Chip que pode ser reprogramado para virar circuitos diferentes."}
+ ]
+}

@@ -1,0 +1,14 @@
+{
+  "execucao_id": "20261214T061048-bb46cdc9",
+  "execucao": "2026-12-14T06:10:59-03:00",
+  "robo": "circuito_diario",
+  "fonte": "livecoins",
+  "nome": "Livecoins",
+  "tipo": "rss",
+  "url": "https://livecoins.com.br/feed/",
+  "status": "ok",
+  "itens_lidos": 10,
+  "itens_na_janela": 9,
+  "erro": null,
+  "duracao_ms": 1359
+}
