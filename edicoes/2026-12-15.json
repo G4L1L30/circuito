@@ -1,0 +1,293 @@
+{
+ "capa": {
+  "manchete": "Gemini ganha um agente",
+  "subtitulo": "A Google lança um assistente que resolve tarefas sozinho, de graça. Veja o que ele faz.",
+  "elemento": {
+   "numero": "14",
+   "simbolo": "Si",
+   "nome": "Silício",
+   "detalhe": "28,085"
+  },
+  "chamadas": [
+   {
+    "rotulo": "Segurança",
+    "texto": "Falha no Windows invade NASA e 80 órgãos"
+   },
+   {
+    "rotulo": "Hardware",
+    "texto": "Nvidia suspende chips para a China"
+   },
+   {
+    "rotulo": "OpenAI",
+    "texto": "Skydive promete controlar seu computador"
+   },
+   {
+    "rotulo": "Cripto",
+    "texto": "Tether congelou US$ 3,7 bi em 2026"
+   }
+  ]
+ },
+ "editorial": {
+  "titulo": "Agentes de IA chegam ao dia a dia",
+  "paragrafos": [
+   "Hoje dois gigantes mostraram agentes que usam o computador por você: a Google, com o Gemini, e a OpenAI, com o Skydive.",
+   "Do outro lado, a mesma IA já ajuda hackers a invadir sites do governo americano. Tem o lado bom e o lado que dá medo. Bom café!"
+  ]
+ },
+ "paginas": [
+  {
+   "tipo": "reportagem",
+   "secao": "Bastidores",
+   "assunto": "Segurança",
+   "tarja": "Alerta vermelho",
+   "titulo": "A falha do Windows que abriu portas do governo",
+   "ilustracao": "lupa",
+   "paragrafos": [
+    "Uma falha crítica no IIS, o servidor web do Windows, virou festa para hackers. Chama-se NemesIIS e tem nota 9,8 de 10 em gravidade. Os ataques começaram horas depois que a Microsoft liberou a correção, na terça (8).",
+    "Segundo pesquisadores, até 90 sites .gov dos EUA ganharam “webshells”, portas dos fundos que dão controle ao invasor. Segundo a Reuters, entre os alvos estão NASA e Departamento de Energia. Quem administra IIS precisa atualizar já."
+   ],
+   "quadro": {
+    "titulo": "IA no ataque",
+    "texto": "Pesquisadores dizem que os invasores provavelmente usaram o Artex, um sistema de IA que automatiza ataques em sequência."
+   },
+   "refs": [
+    {
+     "rotulo": "Ars Technica",
+     "url": "https://arstechnica.com/security/2026/12/one-of-the-most-critical-windows-vulnerabilities-ever-keeps-getting-hammered/"
+    },
+    {
+     "rotulo": "Politico",
+     "url": "https://www.politico.com/news/2026/12/14/hackers-microsoft-nemesiis-vulnerability-01210254"
+    },
+    {
+     "rotulo": "Tecnoblog",
+     "url": "https://tecnoblog.net/noticias/hackers-invadem-servidores-da-nasa-apos-correcao-da-microsoft/"
+    }
+   ]
+  },
+  {
+   "tipo": "materia",
+   "secao": "Google",
+   "assunto": "Inteligência artificial",
+   "titulo": "O Gemini agora trabalha por você",
+   "olho": "A Google lançou um agente dentro do app Gemini que organiza agenda, escreve rascunhos no Gmail, compara preços e até liga para lojas. E é grátis.",
+   "ilustracao": "robo",
+   "legenda": "O agente roda numa conversa só, no celular e no computador.",
+   "paragrafos": [
+    "A Google apresentou o novo agente do Gemini, um assistente para tarefas do dia a dia. Ele organiza a agenda no Google Calendar, rascunha respostas no Gmail, compara preços na web e liga para empresas para pedir detalhes.",
+    "Tudo acontece numa conversa contínua, no celular, na web, no macOS e no Windows. Pode ser por texto ou por voz."
+   ],
+   "quadros": [
+    {
+     "titulo": "Onde já vale",
+     "texto": "Segundo a Google, o agente chega hoje aos EUA, Canadá, Austrália e Coreia do Sul. Fica na aba Agent do app, sem custo."
+    },
+    {
+     "titulo": "Controle é seu",
+     "texto": "Você acompanha o progresso em Atividade, pode assumir a tela e confirma ações como compras com um toque ou por voz."
+    }
+   ],
+   "refs": [
+    {
+     "rotulo": "Blog da Google",
+     "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/"
+    },
+    {
+     "rotulo": "Ars Technica",
+     "url": "https://arstechnica.com/ai/2026/12/the-free-gemini-agent-begins-rolling-out-in-gemini-app-today/"
+    },
+    {
+     "rotulo": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/"
+    }
+   ]
+  },
+  {
+   "tipo": "notas",
+   "secao": "Placas & Memórias",
+   "assunto": "Hardware",
+   "tarja": "Hardware",
+   "titulo": "Chip, memória e geopolítica",
+   "ilustracao": "chip",
+   "estilo": "lista",
+   "notas": [
+    {
+     "rotulo": "Nvidia na China",
+     "texto": "Segundo a Reuters, a Nvidia avisou clientes chineses que suspende a venda de quatro chips que cumpriam as regras de exportação dos EUA.",
+     "url": "https://www.reuters.com/world/china/nvidia-halts-china-shipments-ai-chips-that-comply-with-us-export-rules-sources-2026-12-15/"
+    },
+    {
+     "rotulo": "Radeon mais cara",
+     "texto": "A Sapphire Japão deu a entender que os preços das placas Radeon vão subir de novo em breve.",
+     "url": "https://www.tomshardware.com/pc-components/gpus/sapphire-japan-warns-that-amd-radeon-graphics-card-prices-will-get-another-hike-soon-dont-wait-too-long-recommends-the-firms-social-media-team"
+    },
+    {
+     "rotulo": "Memória do futuro",
+     "texto": "Segundo a TSMC, uma SRAM empilhada pode multiplicar por 830 a banda de memória de chips de IA até 2029.",
+     "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/tsmc-targets-830x-ai-memory-bandwidth-leap-by-2029-with-3d-stacked-sram-cowos-roadmap-scales-to-24-hbm5e-stacks-on-massive-interposers-over-12-000-mm2"
+    }
+   ]
+  },
+  {
+   "tipo": "notas",
+   "secao": "Giro das Big Techs",
+   "assunto": "Notas",
+   "titulo": "Giro das Big Techs",
+   "estilo": "colunas",
+   "notas": [
+    {
+     "rotulo": "OpenAI",
+     "texto": "A OpenAI lançou o Skydive no app do ChatGPT para macOS. Ele controla o computador por voz, com o modelo GPT-6.1 Terra, e promete ser mais rápido que uma pessoa.",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use"
+    },
+    {
+     "rotulo": "Anthropic",
+     "texto": "Segundo a Bloomberg, a Anthropic vai cobrir juros acima de 8,6% num título de US$ 5,25 bilhões para um data center da TeraWulf. É a primeira vez que faz isso.",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-14/terawulf-offers-5-25-billion-junk-bond-for-anthropic-ai-project"
+    },
+    {
+     "rotulo": "Oracle",
+     "texto": "A Oracle confirmou que a Microsoft encerrou um grande contrato de nuvem. Disse ter revendido os chips em horas, com 12% de ágio.",
+     "url": "https://techcrunch.com/2026/12/14/oracle-said-it-immediately-sold-microsofts-abandoned-gpus/"
+    },
+    {
+     "rotulo": "Nvidia",
+     "texto": "Segundo o Financial Times, a Nvidia deu 364 dias para a Amazon pagar chips e 90 dias para a Meta, prazos bem acima do normal.",
+     "url": "https://www.ft.com/content/a825f06a-ebb9-42d8-9cae-433dc71b181d"
+    },
+    {
+     "rotulo": "Perplexity",
+     "texto": "A Perplexity levantou dinheiro avaliada em US$ 35 bilhões, com a Nvidia entre os investidores.",
+     "url": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/"
+    },
+    {
+     "rotulo": "Meta e Cade",
+     "texto": "O Cade abriu processo contra a Meta por barrar IAs rivais no WhatsApp Business. O órgão apura se ela favoreceu a própria IA.",
+     "url": "https://tecnoblog.net/noticias/cade-abre-processo-contra-meta-por-barrar-ias-rivais-no-whatsapp/"
+    }
+   ]
+  },
+  {
+   "tipo": "cripto",
+   "titulo": "Cripto: segurança em foco",
+   "notas": [
+    {
+     "rotulo": "Tether",
+     "texto": "A Tether diz ter congelado mais de US$ 3,7 bilhões em USDT em 2026, usando travas do contrato inteligente.",
+     "url": "https://livecoins.com.br/tether-diz-ter-congelado-mais-de-us-37-bilhoes-em-usdt-em-2026/"
+    },
+    {
+     "rotulo": "Trezor",
+     "texto": "A Trezor sofreu novo vazamento de dados, que afetou mais de 114 mil clientes.",
+     "url": "https://livecoins.com.br/trezor-sofre-novo-vazamento-de-dados-afetando-mais-de-114-mil-clientes/"
+    },
+    {
+     "rotulo": "Strategy",
+     "texto": "A Strategy comprou 500 bitcoins, mas o foco segue na recompra de STRC.",
+     "url": "https://livecoins.com.br/strategy-compra-500-bitcoins-mas-foco-continua-sendo-recompra-de-strc/"
+    }
+   ]
+  },
+  {
+   "tipo": "comunidade",
+   "titulo": "O que a turma anda escrevendo",
+   "vozes": [
+    {
+     "nome": "gneris",
+     "onde": "TabNews",
+     "texto": "Escreve o texto pessoal “Não fui um bom programador”, sobre carreira e dúvidas de quem programa.",
+     "links": [
+      {
+       "rotulo": "TabNews",
+       "url": "https://www.tabnews.com.br/gneris/nao-fui-um-bom-programador"
+      }
+     ]
+    },
+    {
+     "nome": "esmerio",
+     "onde": "TabNews",
+     "texto": "Fez um sistema de vendas para cantina de igreja, gratuito e de código aberto.",
+     "links": [
+      {
+       "rotulo": "TabNews",
+       "url": "https://www.tabnews.com.br/esmerio/fiz-um-sistema-de-vendas-para-cantina-de-igreja-e-de-graca-e-o-codigo-e-aberto"
+      }
+     ]
+    },
+    {
+     "nome": "Simon Willison",
+     "onde": "blog",
+     "texto": "Mostra, no Advent do Datasette, como refatorar tabelas com “extract columns”.",
+     "links": [
+      {
+       "rotulo": "simonwillison.net",
+       "url": "https://simonwillison.net/2026/Dec/14/refactoring-tables/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "contracapa",
+   "leituras": [
+    {
+     "titulo": "Fundamentos de engenharia de software na era da IA: 8 conceitos",
+     "onde": "Attekita Dev · vídeo",
+     "url": "https://www.youtube.com/watch?v=l6rDlqPpDjg"
+    },
+    {
+     "titulo": "Revisão técnica na Oxide",
+     "onde": "Oxide · técnico",
+     "url": "https://rfd.shared.oxide.computer/rfd/0801"
+    },
+    {
+     "titulo": "Quando a IA ajuda no ataque: o caso NemesIIS",
+     "onde": "Ars Technica · segurança",
+     "url": "https://arstechnica.com/security/2026/12/one-of-the-most-critical-windows-vulnerabilities-ever-keeps-getting-hammered/"
+    }
+   ]
+  }
+ ],
+ "glossario": [
+  {
+   "termo": "Agente de IA",
+   "categoria": "IA",
+   "definicao": "Programa de IA que executa tarefas sozinho, em vários aplicativos, em vez de só responder perguntas."
+  },
+  {
+   "termo": "CVE",
+   "categoria": "Segurança",
+   "definicao": "Código público que identifica uma falha de segurança conhecida, como CVE-2026-142748."
+  },
+  {
+   "termo": "IIS",
+   "categoria": "Segurança",
+   "definicao": "Servidor web da Microsoft, que vem com o Windows Server e hospeda sites."
+  },
+  {
+   "termo": "Webshell",
+   "categoria": "Segurança",
+   "definicao": "Programinha plantado num site que dá ao invasor controle remoto do servidor."
+  },
+  {
+   "termo": "SRAM",
+   "categoria": "Hardware",
+   "definicao": "Memória muito rápida que fica dentro ou colada ao chip, mais cara que a memória comum."
+  },
+  {
+   "termo": "HBM",
+   "categoria": "Hardware",
+   "definicao": "Memória de alta banda empilhada, usada ao lado dos chips de IA."
+  },
+  {
+   "termo": "USDT",
+   "categoria": "Cripto",
+   "definicao": "Moeda digital da Tether que tenta valer sempre um dólar."
+  },
+  {
+   "termo": "Ágio",
+   "categoria": "Finanças",
+   "definicao": "Valor cobrado acima do preço de referência numa venda."
+  }
+ ]
+}
