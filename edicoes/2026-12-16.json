@@ -1,0 +1,100 @@
+{
+  "capa": {
+    "manchete": "Gemini Decision 2",
+    "subtitulo": "A Google lança uma IA que responde sim ou não em milissegundos. Veja preço e números.",
+    "elemento": {"numero": "D2", "simbolo": "D2", "nome": "Decisão", "detalhe": "120 ms"},
+    "chamadas": [
+      {"rotulo": "Bastidores", "texto": "A IA nos bastidores de um golpe de guerra"},
+      {"rotulo": "Memória", "texto": "Samsung antecipa a HBM4E para março de 2027"},
+      {"rotulo": "Nvidia", "texto": "US$ 2,9 tri a menos em valor de mercado"},
+      {"rotulo": "Cripto", "texto": "Ataques ao setor somam US$ 9,6 bi em 2026"}
+    ]
+  },
+  "editorial": {
+    "titulo": "Uma IA que decide, outra que despista",
+    "paragrafos": [
+      "Hoje a Google mostrou uma IA que não escreve nada: ela só responde sim, não ou dá uma nota, e faz isso em milissegundos.",
+      "Do outro lado, a Anthropic contou como uma rede usou o Claude nos bastidores de um golpe de recrutamento. A tecnologia é a mesma, o uso muda tudo. Bom café!"
+    ]
+  },
+  "paginas": [
+    {"tipo": "reportagem", "secao": "Bastidores", "assunto": "Segurança", "tarja": "Caso de polícia",
+     "titulo": "A IA nos bastidores do golpe de recrutamento",
+     "ilustracao": "lupa",
+     "paragrafos": [
+       "Em setembro, os sistemas da Anthropic barraram uma conta suspeita. A investigação achou pelo menos 12 contas de uma operação que recrutava estrangeiros para o exército da Rússia, com promessa de trabalho sem combate: motorista, encanador, técnico. A oferta era de cerca de US$ 15 mil de bônus e US$ 2,5 mil por mês.",
+       "Segundo a Anthropic, era engano: os recrutas iriam para a linha de frente. A equipe, de ao menos 52 pessoas, usou o Claude nos bastidores, para roteiros de aliciamento, rotas de viagem e um app que vigiava a localização dos recrutas."
+     ],
+     "quadro": {"titulo": "Cada um viu um pedaço", "texto": "Anthropic, OpenAI e Meta baniram contas e dividiram os achados. Pedido a pedido, tudo parecia rotina de uma pequena empresa de software."},
+     "refs": [{"rotulo": "Anthropic", "url": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia"}]},
+
+    {"tipo": "materia", "secao": "Google", "assunto": "Inteligência artificial", "tarja": "Lançamento",
+     "titulo": "A Google lança um modelo que só decide",
+     "olho": "O Gemini Decision 2 não escreve texto. Ele recebe um vídeo, um áudio ou um PDF e devolve notas para perguntas de sim ou não, em milissegundos. Segundo a Google, é o melhor do ranking.",
+     "ilustracao": "chip",
+     "legenda": "Em vez de gerar texto, o modelo devolve pontuações.",
+     "paragrafos": [
+       "A Google lançou o Gemini Decision 2, um “modelo de decisão”. Em vez de escrever palavra por palavra, ele recebe um texto, imagem, áudio, vídeo ou PDF, junto com perguntas prontas, e devolve a probabilidade de cada resposta de uma vez só.",
+       "Segundo a Google, ele empata no topo do índice Artificial Analysis Decision, com 79 pontos, e responde em 120 a 170 milissegundos. Desde que a API estreou, no mês passado, equipes já fizeram mais de 30 bilhões de decisões. O modelo está no Google AI Studio e, em prévia pública, no Gemini para empresas."
+     ],
+     "quadros": [
+       {"titulo": "Quanto custa · API",
+        "tabela": {"colunas": ["US$ por 1 mi de tokens", "Entrada", "Saída"],
+                   "linhas": [["Gemini Decision 2", "0,10", "0"]]}},
+       {"titulo": "E pra você?", "texto": "Por enquanto é ferramenta para quem desenvolve: serve para classificar, filtrar e triar grandes volumes de conteúdo. Há faixa grátis no AI Studio para testar."}
+     ],
+     "refs": [
+       {"rotulo": "Blog da Google", "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/"},
+       {"rotulo": "Google DeepMind", "url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/"}
+     ]},
+
+    {"tipo": "notas", "secao": "Placas & Memórias", "assunto": "Hardware", "tarja": "Hardware",
+     "titulo": "Memória, SSD e muito chip", "ilustracao": "memoria", "estilo": "lista",
+     "notas": [
+       {"rotulo": "HBM4E antecipada", "texto": "Segundo o Seoul Economic Daily, a Samsung antecipou para março de 2027 a produção da HBM4E, memória empilhada de 48 GB por pilha, usada ao lado de chips de IA.", "url": "https://www.tomshardware.com/pc-components/dram/samsung-reportedly-fast-tracks-48gb-hbm4e-to-march-2027-second-straight-head-start-over-sk-hynix-despite-nvidias-reported-rubin-ultra-cuts"},
+       {"rotulo": "RAM reciclada", "texto": "Segundo uma consultoria, mais de 50 milhões de celulares terão memória reaproveitada em 2027, para driblar a crise de chips.", "url": "https://tecnoblog.net/noticias/celulares-podem-ganhar-memoria-ram-reciclada-para-driblar-crise-de-chips/"},
+       {"rotulo": "SSD no limite", "texto": "A ferramenta Antigravity, da Google, ganhou correção após gravar 287 GB num SSD em 3,5 horas, gastando 20% da vida útil dele.", "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/googles-antigravity-ai-tool-patched-after-it-was-caught-writing-287gb-to-an-ssd-in-3-5-hours-ate-20-percent-of-a-drives-lifespan-excessive-writes-and-rewrites-attributed-to-background-task-tracking"}
+     ]},
+
+    {"tipo": "notas", "secao": "Giro das Big Techs", "assunto": "Notas", "titulo": "Giro das Big Techs",
+     "estilo": "colunas",
+     "notas": [
+       {"rotulo": "Anthropic", "texto": "Segundo o Tom's Hardware, os agentes de IA da Anthropic já superam os funcionários da empresa em 8 para 1.", "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-agents-at-anthropic-now-outnumber-employees-8-to-1-companys-43-000-agent-workforce-finishes-multi-year-projects-in-months-and-generates-99-percent-of-internal-messages"},
+       {"rotulo": "Nvidia", "texto": "Segundo análise do Financial Times, a Nvidia perdeu cerca de US$ 2,9 trilhões em valor de mercado desde o pico de US$ 243 por ação, em outubro.", "url": "https://www.ft.com/content/99631668-7f06-4f27-bd8b-0abb12a5d867"},
+       {"rotulo": "Oracle", "texto": "Segundo o Financial Times, a Oracle vai devolver cerca de US$ 13,3 bilhões em pré-pagamentos a clientes após restrições do governo dos EUA.", "url": "https://www.ft.com/content/00e1b0e3-8b59-4d4b-8d4c-5c09c3a7ee01"},
+       {"rotulo": "Google e NYT", "texto": "O New York Times fechou com a Google um acordo de vários anos para licenciar conteúdo para IA.", "url": "https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal"},
+       {"rotulo": "Meta", "texto": "O Muse, agente de IA da Meta, ganhou app para Windows, disponível na Microsoft Store.", "url": "https://www.theverge.com/games/1056824/meta-muse-windows-app"},
+       {"rotulo": "BTG Pactual", "texto": "Depois do Nubank, o BTG liberou agentes de IA: dá para consultar gastos e investimentos pelo ChatGPT, Claude e Grok, sem pagar nem transferir.", "url": "https://tecnoblog.net/noticias/depois-do-nubank-btg-pactual-tambem-libera-acesso-de-agentes-de-ia/"}
+     ]},
+
+    {"tipo": "cripto", "titulo": "Cripto: segurança segue em foco",
+     "notas": [
+       {"rotulo": "CertiK", "texto": "Segundo a CertiK, ataques ao setor cripto causaram perdas de US$ 9,6 bilhões em 2026, em 850 incidentes.", "url": "https://livecoins.com.br/ataques-ao-setor-cripto-causaram-perdas-de-us-96-bilhoes-aponta-certik/"},
+       {"rotulo": "Ledger", "texto": "A Ledger deu detalhes técnicos de uma falha em carteiras Bitcoin e diz que ela afeta outras 7 criptomoedas.", "url": "https://livecoins.com.br/ledger-divulga-detalhes-tecnicos-sobre-vulnerabilidade-em-carteiras-bitcoin-e-afirma-que-falha-afeta-outras-7-criptomoedas/"}
+     ]},
+
+    {"tipo": "comunidade", "titulo": "O que a turma anda escrevendo",
+     "vozes": [
+       {"nome": "Fabio Akita", "onde": "blog", "texto": "Testa orquestrar Claude e GPT delegando tarefas ao Qwen 4. Ele diz ser contra delegar entre vários agentes por padrão.", "links": [{"rotulo": "akitaonrails.com", "url": "https://www.akitaonrails.com/2026/12/15/orchestrando-com-claude-gpt-e-delegando-pra-qwen-4-35bi-vale-a-pena/"}]},
+       {"nome": "rfoel", "onde": "TabNews", "texto": "Conta como roda todos os projetos na AWS por US$ 6 por mês.", "links": [{"rotulo": "TabNews", "url": "https://www.tabnews.com.br/rfoel/todos-os-meus-projetos-rodam-na-aws-por-us-6-por-mes"}]},
+       {"nome": "Simon Willison", "onde": "blog", "texto": "Usa os Sprites, da Fly, como ambiente isolado para o agente do Datasette rodar código.", "links": [{"rotulo": "simonwillison.net", "url": "https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent/"}]}
+     ]},
+
+    {"tipo": "contracapa",
+     "leituras": [
+       {"titulo": "A IA está cobrando a conta da dívida técnica", "onde": "Krebs on Security · segurança", "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/"},
+       {"titulo": "Contribuir com Go na era dos LLMs", "onde": "Go Blog · técnico", "url": "https://go.dev/blog/llm-era"},
+       {"titulo": "Um novo ataque mira agentes de programação", "onde": "TechCrunch · segurança", "url": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/"}
+     ]}
+  ],
+  "glossario": [
+    {"termo": "Modelo de decisão", "categoria": "IA", "definicao": "IA que, em vez de escrever texto, devolve a probabilidade de cada resposta para perguntas prontas, como sim ou não."},
+    {"termo": "Token", "categoria": "IA", "definicao": "Pedacinho de texto que a IA lê e cobra. Uma palavra costuma valer um ou dois tokens."},
+    {"termo": "Latência", "categoria": "Tecnologia", "definicao": "Tempo entre fazer um pedido e receber a resposta. Quanto menor, mais rápido."},
+    {"termo": "HBM", "categoria": "Hardware", "definicao": "Memória empilhada de altíssima velocidade, instalada ao lado dos chips de IA."},
+    {"termo": "SSD", "categoria": "Hardware", "definicao": "Armazenamento sem peças móveis. Cada gravação gasta um pouco da vida útil dele."},
+    {"termo": "Agente de IA", "categoria": "IA", "definicao": "Programa de IA que executa tarefas sozinho, em vários aplicativos, em vez de só responder perguntas."},
+    {"termo": "Carteira cripto", "categoria": "Cripto", "definicao": "Programa ou aparelho que guarda as chaves de acesso às suas criptomoedas."},
+    {"termo": "API", "categoria": "Tecnologia", "definicao": "Porta de entrada para outros programas usarem um serviço, como um modelo de IA."}
+  ]
+}
