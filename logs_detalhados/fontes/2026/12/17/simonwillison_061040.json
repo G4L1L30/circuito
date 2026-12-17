@@ -1,0 +1,14 @@
+{
+  "execucao_id": "20261217T061034-79864177",
+  "execucao": "2026-12-17T06:10:40-03:00",
+  "robo": "circuito_diario",
+  "fonte": "simonwillison",
+  "nome": "Simon Willison",
+  "tipo": "rss",
+  "url": "https://simonwillison.net/atom/everything/",
+  "status": "ok",
+  "itens_lidos": 15,
+  "itens_na_janela": 4,
+  "erro": null,
+  "duracao_ms": 325
+}

@@ -1,0 +1,106 @@
+{
+  "capa": {
+    "manchete": "Gemini Titanium",
+    "subtitulo": "A Google lança uma IA de segurança que achou mais de 100 falhas em 48 horas.",
+    "elemento": {"numero": "22", "simbolo": "Ti", "nome": "Titânio", "detalhe": "47,867"},
+    "chamadas": [
+      {"rotulo": "OpenAI", "texto": "Astra adivinha PIN só olhando o polegar"},
+      {"rotulo": "Memória", "texto": "Apple vai comprar memória americana da Micron em 2028"},
+      {"rotulo": "Google", "texto": "US$ 1 bi para deixar escolas desligarem a IA"},
+      {"rotulo": "Cripto", "texto": "Norte-coreanos roubaram US$ 7,4 bi em 2026"}
+    ]
+  },
+  "editorial": {
+    "titulo": "A IA que ataca e a que defende",
+    "paragrafos": [
+      "Hoje a conversa tem dois lados da mesma moeda. A Google mostrou o Titanium, uma IA feita para achar buracos em software antes dos bandidos.",
+      "Já o Astra, da OpenAI, virou assunto por supostamente adivinhar senha de celular só olhando os dedos. A tecnologia é parecida; o que muda é quem usa. Bom café!"
+    ]
+  },
+  "paginas": [
+    {"tipo": "reportagem", "secao": "Bastidores", "assunto": "Segurança", "tarja": "Atenção",
+     "titulo": "IA da OpenAI adivinha PIN só olhando o dedo",
+     "ilustracao": "lupa",
+     "paragrafos": [
+       "Uma semana após o lançamento do GPT-6.3 Astra, viralizou um vídeo da startup Intelligence. Com a webcam de um MacBook, ela filmou alguém digitando o PIN com a tela do celular escondida. Em 4 de 5 testes, o Astra acertou em até dez tentativas. O Gemini 4 Neon acertou 1 de 5, e o Claude Opus 5.5 se recusou a participar.",
+       "Calma: não há estudo nem método publicado, e só se testaram PINs de quatro dígitos. Programas que leem teclas pelo movimento existem há décadas."
+     ],
+     "quadro": {"titulo": "Mais vídeos, mesma ressalva", "texto": "Outro vídeo mostra o Astra remontando quatro documentos picados em 20 minutos, segundo o Tecnoblog. Nada foi verificado ainda."},
+     "refs": [
+       {"rotulo": "Tom's Hardware", "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/openais-gpt-6-3-astra-model-can-guess-a-smartphone-password-by-watching-secret-video-input-successful-guess-achieved-in-four-out-of-five-tests-filmed-from-a-macbook-webcam"},
+       {"rotulo": "Tecnoblog", "url": "https://tecnoblog.net/noticias/gpt-6-3-astra-remonta-documentos-picados-em-20-minutos/"}
+     ]},
+
+    {"tipo": "materia", "secao": "Google", "assunto": "Inteligência artificial", "tarja": "Lançamento",
+     "titulo": "A Google lança o Titanium, IA de cibersegurança",
+     "olho": "O Gemini Titanium é o primeiro modelo de fronteira da Google feito só para segurança digital. Segundo a Google, cinco equipes acharam mais de 100 falhas inéditas em 48 horas. O acesso é restrito.",
+     "ilustracao": "cofre",
+     "legenda": "O Titanium só roda para parceiros aprovados.",
+     "paragrafos": [
+       "A Google apresentou o Gemini Titanium, seu primeiro “modelo de fronteira” (o tipo mais avançado de IA) dedicado à segurança digital. Ele foi pensado para sete tarefas: achar falhas, testar se dá para explorá-las, simular invasões, corrigir bugs, analisar vírus, apoiar equipes de segurança e testar outras IAs.",
+       "Segundo a Google, cinco pesquisadores e grupos usaram o modelo por 48 horas e relataram mais de 100 falhas “zero-day” (desconhecidas dos fabricantes) em sistemas críticos da internet. Todas seguem em divulgação responsável. Segundo a empresa, ele supera o GPT Astra, da OpenAI, e o Claude Fable, da Anthropic, em testes de referência. O acesso vem por um novo nível do programa Fairwind, o Beacon, só para parceiros aprovados."
+     ],
+     "quadros": [
+       {"titulo": "Os números da Google",
+        "tabela": {"colunas": ["Teste", "Resultado"],
+                   "linhas": [["SEC-bench Pro", "92,2%"], ["Invasões no Chrome", "63,5%"], ["Pentest vs. Neon", "+14,6 pts"]]}},
+       {"titulo": "E pra você?", "texto": "Por enquanto, nada muda no seu dia a dia: o acesso é só para parceiros aprovados. A ideia é deixar os programas que você usa mais seguros."}
+     ],
+     "refs": [
+       {"rotulo": "Google DeepMind", "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/"},
+       {"rotulo": "TechCrunch", "url": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/"}
+     ]},
+
+    {"tipo": "notas", "secao": "Placas & Memórias", "assunto": "Hardware", "tarja": "Hardware",
+     "titulo": "Memória, SSD e chips roubados", "ilustracao": "memoria", "estilo": "lista",
+     "notas": [
+       {"rotulo": "Memória americana", "texto": "A Apple vai comprar da Micron memória feita nos EUA, a partir de 2028, segundo o Tom's Hardware.", "url": "https://www.tomshardware.com/pc-components/dram/apple-to-procure-american-made-memory-from-micron-starting-in-2028-and-beyond-2030-companies-announce-usd8-5-billion-deal"},
+       {"rotulo": "SSD com prazo", "texto": "Alguns SSDs Micron da família 5X00 caem para 1 MB/s após 65.535 horas ligados, por um bug num contador de 16 bits.", "url": "https://www.tomshardware.com/pc-components/ssds/micron-5x00-ssds-throttle-to-1-mb-s-after-65-535-hours-due-to-a-16-bit-counter-bug-continuous-debug-logging-clogs-controller-resources"},
+       {"rotulo": "Chips roubados", "texto": "A polícia da Califórnia recuperou duas carretas roubadas com US$ 200 milhões em chips da Nvidia. A investigação segue.", "url": "https://www.tomshardware.com/pc-components/gpus/two-stolen-trailers-containing-usd200-million-in-nvidia-chips-recovered-in-california-police-say-investigation-is-ongoing-two-arrested-after-tractor-trailer-reported-on-freeway-pulled-over"}
+     ]},
+
+    {"tipo": "notas", "secao": "Giro das Big Techs", "assunto": "Notas", "titulo": "Giro das Big Techs",
+     "estilo": "colunas",
+     "notas": [
+       {"rotulo": "Google", "texto": "Num acordo de US$ 1 bilhão com a FTC (agência de defesa do consumidor dos EUA), a Google vai deixar escolas desligarem a IA na Busca.", "url": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/"},
+       {"rotulo": "Microsoft", "texto": "Segundo a Microsoft, uma varredura interna de segurança ativou um bug adormecido e causou a pane do Azure no domingo (13), que afetou voos e apps de empresas.", "url": "https://www.geekwire.com/2026/microsoft-says-its-own-security-scan-set-off-sundays-azure-storage-outage/"},
+       {"rotulo": "Meta", "texto": "O Muse, agente de IA da Meta, agora gera imagens e vídeos e pode ser compartilhado nas redes da empresa.", "url": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/"},
+       {"rotulo": "Anthropic", "texto": "O Claude passou a criar widgets personalizados no iPhone e no Android. Está em beta para assinantes Pro, Max e Ultra.", "url": "https://tecnoblog.net/noticias/claude-permite-criar-widgets-personalizados-no-iphone-e-android/"},
+       {"rotulo": "Google no Brasil", "texto": "A Google começou a exibir anúncios nos resumos de IA e no Modo IA da Busca no Brasil.", "url": "https://tecnoblog.net/noticias/google-comeca-a-exibir-anuncios-nos-resumos-de-ia-no-brasil/"},
+       {"rotulo": "Imposto", "texto": "O governo sancionou o Cide-Digital, novo imposto sobre big techs. Vale a partir de abril de 2027 e incide sobre receitas de publicidade e dados.", "url": "https://tecnoblog.net/noticias/comeca-a-valer-o-novo-imposto-sobre-big-techs-veja-o-que-muda/"}
+     ]},
+
+    {"tipo": "cripto", "titulo": "Cripto: roubo e regulação",
+     "notas": [
+       {"rotulo": "Norte-coreanos", "texto": "Segundo o TechCrunch, hackers norte-coreanos roubaram um recorde de US$ 7,4 bilhões em cripto em 2026.", "url": "https://techcrunch.com/2026/12/16/north-korean-hackers-stole-a-record-7-4-billion-in-cryptocurrency-in-2026/"},
+       {"rotulo": "Banco Central", "texto": "O BC vai ampliar o monitoramento das reservas e carteiras das corretoras de cripto, a partir de 1º de janeiro de 2027.", "url": "https://livecoins.com.br/bcb-amplia-monitoramento-sobre-reservas-e-carteiras-de-corretoras-de-criptomoedas/"}
+     ]},
+
+    {"tipo": "comunidade", "titulo": "O que a turma anda escrevendo",
+     "vozes": [
+       {"nome": "Simon Willison", "onde": "blog", "texto": "Publicou o dia 16 do Datasette Advent, sobre o Datasette Enrichments, recurso para aplicar transformações linha a linha em dados.",
+        "links": [{"rotulo": "simonwillison.net", "url": "https://simonwillison.net/2026/Dec/16/datasette-enrichments/"}]},
+       {"nome": "n8brng", "onde": "TabNews", "texto": "Abriu a conversa sobre a CAPES restringindo o uso de IA na pesquisa acadêmica.",
+        "links": [{"rotulo": "TabNews", "url": "https://www.tabnews.com.br/n8brng/capes-restringindo-a-ia-na-pesquisa"}]},
+       {"nome": "Código Fonte TV", "onde": "YouTube", "texto": "Novo vídeo fala sobre a Google suspender contas pelo uso de IA.",
+        "links": [{"rotulo": "YouTube", "url": "https://www.youtube.com/watch?v=gT0fOERTPHk"}]}
+     ]},
+
+    {"tipo": "contracapa",
+     "leituras": [
+       {"titulo": "A IA enfraquece décadas de pesquisa sobre como resolver problemas", "onde": "fast.ai · ensaio", "url": "https://www.fast.ai/posts/2026-12-09-problem-finding/"},
+       {"titulo": "Lições técnicas escalando um portal de streaming na Indonésia com infraestrutura enxuta", "onde": "TabNews · técnico", "url": "https://www.tabnews.com.br/JeffRichard/licoes-tecnicas-escalando-um-portal-de-streaming-de-alto-trafego-na-indonesia-com-infraestrutura-enxuta"},
+       {"titulo": "Redis confirma invasão: backups de 26 bancos de clientes foram levados", "onde": "Redis · segurança", "url": "https://redis.io/blog/security-incident-redis-development-systems-122026/"}
+     ]}
+  ],
+  "glossario": [
+    {"termo": "Zero-day", "categoria": "Segurança", "definicao": "Falha de software que o fabricante ainda não conhece. Não houve dias para corrigi-la."},
+    {"termo": "Modelo de fronteira", "categoria": "IA", "definicao": "Os modelos de IA mais avançados do momento, de empresas como Google, OpenAI e Anthropic."},
+    {"termo": "Pentest", "categoria": "Segurança", "definicao": "Teste de invasão: especialistas atacam um sistema de propósito para achar as brechas antes dos criminosos."},
+    {"termo": "Benchmark", "categoria": "IA", "definicao": "Prova padronizada usada para comparar o desempenho de modelos de IA."},
+    {"termo": "Divulgação responsável", "categoria": "Segurança", "definicao": "Avisar o fabricante sobre uma falha e esperar a correção antes de tornar o caso público."},
+    {"termo": "Red team", "categoria": "Segurança", "definicao": "Equipe que age como atacante para testar as defesas de uma empresa ou de uma IA."},
+    {"termo": "FTC", "categoria": "Big Techs", "definicao": "Agência federal dos EUA que defende o consumidor e fiscaliza a concorrência."},
+    {"termo": "Beta", "categoria": "Produtos", "definicao": "Versão de teste de um recurso, liberada antes do lançamento final e sujeita a falhas."}
+  ]
+}
