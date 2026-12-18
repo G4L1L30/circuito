@@ -1,0 +1,102 @@
+{
+  "capa": {
+    "manchete": "Chip com GPS e trava",
+    "subtitulo": "O secretário de Comércio dos EUA prepara regra para travar chips contrabandeados. Entenda.",
+    "elemento": {"numero": "14", "simbolo": "Si", "nome": "Silício", "detalhe": "28,085"},
+    "chamadas": [
+      {"rotulo": "Bastidores", "texto": "US$ 200 mi em chips da Nvidia roubados"},
+      {"rotulo": "Memória", "texto": "Micron planeja fábrica de US$ 25 bi para HBM"},
+      {"rotulo": "IA", "texto": "Mistral lança dois modelos abertos rivais da China"},
+      {"rotulo": "Cripto", "texto": "Bitcoin a US$ 44,6 mil, quase parado"}
+    ]
+  },
+  "editorial": {
+    "titulo": "Quando o chip tem GPS",
+    "paragrafos": [
+      "Chips de IA valem tanto que viraram alvo de ladrão, de contrabandista e agora de Senado. Hoje a edição conta como os EUA querem saber onde cada um deles está.",
+      "Tem ainda memória em fábrica nova, modelo aberto francês e o Bitcoin de lado. Bom café!"
+    ]
+  },
+  "paginas": [
+    {"tipo": "reportagem", "secao": "Bastidores", "assunto": "Segurança", "tarja": "Caso de polícia",
+     "titulo": "Chips da Nvidia somem de caminhão e de fábrica", "ilustracao": "lupa",
+     "paragrafos": [
+       "Dois casos recentes. Na Califórnia, a polícia de Fontana recuperou chips da Nvidia avaliados em cerca de US$ 200 milhões, levados de dois caminhões parados em pátios. Dois suspeitos foram acusados de furto, e o FBI investiga como possível caso de segurança nacional.",
+       "Em Taiwan, a Ingrasys, subsidiária da Foxconn, demitiu funcionários depois que centenas de chips B200 sumiram da fábrica de Hsinchu, segundo o Nikkei Asia. Eles teriam ido parar na China."
+     ],
+     "quadro": {"titulo": "Por que importa", "texto": "Os EUA proíbem a venda dos chips mais potentes à China. Cada desvio aumenta a pressão do Congresso sobre a Nvidia."},
+     "refs": [
+       {"rotulo": "Ars Technica", "url": "https://arstechnica.com/tech-policy/2026/12/california-cops-arrest-cargo-thieves-accused-of-stealing-nvidia-chips-worth-200m/"},
+       {"rotulo": "Tom's Hardware", "url": "https://www.tomshardware.com/tech-industry/semiconductors/foxconn-fires-subsidiary-employees-for-stealing-nvidia-b200-gpus-ingrasys-workers-accused-of-lifting-hundreds-of-chips-and-selling-them-in-china"}
+     ]},
+
+    {"tipo": "materia", "secao": "Nvidia", "assunto": "Chips e política",
+     "titulo": "O plano de travar chip contrabandeado", "olho": "A ideia surgiu numa audiência no Senado dos EUA, em que o governo foi cobrado pelo contrabando de chips da Nvidia para a China.",
+     "ilustracao": "chip", "legenda": "Chip de IA: o governo quer saber onde ele está.",
+     "paragrafos": [
+       "Na quinta (17), o secretário de Comércio dos EUA, Howard Lutnick, foi ao Senado e fez um anúncio. Disse que o governo prepara uma regra para obrigar fabricantes a pôr no chip um software de localização, \"tipo um GPS\". Se o chip chegar à China, ele \"trava e desliga\".",
+       "Lutnick afirmou que a regra deve sair \"no próximo mês\". Admitiu que o contrabando acontece e que o Comércio tem poucos recursos para barrá-lo. A exigência valeria para todas as fabricantes, não só a Nvidia. Intel e AMD também vendem chips com restrição de exportação. Segundo o TechCrunch, um travamento por engano sairia caríssimo, porque GPUs custam muito."
+     ],
+     "quadros": [
+       {"titulo": "Já existe algo parecido", "texto": "Em novembro, a Nvidia disse que passaria a exigir o Fleet Intelligence dos provedores de nuvem fora dos EUA. O software mostra onde estão as GPUs, mas só rastreia: não trava nada."},
+       {"titulo": "Audiência em janeiro", "texto": "Os senadores Tim Scott e Elizabeth Warren pediram que o presidente do conselho da Nvidia e outros três conselheiros falem em público em janeiro. Se recusarem, haverá intimação."}
+     ],
+     "refs": [
+       {"rotulo": "TechCrunch", "url": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/"},
+       {"rotulo": "Reuters", "url": "https://www.reuters.com/world/lutnick-says-chip-tracking-requirement-works-2026-12-17/"},
+       {"rotulo": "TechCrunch · audiência", "url": "https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year/"}
+     ]},
+
+    {"tipo": "notas", "secao": "Placas & Memórias", "assunto": "Hardware", "tarja": "Hardware",
+     "titulo": "RAM em queda, fábrica nova", "ilustracao": "memoria", "estilo": "lista",
+     "notas": [
+       {"rotulo": "HBM em Nova York", "texto": "A Micron anunciou fábrica de US$ 25 bilhões para empacotar HBM, a memória das placas de IA. Produção só em 2031, com 18 mil empregos.", "url": "https://www.tomshardware.com/tech-industry/semiconductors/micron-announces-usd25-billion-hbm-packaging-facility-in-new-york-state-site-expected-to-begin-production-in-2031-create-18-000-jobs"},
+       {"rotulo": "RAM mais barata?", "texto": "O preço à vista do módulo DDR5 RDIMM de 32 GB caiu cerca de 38% em três meses. Contratos seguem altos.", "url": "https://www.tomshardware.com/pc-components/ddr5/finished-32gb-ddr5-rdimm-spot-prices-fall-roughly-38-percent-signaling-possible-downstream-relief-while-contract-pricing-remains-stubbornly-high"},
+       {"rotulo": "SSD no Japão", "texto": "A Buffalo cortou até 60% o preço de SSDs externos no Japão. Fora de lá, a queda deve ser menor.", "url": "https://www.tomshardware.com/pc-components/ssds/consumer-ssd-prices-finally-start-falling-in-asia-japanese-brand-buffalo-slashes-external-drive-prices-by-up-to-60-percent-as-nand-pricing-falls-globally"},
+       {"rotulo": "TSMC no Texas", "texto": "A TSMC vai erguer fábrica de US$ 22,6 bilhões no condado de Brazos, capaz de chips de 2 nm.", "url": "https://www.tomshardware.com/tech-industry/semiconductors/tsmc-announces-a-usd22-6-billion-2nm-capable-fab-in-texas-third-tsmc-us-facility-is-around-30-miles-from-elon-musks-terafab"}
+     ]},
+
+    {"tipo": "notas", "secao": "Giro das Big Techs", "assunto": "Notas", "titulo": "Giro das Big Techs",
+     "estilo": "colunas",
+     "notas": [
+       {"rotulo": "Thinking Machines", "texto": "A startup de Mira Murati abriu nos EUA uma prévia grátis do Inkling Interaction, IA que ouve, vê e fala ao mesmo tempo. Devs entram em lista de espera.", "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/"},
+       {"rotulo": "Mistral", "texto": "A francesa lançou os modelos abertos Nano e Flash 5. Segundo a empresa, o Flash 5 empata com o V4.1 Flash, do DeepSeek.", "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/"},
+       {"rotulo": "Anthropic", "texto": "O Claude agora aceita voz para disparar tarefas e escrever e-mails, e também traduz conversas ao vivo.", "url": "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/"},
+       {"rotulo": "Meta", "texto": "O modelo de voz do Muse, o assistente de IA da Meta, ficou disponível para desenvolvedores.", "url": "https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app/"},
+       {"rotulo": "OpenAI", "texto": "Segundo a Ars Technica, a OpenAI adiou o alto-falante inteligente e avalia uso em empresas. O gadget não será apresentado este ano.", "url": "https://arstechnica.com/gadgets/2026/12/openai-reportedly-delays-smart-speaker-as-it-mulls-potential-business-use/"},
+       {"rotulo": "Antitruste", "texto": "FTC e Departamento de Justiça dizem que \"acquihires reversos\" exigem aviso e revisão antitruste, segundo a Bloomberg.", "url": "https://www.bloomberg.com/news/articles/2026-12-17/-acquihire-deals-must-face-antitrust-scrutiny-us-agencies-say"}
+     ]},
+
+    {"tipo": "cripto", "titulo": "Bitcoin a US$ 44,6 mil, quase parado",
+     "notas": [
+       {"rotulo": "Receita", "texto": "A Receita publicou a versão 2.0 do leiaute da DeCripto, declaração das corretoras de cripto, e atualizou o manual.", "url": "https://livecoins.com.br/receita-federal-anuncia-decripto-2-0-para-corretoras-de-criptomoedas/"},
+       {"rotulo": "CleanSpark", "texto": "A mineradora vendeu 7.442 bitcoins, cerca de metade das reservas, a preço médio na faixa de US$ 50 mil.", "url": "https://livecoins.com.br/mineradora-cleanspark-anuncia-venda-de-7-442-bitcoins-cerca-de-metade-de-suas-reservas/"}
+     ]},
+
+    {"tipo": "comunidade", "titulo": "O que a turma anda escrevendo",
+     "vozes": [
+       {"nome": "LeomarMiranda", "onde": "TabNews", "texto": "Perdeu o acesso ao Supabase e ao Registro.br e montou um cofre local para guardar os segredos dos projetos.", "links": [{"rotulo": "TabNews", "url": "https://www.tabnews.com.br/LeomarMiranda/perdi-o-acesso-ao-supabase-e-ao-registro-br-entao-fiz-um-cofre-local-para-os-segredos-dos-meus-projetos"}]},
+       {"nome": "annaskokova", "onde": "TabNews", "texto": "Contou que o agente do ChatGPT criou um app de iOS num Mac de verdade em 22 minutos, e ela só digitou a senha.", "links": [{"rotulo": "TabNews", "url": "https://www.tabnews.com.br/annaskokova/o-agente-do-chatgpt-criou-um-app-ios-num-mac-de-verdade-em-22-minutos-eu-so-digitei-a-senha"}]},
+       {"nome": "Simon Willison", "onde": "blog", "texto": "Publicou o dia 17 do Datasette Advent, sobre o Datasette Paper, para documentos markdown colaborativos dentro do Datasette.", "links": [{"rotulo": "simonwillison.net", "url": "https://simonwillison.net/2026/Dec/17/datasette-paper/"}]},
+       {"nome": "Attekita Dev", "onde": "YouTube", "texto": "Novo vídeo pergunta o que acontece com o seu app, já que plataformas de vibe coding estão encerrando serviços.", "links": [{"rotulo": "YouTube", "url": "https://www.youtube.com/watch?v=92NhVQTlLts"}]}
+     ]},
+
+    {"tipo": "contracapa",
+     "leituras": [
+       {"titulo": "Claude Conjectures", "onde": "Anthropic · discussão no Hacker News", "url": "https://www.anthropic.com/conjectures"},
+       {"titulo": "Mistral 5 Nano and Flash", "onde": "Mistral · anúncio técnico", "url": "https://mistral.ai/news/mistral-5/"},
+       {"titulo": "Os modelos abertos tiveram seu momento em 2026: o que saber", "onde": "Ars Technica · explicativo", "url": "https://arstechnica.com/ai/2026/12/open-models-had-a-moment-this-year-heres-what-you-need-to-know-about-them/"},
+       {"titulo": "1Password autofill leaked name, email and partial card numbers", "onde": "Terra Security · segurança", "url": "https://www.terra.security/blog/1leak-1password-autofill-leak"}
+     ]}
+  ],
+  "glossario": [
+    {"termo": "HBM", "categoria": "Hardware", "definicao": "Memória de alta largura de banda, empilhada ao lado do chip. É a que alimenta as placas de IA."},
+    {"termo": "RDIMM", "categoria": "Hardware", "definicao": "Módulo de memória RAM com registrador, usado em servidores."},
+    {"termo": "2 nm", "categoria": "Hardware", "definicao": "Geração de fabricação de chips com transistores minúsculos. Quanto menor, mais eficiente."},
+    {"termo": "Acquihire", "categoria": "Big Techs", "definicao": "Quando uma empresa contrata a equipe de outra, muitas vezes sem comprar a empresa inteira."},
+    {"termo": "Antitruste", "categoria": "Big Techs", "definicao": "Regras que evitam que empresas dominem um mercado e sufoquem a concorrência."},
+    {"termo": "Modelo aberto", "categoria": "IA", "definicao": "IA cujos pesos, os números que formam o modelo, são divulgados para qualquer um baixar e rodar."},
+    {"termo": "Vibe coding", "categoria": "IA", "definicao": "Programar pedindo o código a uma IA em linguagem natural, sem escrever tudo à mão."},
+    {"termo": "Mineradora", "categoria": "Cripto", "definicao": "Empresa que usa computadores para validar transações e ganha bitcoins em troca."}
+  ]
+}
