@@ -1,0 +1,14 @@
+{
+  "execucao_id": "20261219T061032-5299421e",
+  "execucao": "2026-12-19T06:10:32-03:00",
+  "robo": "circuito_diario",
+  "fonte": "techmeme",
+  "nome": "Techmeme",
+  "tipo": "rss",
+  "url": "https://www.techmeme.com/feed.xml",
+  "status": "ok",
+  "itens_lidos": 15,
+  "itens_na_janela": 15,
+  "erro": null,
+  "duracao_ms": 644
+}

@@ -1,0 +1,102 @@
+{
+  "capa": {
+    "manchete": "Anthropic trava pré-treino",
+    "subtitulo": "A empresa vai barrar pesquisa de pré-treino no próximo Opus. O que muda e por quê.",
+    "elemento": {"numero": "05", "simbolo": "Op", "nome": "Opus", "detalhe": "bloqueio"},
+    "chamadas": [
+      {"rotulo": "Nvidia", "texto": "Servidor de IA alugado, não vendido, contra contrabando"},
+      {"rotulo": "Memória", "texto": "Micron tem HBM quase toda vendida para 2027"},
+      {"rotulo": "Google", "texto": "Gemini Helium chega mais barato e rápido"},
+      {"rotulo": "Cripto", "texto": "Bitcoin a US$ 47 mil, com medo extremo"}
+    ]
+  },
+  "editorial": {
+    "titulo": "Um freio, um aluguel e muita memória",
+    "paragrafos": [
+      "Bom dia! No sábado, a IA aparece em dois lados: a Anthropic aperta o freio na pesquisa de pré-treino, e a Nvidia quer alugar chips em vez de vendê-los.",
+      "Enquanto isso, a memória segue cara e o bitcoin sobe, mas o medo continua. Em cinco minutos, você fica em dia."
+    ]
+  },
+  "paginas": [
+    {"tipo": "reportagem", "secao": "Placas & Memórias", "assunto": "Hardware", "tarja": "Novo negócio",
+     "titulo": "Nvidia vai alugar o servidor em vez de vendê-lo", "ilustracao": "gpu",
+     "paragrafos": [
+       "A Nvidia estuda deixar de vender servidores de IA a nuvens no exterior. Segundo a Bloomberg, ela ficaria dona das máquinas Vera Rubin 200 e cobraria pelo uso.",
+       "Os primeiros US$ 5 por GPU-hora (uma placa alugada por uma hora) iriam para a Nvidia. O provedor ficaria com a faixa até cerca de US$ 8, e o excedente seria dividido. O objetivo declarado é frear o desvio de chips para a China."
+     ],
+     "quadro": {"titulo": "No Senado", "texto": "A Comissão Bancária do Senado americano convidou membros do conselho da Nvidia e o diretor jurídico, Tim Teter, para depor em público sobre contrabando de chips de IA."},
+     "refs": [
+       {"rotulo": "Tom's Hardware · aluguel", "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/nvidia-will-charge-usd5-per-gpu-hour-to-rent-ai-servers-to-its-customers-instead-of-selling-them-to-curb-smuggling-to-china-cloud-providers-will-get-a-cut-of-usd3-per-hour-and-profit-sharing-above-usd8-but-nvidia-reportedly-retains-hardware-ownership"},
+       {"rotulo": "Tom's Hardware · Senado", "url": "https://www.tomshardware.com/tech-industry/policy/senate-summons-nvidia-board-members-and-general-counsel-in-chip-smuggling-probe-bis-boss-jeffrey-kessler-also-called-to-give-testimony"}
+     ]},
+
+    {"tipo": "materia", "secao": "Anthropic", "assunto": "Inteligência artificial",
+     "titulo": "Anthropic puxa o freio de mão da IA", 
+     "olho": "A Anthropic quer segurar a IA que ajuda a construir IA mais potente. Segundo a empresa, o freio será impopular, mas é necessário para a segurança.",
+     "ilustracao": "robo", "legenda": "Pré-treino é a primeira etapa de criação de uma IA como o Claude.",
+     "paragrafos": [
+       "A Anthropic vai travar pesquisas sobre pré-treino de modelos de linguagem a partir do próximo Opus. Pré-treino é a primeira etapa para criar uma IA como o Claude. Segundo a empresa, a medida será impopular, mas é a coisa certa pela segurança.",
+       "O bloqueio vale para todo mundo e cobre dados de pré-treino, tokenizadores, arquiteturas, otimizadores e escala, em qualquer tamanho de modelo. O trabalho barrado volta para um modelo anterior do Claude, de forma visível. Desde o Claude Fable 5.2, a Anthropic também mudou o treino dos modelos públicos para frear o avanço dessa habilidade. A empresa admite que algum pedido legítimo será barrado."
+     ],
+     "quadros": [
+       {"titulo": "O que fica livre", "texto": "Programação e aprendizado de máquina em modelos que não são LLMs, como previsão financeira, recomendação e antifraude, não são alvo. Segundo a Anthropic, a maior parte do trabalho com kernels e aprendizado por reforço segue liberada no próximo Opus."},
+       {"titulo": "Por que travar?", "texto": "A empresa teme os multiplicadores de computação: ideias que fazem a IA render o mesmo com menos chips. Elas são difíceis de conter, porque viajam em artigos, em código compartilhado e na troca de emprego dos pesquisadores."}
+     ],
+     "refs": [{"rotulo": "Anthropic", "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research"}]},
+
+    {"tipo": "notas", "secao": "Placas & Memórias", "assunto": "Hardware", "tarja": "Hardware",
+     "titulo": "Falta memória, sobra pedido", "ilustracao": "memoria", "estilo": "lista",
+     "notas": [
+       {"rotulo": "Micron", "texto": "A Micron faturou US$ 63,6 bilhões no trimestre, com margem bruta de 86,7%. A HBM, memória veloz dos chips de IA, está quase toda vendida para 2027.", "url": "https://www.tomshardware.com/pc-components/dram/micron-hits-an-eye-watering-86-7-percent-gross-margin-after-a-621-percent-jump-driven-by-increased-memory-pricing-company-is-already-sold-out-for-2027-and-half-of-2028"},
+       {"rotulo": "Huawei", "texto": "A Huawei pede que clientes tragam a própria HBM. A meta é entregar 2 milhões de chips de IA, mas a produção chinesa de HBM3e cobre só 800 mil.", "url": "https://www.tomshardware.com/tech-industry/semiconductors/chinas-huawei-asks-customers-to-bring-their-own-hbm-memory-as-nvidia-pauses-shipments-targets-2-million-ai-chip-deliveries-but-chinas-homegrown-hbm3e-production-only-enough-for-800-000"},
+       {"rotulo": "RTX 3070 Ti", "texto": "A Gainward começou a vender na China uma RTX 3070 Ti \"nova\", em série limitada.", "url": "https://www.tomshardware.com/pc-components/gpus/nvidias-rtx-3070-ti-is-officially-back-from-the-dead-in-a-limited-run-and-it-costs-more-than-the-rtx-5060"}
+     ]},
+
+    {"tipo": "notas", "secao": "Giro das Big Techs", "assunto": "Notas", "titulo": "Giro das Big Techs",
+     "estilo": "colunas",
+     "notas": [
+       {"rotulo": "Google", "texto": "A Google lançou o Gemini Helium, modelo rápido e barato. Segundo a empresa, ele iguala o Hydrogen usando mais de 40% menos tokens (pedaços de texto que a IA lê e escreve). Preço: US$ 1,50 por milhão de tokens de entrada e US$ 7,50 de saída.", "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/"},
+       {"rotulo": "OpenAI", "texto": "O ChatGPT ganhou chat de vídeo ao vivo: a câmera do celular mostra o que está ao redor, e o app responde com base nisso.", "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/"},
+       {"rotulo": "Meta", "texto": "A Meta lançou o Interests no Muse, seu agente de IA: ele compartilha interesses e preferências de compra com Facebook e Instagram. Segundo o Axios, vem ligado por padrão para novos usuários.", "url": "https://www.axios.com/2026/12/19/meta-muse-ai-ad-targeting-privacy"},
+       {"rotulo": "Antitruste", "texto": "FTC e DOJ, órgãos americanos de defesa da concorrência, dizem que acordos em que a gigante leva o time e a tecnologia de uma startup precisam passar por análise antitruste.", "url": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust"},
+       {"rotulo": "Apple", "texto": "Apple e Micron fecham acordo de US$ 8,5 bilhões para produzir chips nos EUA. Segundo o Tecnoblog, a memória será usada nos modems 5G da Apple a partir de 2028.", "url": "https://tecnoblog.net/noticias/apple-e-micron-fecham-acordo-de-us-85-bilhoes-para-produzir-chips-nos-eua/"},
+       {"rotulo": "Seguros", "texto": "A corretora Marsh recebeu 141 pedidos de seguro cibernético nos EUA em uma semana, mais de dez vezes a média semanal de 2025 (13), segundo o Financial Times.", "url": "https://www.ft.com/content/8989a867-f6e7-4f23-bc87-8c1588f3ee94"}
+     ]},
+
+    {"tipo": "cripto", "titulo": "Bitcoin sobe, mas o medo continua",
+     "notas": [
+       {"rotulo": "Hackers", "texto": "Hackers ligados ao governo norte-coreano levaram 83% de todo o cripto roubado em 2026: US$ 7,4 bilhões, segundo a Tom's Hardware.", "url": "https://www.tomshardware.com/tech-industry/cryptocurrency/state-sponsored-north-korean-hackers-stole-83-of-all-crypto-taken-in-2026-a-single-heist-alone-accounts-for-usd6-36-billion"},
+       {"rotulo": "Binance", "texto": "A Binance proibiu transações com a KuCoin e outras 17 plataformas, após sanções da União Europeia.", "url": "https://livecoins.com.br/binance-proibe-transacoes-com-kucoin-e-outras-17-plataformas-de-criptomoedas-apos-sancoes-da-uniao-europeia/"}
+     ]},
+
+    {"tipo": "comunidade", "titulo": "O que a turma anda escrevendo",
+     "vozes": [
+       {"nome": "Lucas Montano", "onde": "YouTube", "texto": "Em vídeo novo, ele pergunta: se a IA fez o código e funcionou, você precisa entender o que ela fez?",
+        "links": [{"rotulo": "youtube.com", "url": "https://www.youtube.com/watch?v=Q9aBRVRElN0"}]},
+       {"nome": "Código Fonte", "onde": "YouTube", "texto": "O canal questiona se países estão mesmo preparando a população para um apagão digital.",
+        "links": [{"rotulo": "youtube.com", "url": "https://www.youtube.com/watch?v=o0PreUFIvk4"}]},
+       {"nome": "katiabelokon", "onde": "TabNews", "texto": "Uma checagem dizia que microsoft.com tinha DNSSEC, mas a zona nem é assinada. Um aviso sobre confiar demais em verificador automático.",
+        "links": [{"rotulo": "tabnews.com.br", "url": "https://www.tabnews.com.br/katiabelokon/a-checagem-dizia-que-microsoft-com-tinha-dnssec-a-zona-nem-e-assinada"}]},
+       {"nome": "hanbinbincrossdive", "onde": "TabNews", "texto": "Por que o agente de IA dele prefere recusar um clique a tentar de novo automaticamente.",
+        "links": [{"rotulo": "tabnews.com.br", "url": "https://www.tabnews.com.br/hanbinbincrossdive/por-que-meu-agente-prefere-recusar-um-clique-a-tentar-de-novo-automaticamente"}]}
+     ]},
+
+    {"tipo": "contracapa",
+     "leituras": [
+       {"titulo": "Estudo da OpenAI sobre supervisão humana na pesquisa de IA", "onde": "OpenAI · estudo", "url": "https://openai.com/index/human-oversight-of-ai-research"},
+       {"titulo": "Três bugs no parser verificado Rattle, da Anthropic", "onde": "modulovalue · técnico", "url": "https://modulovalue.com/blog/bugs-in-a-verified-parser/"},
+       {"titulo": "O balanço de 2026 da Google: avanços de pesquisa para a era dos agentes", "onde": "Google · balanço", "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/"},
+       {"titulo": "Rodar o Gemma 4 mais rápido no desktop com aceleradores LiteRT", "onde": "Google Developers · técnico", "url": "https://developers.googleblog.com/run-gemma-4-faster-on-desktop-with-new-litert-accelerators/"}
+     ]}
+  ],
+  "glossario": [
+    {"termo": "Pré-treino", "categoria": "IA", "definicao": "A primeira etapa de criação de uma IA: o modelo lê uma enorme quantidade de texto para aprender a língua."},
+    {"termo": "LLM", "categoria": "IA", "definicao": "Modelo de linguagem de grande porte, como o que faz o Claude e o ChatGPT funcionarem."},
+    {"termo": "Token", "categoria": "IA", "definicao": "Pedaço de texto que a IA lê e escreve. Os preços de API costumam ser cobrados por milhão deles."},
+    {"termo": "HBM", "categoria": "Hardware", "definicao": "Memória de alta largura de banda, empilhada junto ao chip, usada nas placas de IA."},
+    {"termo": "GPU-hora", "categoria": "Hardware", "definicao": "Uma placa de vídeo alugada por uma hora. É a unidade de preço do aluguel de servidores de IA."},
+    {"termo": "Margem bruta", "categoria": "Negócios", "definicao": "O que sobra da receita depois de pagar o custo de produzir o que foi vendido."},
+    {"termo": "Antitruste", "categoria": "Negócios", "definicao": "Regras que evitam que empresas grandes demais sufoquem a concorrência."},
+    {"termo": "DNSSEC", "categoria": "Segurança", "definicao": "Assinatura digital para os endereços da internet, que ajuda a evitar que um site seja trocado por outro falso."}
+  ]
+}
