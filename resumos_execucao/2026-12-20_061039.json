@@ -1,0 +1,20 @@
+{
+  "robo": "circuito_diario",
+  "execucao_id": "20261220T061039-259cb1e3",
+  "execucao_inicio": "2026-12-20T06:10:39-03:00",
+  "execucao": "2026-12-20T06:10:39-03:00",
+  "processados": 0,
+  "sucesso": 0,
+  "falha": 0,
+  "etapa": "domingo: sem edição",
+  "edição (data)": "2026-12-20",
+  "edição (número)": null,
+  "tipo de edição": "domingo",
+  "janela (início)": "2026-12-19T06:10:32-03:00",
+  "janela (fim)": "2026-12-20T06:10:39-03:00",
+  "notícias coletadas": null,
+  "notas publicadas": null,
+  "páginas": null,
+  "fontes com falha": null,
+  "teste": null
+}
