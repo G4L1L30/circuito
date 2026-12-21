@@ -1,5 +1,12 @@
 [
   {
+    "data": "2026-12-21",
+    "numero": 49,
+    "manchete": "A IA que fez poesia",
+    "data_extenso": "segunda-feira, 21 de dezembro de 2026",
+    "paginas": 12
+  },
+  {
     "data": "2026-12-19",
     "numero": 48,
     "manchete": "Anthropic trava pré-treino",

@@ -1,0 +1,20 @@
+{
+  "robo": "circuito_diario",
+  "execucao_id": "20261221T061037-d914e71f",
+  "execucao_inicio": "2026-12-21T06:10:37-03:00",
+  "execucao": "2026-12-21T06:12:05-03:00",
+  "processados": 28,
+  "sucesso": 27,
+  "falha": 1,
+  "etapa": "edição publicada",
+  "edição (data)": "2026-12-21",
+  "edição (número)": 49,
+  "tipo de edição": "segunda",
+  "janela (início)": "2026-12-19T06:10:32-03:00",
+  "janela (fim)": "2026-12-21T06:10:37-03:00",
+  "notícias coletadas": 96,
+  "notas publicadas": 12,
+  "páginas": 12,
+  "fontes com falha": "coindesk",
+  "teste": false
+}
