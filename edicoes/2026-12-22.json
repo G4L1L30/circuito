@@ -1,0 +1,103 @@
+{
+ "capa": {
+  "manchete": "Claude 5.6 e as travas",
+  "subtitulo": "Anthropic lança Opus e Sonnet 5.6 pelo mesmo preço, mas com travas em pesquisa de IA.",
+  "elemento": {"numero": "17", "simbolo": "Cl", "nome": "Cloro", "detalhe": "35,45"},
+  "chamadas": [
+   {"rotulo": "Chips", "texto": "Congresso manda ao Trump freio na exportação de chips"},
+   {"rotulo": "Segurança", "texto": "Nadella acusa laboratórios de lucrar com ataques"},
+   {"rotulo": "Hardware", "texto": "DeepSeek gigante roda em RTX 3060 de 12 GB"},
+   {"rotulo": "Cripto", "texto": "Bitcoin a US$ 45,5 mil, medo extremo"}
+  ]
+ },
+ "editorial": {
+  "titulo": "Terça, 22: modelos novos e freios novos",
+  "paragrafos": [
+   "O tema de terça (22) é freio. A Anthropic lançou o Claude 5.6 com travas em áreas de risco, e o Congresso dos EUA mandou ao presidente regras mais duras para exportar chips.",
+   "Tem também RAM, cripto e a turma brasileira. Cinco minutos, um café."
+  ]
+ },
+ "paginas": [
+  {"tipo": "reportagem", "secao": "Bastidores", "assunto": "Chips", "tarja": "Cerco aos chips",
+   "titulo": "O Congresso fecha o cerco aos chips de IA", "ilustracao": "chip",
+   "paragrafos": [
+    "Na segunda (21), a Câmara dos EUA aprovou por 331 a 0 três projetos de controle de exportação de chips, já aprovados pelo Senado. O pacote dá mais poder de fiscalização ao Congresso, endurece regras sobre máquinas de fabricar chips e exige que chips avançados consigam checar onde estão.",
+    "Falta o presidente Donald Trump sancionar. Segundo o The Verge, há votos para derrubar um veto."
+   ],
+   "quadro": {"titulo": "Pano de fundo", "texto": "Segundo o The Verge, o escândalo de segurança na Nvidia deu força aos projetos. A China avisou que pode retaliar, segundo o Tom's Hardware."},
+   "refs": [
+    {"rotulo": "The Verge", "url": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia"},
+    {"rotulo": "Tom's Hardware · China", "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/china-warns-of-retaliation-if-trump-signs-new-export-controls-into-law-legislation-bundles-an-18-month-blackwell-class-ban-smuggling-detection-and-allied-chipmaking-fab-tool-restrictions"}
+   ]},
+
+  {"tipo": "materia", "secao": "Anthropic", "assunto": "Inteligência artificial",
+   "titulo": "Claude 5.6 chega, e as travas também",
+   "olho": "A Anthropic lançou o Opus 5.6 e o Sonnet 5.6 sem mudar preços. Mas os modelos recusam pedidos em biologia, segurança digital, criptografia e pré-treino de IA, e a crítica foi imediata.",
+   "ilustracao": "robo", "legenda": "Opus 5.6 e Sonnet 5.6 chegaram na segunda (21).",
+   "paragrafos": [
+    "Na segunda (21), a Anthropic lançou o Claude Opus 5.6 e o Sonnet 5.6, dois modelos melhores em programar, analisar e desenhar. Os preços não mudaram. O Sonnet 5.6 virou o modelo padrão do plano grátis do claude.ai. Segundo a empresa, o Opus 5.6 também ficou bem melhor em visão e noção de espaço.",
+    "A novidade polêmica são as travas. Os modelos vão barrar ou redirecionar pedidos de biologia, segurança digital, criptografia e pré-treino de IA (a etapa inicial que ensina um modelo a escrever). Na maioria dos casos, o pedido vai para um modelo anterior. A Anthropic admite que a trava está conservadora e pode barrar trabalho legítimo."
+   ],
+   "quadros": [
+    {"titulo": "Preço e promoção", "texto": "O preço por token é igual ao dos modelos 5.5. Até 3 de janeiro, planos pagos elegíveis têm limites de uso até 2 vezes maiores, segundo a Anthropic. Vem também o 3D Builds, para criar modelos 3D."},
+    {"titulo": "A crítica", "texto": "Segundo o The Verge, críticos dizem que a trava de pesquisa em IA atrapalha concorrentes, já que não vale para os modelos internos da Anthropic. A empresa diz que a decisão foi guiada por segurança."},
+    {"titulo": "Ranking", "texto": "Segundo a Artificial Analysis, o Opus 5.6 lidera o seu índice de inteligência. Na versão xhigh, iguala o Fable 5.2 (max) gastando cerca de 10% por tarefa."}
+   ],
+   "refs": [
+    {"rotulo": "Anúncio da Anthropic", "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"},
+    {"rotulo": "The Verge", "url": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions"},
+    {"rotulo": "Artificial Analysis", "url": "https://artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6"}
+   ]},
+
+  {"tipo": "notas", "secao": "Placas & Memórias", "assunto": "Hardware", "tarja": "Hardware",
+   "titulo": "Modelão em placa de entrada", "ilustracao": "gpu", "estilo": "lista",
+   "notas": [
+    {"rotulo": "DeepSeek na RTX 3060", "texto": "O motor Magnitude roda o DeepSeek V4.1 Flash (249 GB) numa RTX 3060 com 12 GB de VRAM, lendo 80% do modelo do SSD. O projeto fala em 6 tokens por segundo.", "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/open-source-ai-engine-squeezes-deepseeks-massive-552-billion-parameter-ai-onto-a-12gb-rtx-3060-by-streaming-80-percent-of-it-from-an-ssd-claims-6-tokens-per-second-with-just-32gb-of-ram"},
+    {"rotulo": "Radeon em promoção", "texto": "Uma varejista japonesa baixou até 29% o preço de placas Radeon RX 9000, antes de rumores de aumento da AMD em janeiro.", "url": "https://www.tomshardware.com/pc-components/gpus/japanese-retailer-slashes-amd-radeon-rx-9000-prices-up-to-29-percent-ahead-of-rumored-january-hikes-two-of-three-rx-9000-deals-sold-out-leaving-a-usd929-rx-9070-xt-oc"},
+    {"rotulo": "Micron e a China", "texto": "A Micron diz não ter acordos estratégicos com empresas chinesas e espera menos de 10% da receita de 2027 vinda de lá.", "url": "https://www.tomshardware.com/tech-industry/semiconductors/micron-says-it-holds-zero-strategic-agreements-with-chinese-firms-company-says-china-expected-to-account-for-less-than-10-percent-of-2027-revenue"}
+   ]},
+
+  {"tipo": "notas", "secao": "Giro das Big Techs", "assunto": "Notas", "titulo": "Giro das Big Techs",
+   "estilo": "colunas",
+   "notas": [
+    {"rotulo": "Anthropic", "texto": "Segundo a empresa, o treino do 'Model 8' acabou em 3 de dezembro. Ela relatou a primeira espera de 14 dias, um 'limite de velocidade' para frear o autoaperfeiçoamento recursivo (IA que melhora a si mesma).", "url": "https://www.anthropic.com/news/piloting-a-speed-limit"},
+    {"rotulo": "Microsoft", "texto": "Em ensaio no blog, Satya Nadella criticou os laboratórios de IA por criarem uma crise de segurança digital e lucrarem com ela. Quer defesa por design e cobrança pelo custo de computação.", "url": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/"},
+    {"rotulo": "OpenAI · segurança", "texto": "A OpenAI lançou o GPT-6.2 Cyber para equipes verificadas do programa Daybreak Red e afrouxou travas para especialistas em defesa. Segundo a empresa, ele supera rivais num teste de exploits (códigos que exploram falhas).", "url": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/"},
+    {"rotulo": "OpenAI · Voyager", "texto": "O programa Voyager dá a parceiros selecionados acesso ao GPT-Ada, modelo ainda inédito, para chips, jogos e robótica. AMD e Epic Games estão entre os primeiros clientes.", "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/openai-voyager-debuts-for-ai-assisted-chip-design-and-the-next-generation-of-game-development-amd-and-epic-games-among-first-customers-using-new-gpt-ada-model"},
+    {"rotulo": "Google", "texto": "O Antigravity, app do Google para gerenciar agentes de programação, chegou ao Android e ao iOS. Não está disponível no Espaço Econômico Europeu, no Reino Unido nem na Suíça.", "url": "https://thenextweb.com/news/antigravity-mobile-app-android-ios-europe"},
+    {"rotulo": "Meta", "texto": "Segundo uma ação judicial, a Meta distribuiu 82 TB de livros piratas via Anna's Archive, com 2.000 servidores da AWS por 21 meses. A empresa é acusada, e o caso segue.", "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/meta-allegedly-seeded-82-tib-of-pirated-books-via-annas-archive-in-largest-known-piracy-operation-lawsuit-claims-2-000-aws-servers-ran-torrents-for-21-months"}
+   ]},
+
+  {"tipo": "cripto", "titulo": "Bitcoin parado, medo extremo",
+   "notas": [
+    {"rotulo": "Coinbase", "texto": "Hackers acessaram dados de clientes da Coinbase guardados por um fornecedor de verificação de identidade. A empresa alerta para phishing (mensagens falsas).", "url": "https://www.theverge.com/tech/1060239/coinbase-data-breach-au10tix"},
+    {"rotulo": "Satoshi", "texto": "Segundo Adam Back, a ideia de que Satoshi Nakamoto morreu é 'pura especulação'. Ele prevê que Satoshi moverá seus bitcoins.", "url": "https://livecoins.com.br/ideia-de-que-satoshi-nakamoto-morreu-e-pura-especulacao-diz-adam-back-a-cobra-ao-prever-que-ele-movera-bitcoins/"}
+   ]},
+
+  {"tipo": "comunidade", "titulo": "O que a turma anda escrevendo",
+   "vozes": [
+    {"nome": "Simon Willison", "onde": "blog", "texto": "Ele comentou o lançamento do Claude 5.6 e, no Datasette Advent, mostrou o datasette-files, plugin de armazenamento e gestão de arquivos.", "links": [{"rotulo": "Claude 5.6", "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/"}, {"rotulo": "Datasette Files", "url": "https://simonwillison.net/2026/Dec/21/datasette-files/"}]},
+    {"nome": "Lucas Montano", "onde": "YouTube", "texto": "Novo vídeo coloca o Amazon Ergo, o GPT e o Claude frente a frente.", "links": [{"rotulo": "YouTube", "url": "https://www.youtube.com/watch?v=TuaWUukN__E"}]},
+    {"nome": "Attekita Dev", "onde": "YouTube", "texto": "No vídeo, ele pediu um jogo 3D estilo GTA ao GPT-6.3 Astra e ao Claude Fable, com a ferramenta Tripo.", "links": [{"rotulo": "YouTube", "url": "https://www.youtube.com/watch?v=gtO6aVOgsBA"}]},
+    {"nome": "0xWill", "onde": "TabNews", "texto": "Apresentou uma loja de jogos em que a IA publica o jogo, mas só depois de você aprovar.", "links": [{"rotulo": "TabNews", "url": "https://www.tabnews.com.br/0xWill/pitch-fiz-uma-loja-de-jogos-em-que-a-ia-publica-o-jogo-mas-nao-sem-voce-aprovar"}]}
+   ]},
+
+  {"tipo": "contracapa",
+   "leituras": [
+    {"titulo": "Claude 5.6 Sonnet e Opus, se a Anthropic deixar", "onde": "Simon Willison · blog", "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/"},
+    {"titulo": "4 mil 'skills' maliciosas no skills.sh entregam um ladrão de senhas para Windows", "onde": "JFrog · segurança", "url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/"},
+    {"titulo": "Como a Anthropic alinha o Claude: dois relatórios técnicos", "onde": "Anthropic · pesquisa", "url": "https://www.anthropic.com/research/aligning-claude"},
+    {"titulo": "Quando a IA pensar melhor que nós, o que nos faz especiais?", "onde": "Ars Technica · ensaio", "url": "https://arstechnica.com/ai/2026/12/when-ai-can-outthink-us-what-still-makes-humans-special/"}
+   ]}
+ ],
+ "glossario": [
+  {"termo": "Pré-treino", "categoria": "IA", "definicao": "Etapa inicial em que um modelo de IA aprende com enormes volumes de texto."},
+  {"termo": "Phishing", "categoria": "Segurança", "definicao": "Golpe que usa mensagens falsas para roubar dados ou senhas."},
+  {"termo": "VRAM", "categoria": "Hardware", "definicao": "Memória da placa de vídeo, onde ficam os dados que ela processa."},
+  {"termo": "SSD", "categoria": "Hardware", "definicao": "Armazenamento rápido sem partes móveis, mais lento que a RAM."},
+  {"termo": "Agente", "categoria": "IA", "definicao": "IA que executa tarefas sozinha, em vários passos."},
+  {"termo": "Exploit", "categoria": "Segurança", "definicao": "Código que se aproveita de uma falha de software para invadir."},
+  {"termo": "Autoaperfeiçoamento", "categoria": "IA", "definicao": "Quando uma IA ajuda a criar versões melhores de si mesma."},
+  {"termo": "Token", "categoria": "IA", "definicao": "Pedaço de texto, como sílaba ou palavra, que o modelo lê e escreve."}
+ ]
+}
