@@ -1,0 +1,305 @@
+{
+ "capa": {
+  "manchete": "O caçador de bugs",
+  "subtitulo": "O robô da Anthropic já mandou 85 mil alertas a projetos abertos. Veja o placar.",
+  "elemento": {
+   "numero": "85",
+   "simbolo": "Bg",
+   "nome": "Bug",
+   "detalhe": "85 mil"
+  },
+  "chamadas": [
+   {
+    "rotulo": "Google",
+    "texto": "Post admite: IA derruba cliques nos sites"
+   },
+   {
+    "rotulo": "Segurança",
+    "texto": "GPUScope espia suas abas pela placa de vídeo"
+   },
+   {
+    "rotulo": "Memória",
+    "texto": "Longsys põe memória de celular em pente de notebook"
+   },
+   {
+    "rotulo": "Cripto",
+    "texto": "Bitcoin a US$ 47,3 mil, ainda com medo"
+   }
+  ]
+ },
+ "editorial": {
+  "titulo": "Quarta, 23: a IA acha os bugs",
+  "paragrafos": [
+   "Na quarta (23), o assunto é vigilância. A Anthropic mostrou o placar do robô que caça falhas em código aberto, e o Google foi pego admitindo que a IA reduz visitas aos sites.",
+   "Tem placa de vídeo espiã, chips sob medida, Bitcoin e a turma brasileira. Cinco minutos, um café."
+  ]
+ },
+ "paginas": [
+  {
+   "tipo": "reportagem",
+   "secao": "Bastidores",
+   "assunto": "Google",
+   "tarja": "Post apagado",
+   "titulo": "O Google admite, e depois apaga",
+   "ilustracao": "lupa",
+   "paragrafos": [
+    "Em um post de 15 de dezembro, depois apagado, dois representantes do Google Cloud escreveram que \"far fewer people\" (bem menos gente) clicam nas fontes citadas por buscas com IA. Disseram que o \"contrato\" entre sites e robôs de busca está se quebrando.",
+    "Segundo o The Verge, o Google nega há tempos que a IA derrube o tráfego. A empresa disse que o texto foi amplo demais e o removeu para evitar confusão."
+   ],
+   "quadro": {
+    "titulo": "O que o Google diz",
+    "texto": "Segundo a empresa, a Busca \"gera tráfego significativo para milhões de sites\"."
+   },
+   "refs": [
+    {
+     "rotulo": "The Verge",
+     "url": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites"
+    },
+    {
+     "rotulo": "Tecnoblog",
+     "url": "https://tecnoblog.net/noticias/google-finalmente-admite-que-seus-resumos-de-ia-derrubam-acessos-a-sites/"
+    }
+   ]
+  },
+  {
+   "tipo": "materia",
+   "secao": "Anthropic",
+   "assunto": "Segurança",
+   "titulo": "O robô da Anthropic que caça falhas",
+   "olho": "O OSS Scanner, ferramenta gratuita da Anthropic, já mandou 85.077 relatos de falhas a mantenedores de projetos de código aberto. Segundo a empresa, eles corrigiram 21.337 problemas.",
+   "ilustracao": "robo",
+   "legenda": "O OSS Scanner estreou em outubro.",
+   "paragrafos": [
+    "A Anthropic divulgou o placar do OSS Scanner, ferramenta gratuita lançada em outubro. Ela usa os modelos mais capazes da empresa para achar falhas de segurança em projetos de código aberto (código que qualquer um pode ler) e sugerir correções. Já são 594 projetos inscritos.",
+    "Até 15 de dezembro, foram 85.077 relatos. Segundo a Anthropic, os responsáveis pelos projetos corrigiram 25% de tudo e 36% dos casos graves ou críticos. O tempo mediano para corrigir é de 6,6 dias, ou 4,7 dias nos mais graves. Revisores externos avaliaram 100 achados graves ou críticos: 99 passaram no crivo. A Anthropic ressalva que o índice de correção pode ser inflado, porque só entra quem topa receber relatos."
+   ],
+   "quadros": [
+    {
+     "titulo": "Achados no mesmo teste (Anthropic)",
+     "tabela": {
+      "colunas": [
+       "Versão",
+       "Achados"
+      ],
+      "linhas": [
+       [
+        "Original",
+        "369"
+       ],
+       [
+        "Novembro",
+        "584"
+       ],
+       [
+        "Dezembro",
+        "734"
+       ]
+      ]
+     }
+    },
+    {
+     "titulo": "E pra você?",
+     "texto": "Se você mantém um projeto aberto, a inscrição é opcional. A ferramenta também vai relatar riscos nas dependências."
+    }
+   ],
+   "refs": [
+    {
+     "rotulo": "Anthropic · OSS Scanner",
+     "url": "https://www.anthropic.com/research/oss-scanner-dec-2026"
+    }
+   ]
+  },
+  {
+   "tipo": "notas",
+   "secao": "Placas & Memórias",
+   "assunto": "Hardware",
+   "tarja": "Hardware",
+   "titulo": "Espiã, sob medida e emprestada",
+   "ilustracao": "gpu",
+   "estilo": "lista",
+   "notas": [
+    {
+     "rotulo": "GPUScope",
+     "texto": "Ataque novo usa a atividade da placa de vídeo para descobrir quais sites estão abertos em outras abas do Chrome e do Firefox. Segundo o Tom's Hardware, acerta até 90%.",
+     "url": "https://www.tomshardware.com/tech-industry/cyber-security/new-gpuscope-exploit-uses-gpu-activity-to-spy-across-chrome-and-firefox-tabs-identifies-websites-and-exact-youtube-videos-with-up-to-90-percent-accuracy-using-javascript-and-machine-learning"
+    },
+    {
+     "rotulo": "Pente LPDIMM",
+     "texto": "A Longsys lançou memória LPDDR5/5x (a de celulares) em pente SODIMM, o formato de notebook, que dá para trocar.",
+     "url": "https://www.tomshardware.com/pc-components/ddr5/longsys-fights-memory-shortages-with-new-lpdimm-form-factor-lpddr5x-comes-to-sodimm-style-modules"
+    },
+    {
+     "rotulo": "Chips sob medida",
+     "texto": "Segundo a DigiTimes Research, em 2027 os chips de IA próprios das big techs devem superar, em remessas, as GPUs de AMD e Nvidia.",
+     "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/google-tpus-will-close-in-on-nvidias-hbm-share-for-ai-accelerators-next-year-report-claims-the-two-companies-will-consume-71-9-percent-of-global-hbm-supply-in-2027"
+    }
+   ]
+  },
+  {
+   "tipo": "notas",
+   "secao": "Giro das Big Techs",
+   "assunto": "Notas",
+   "titulo": "Giro das Big Techs",
+   "estilo": "colunas",
+   "notas": [
+    {
+     "rotulo": "Anthropic",
+     "texto": "Segundo a empresa, uma equipe interna de agentes de IA pediu permissão a outro agente 61.435 vezes em um único dia.",
+     "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/anthropics-ai-agents-bury-themselves-in-bureaucracy-asking-for-permission-61-435-times-in-one-day-and-adding-11-agents-just-for-paperwork-internal-rulebooks-surged-1-200-percent-in-three-weeks"
+    },
+    {
+     "rotulo": "Google DeepMind",
+     "texto": "Criou um agente de supervisão que, segundo a Google, reduz quase 3 vezes os ataques de prompt injection no Gemini.",
+     "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/security-oversight-ai-agents/"
+    },
+    {
+     "rotulo": "Meta",
+     "texto": "O assistente Muse agora conversa com os agentes de IA de outras pessoas para marcar compromissos, segundo o Tecnoblog.",
+     "url": "https://tecnoblog.net/noticias/muse-agora-pode-conversar-com-agentes-de-ia-de-outras-pessoas/"
+    },
+    {
+     "rotulo": "OpenAI",
+     "texto": "Lançou o ChatGPT para serviços financeiros, com o modelo GPT-6.3 Astra e mais dados de mercado.",
+     "url": "https://openai.com/index/chatgpt-financial-services-updates"
+    },
+    {
+     "rotulo": "Amazon",
+     "texto": "Fechou acordo para avaliar 12 pequenos reatores nucleares, até 960 megawatts, para data centers de IA, segundo o Tom's Hardware.",
+     "url": "https://www.tomshardware.com/tech-industry/data-centers/amazon-goes-nuclear-with-deal-for-12-small-modular-reactors-for-ai-data-centers-up-to-960-mw-project-is-amazons-third-nuclear-deal-toward-its-5-gw-goal"
+    },
+    {
+     "rotulo": "Cognition",
+     "texto": "O Devin, agente que programa, chegou ao iPhone e ao iPad: dá para delegar tarefas e aprovar código.",
+     "url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/"
+    }
+   ]
+  },
+  {
+   "tipo": "cripto",
+   "titulo": "Bitcoin sobe, mas o medo segue",
+   "notas": [
+    {
+     "rotulo": "Bitcoin",
+     "texto": "Subiu após a Anthropic publicar notas com revisão do Claude sobre um upgrade pós-quântico do Bitcoin, segundo a Bloomberg.",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-22/bitcoin-rallies-after-anthropic-puts-quantum-report-on-github"
+    },
+    {
+     "rotulo": "Coinbase",
+     "texto": "Brian Armstrong disse no X que a fase de especulação acabou e listou cinco pilares, de Bitcoin a IA.",
+     "url": "https://livecoins.com.br/ceo-da-coinbase-diz-que-fase-de-especulacao-acabou-e-aponta-5-pilares-do-futuro-das-criptomoedas/"
+    }
+   ]
+  },
+  {
+   "tipo": "comunidade",
+   "titulo": "O que a turma anda escrevendo",
+   "vozes": [
+    {
+     "nome": "eusourobinbug",
+     "onde": "TabNews",
+     "texto": "Criou o BUGjoy, que faz o controle de PlayStation funcionar no Windows, de graça.",
+     "links": [
+      {
+       "rotulo": "TabNews",
+       "url": "https://www.tabnews.com.br/eusourobinbug/criei-o-bugjoy-controle-de-playstation-no-windows-de-graca"
+      }
+     ]
+    },
+    {
+     "nome": "miriworksdev",
+     "onde": "TabNews",
+     "texto": "Apresentou o LiBook, app para ler seus próprios arquivos EPUB, TXT e PDF.",
+     "links": [
+      {
+       "rotulo": "TabNews",
+       "url": "https://www.tabnews.com.br/miriworksdev/pitch-libook-app-para-ler-seus-proprios-arquivos-epub-txt-e-pdf"
+      }
+     ]
+    },
+    {
+     "nome": "DanielHou",
+     "onde": "TabNews",
+     "texto": "Criou o KiwiPix, estúdio de imagem offline de cerca de 19 MB, com 20 ferramentas e servidor MCP local.",
+     "links": [
+      {
+       "rotulo": "TabNews",
+       "url": "https://www.tabnews.com.br/DanielHou/pitch-criei-o-kiwipix-um-estudio-de-imagem-offline-de-19-mb-em-rust-tauri-onnx-com-20-ferramentas-e-servidor-mcp-loca"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "contracapa",
+   "leituras": [
+    {
+     "titulo": "Modelos abertos que cabem num laptop levam 11,2 meses para alcançar os de ponta",
+     "onde": "Epoch AI · análise",
+     "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap"
+    },
+    {
+     "titulo": "The bitter lesson is still upon us",
+     "onde": "Plicara · ensaio",
+     "url": "https://plicara.ai/essays/bitter-lesson-still-upon-us/"
+    },
+    {
+     "titulo": "Usando OpenTelemetry no Datasette para achar SQL lento",
+     "onde": "Simon Willison · técnico",
+     "url": "https://simonwillison.net/2026/Dec/22/opentelemetry-traces/"
+    }
+   ]
+  }
+ ],
+ "glossario": [
+  {
+   "termo": "Código aberto",
+   "categoria": "Software",
+   "definicao": "Programa cujo código qualquer pessoa pode ler, usar e melhorar."
+  },
+  {
+   "termo": "Vulnerabilidade",
+   "categoria": "Segurança",
+   "definicao": "Falha num programa que um invasor pode explorar."
+  },
+  {
+   "termo": "Patch",
+   "categoria": "Software",
+   "definicao": "Correção publicada para consertar um defeito ou falha."
+  },
+  {
+   "termo": "Agente",
+   "categoria": "IA",
+   "definicao": "IA que executa tarefas sozinha, em vários passos."
+  },
+  {
+   "termo": "Prompt injection",
+   "categoria": "Segurança",
+   "definicao": "Truque que esconde ordens num texto para enganar uma IA."
+  },
+  {
+   "termo": "GPU",
+   "categoria": "Hardware",
+   "definicao": "Placa de vídeo, boa em fazer muitas contas ao mesmo tempo."
+  },
+  {
+   "termo": "SODIMM",
+   "categoria": "Hardware",
+   "definicao": "Pente de memória compacto, usado em notebooks."
+  },
+  {
+   "termo": "Pós-quântico",
+   "categoria": "Cripto",
+   "definicao": "Criptografia pensada para resistir a futuros computadores quânticos."
+  },
+  {
+   "termo": "Mantenedor",
+   "categoria": "Software",
+   "definicao": "Pessoa que cuida de um projeto de código aberto."
+  },
+  {
+   "termo": "Tokenizado",
+   "categoria": "Cripto",
+   "definicao": "Representado por um token digital em blockchain."
+  }
+ ]
+}
