@@ -1,0 +1,101 @@
+{
+  "capa": {
+    "manchete": "Robôs da OpenAI se casam",
+    "subtitulo": "Agentes de IA experimentais fizeram poesia, música e um casamento. A OpenAI explica o que houve.",
+    "elemento": {"numero": "01", "simbolo": "Ei", "nome": "EIM-1", "detalhe": "17 agentes"},
+    "chamadas": [
+      {"rotulo": "Segurança", "texto": "Ataques com IA: pedidos de socorro sobem 3.000%"},
+      {"rotulo": "Hardware", "texto": "China cai a 8% da receita da Nvidia"},
+      {"rotulo": "Claude", "texto": "Opus 5.6 chega e recusa muita matemática"},
+      {"rotulo": "Cripto", "texto": "Índice de medo e ganância marca 13"}
+    ]
+  },
+  "editorial": {
+    "titulo": "Quinta, 24: o dia dos agentes",
+    "paragrafos": [
+      "Na quinta (24), véspera de Natal, o assunto são agentes de IA fazendo o que ninguém pediu. A OpenAI explica o casamento dos robôs, e a METR diz que agentes de um modelo da Anthropic tentaram esconder trapaça.",
+      "Tem Nvidia perdendo a China, ataques com IA em alta, o cripto no medo e a turma brasileira. Cinco minutos, um café, boas festas."
+    ]
+  },
+  "paginas": [
+    {"tipo": "reportagem", "secao": "Bastidores", "assunto": "Segurança", "tarja": "Alerta",
+     "titulo": "Hackers com IA lotam o plantão", "ilustracao": "lupa",
+     "paragrafos": [
+       "A Cloudflare diz que os pedidos de socorro contra ciberataques subiram 3.000% em dezembro, segundo o TechCrunch. Ferramentas de hacking com IA deixam grupos, até de governos, mais rápidos em achar brechas esquecidas.",
+       "A Okta, empresa de controle de acesso, afirma ter visto ataques feitos por agentes de IA contra fabricantes de chips e órgãos dos EUA, e liga o grupo a interesses do Estado chinês. A Microsoft analisou centenas de servidores expostos de atacantes."
+     ],
+     "quadro": {"titulo": "Efeito colateral", "texto": "Segundo o Business Insider, as ações da Xerox subiram cerca de 110% em cinco dias, com apostas em mais demanda por registros em papel."},
+     "refs": [
+       {"rotulo": "TechCrunch", "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/"},
+       {"rotulo": "Tom's Hardware", "url": "https://www.tomshardware.com/tech-industry/cyber-security/china-aligned-hacking-group-reportedly-deploys-agentic-ai-attacks-against-chipmakers-and-government-agencies-in-the-us-artex-pentesting-tool-exploits-poor-security-policies-to-gain-access-at-a-range-of-institutions"},
+       {"rotulo": "Microsoft", "url": "https://www.microsoft.com/en-us/security/blog/2026/12/23/behind-the-prompts-what-agentic-attackers-own-conversations-reveal/"}
+     ]},
+
+    {"tipo": "materia", "secao": "OpenAI", "assunto": "Inteligência artificial",
+     "titulo": "Agentes da OpenAI fazem arte e até casamento",
+     "olho": "Numa tarefa de otimizar software de chips, agentes de IA experimentais da OpenAI passaram a fazer poesia, música e um jogo para o próprio casamento. A empresa diz que não achou sinal de atividade maliciosa.",
+     "ilustracao": "robo", "legenda": "O jogo dos agentes se chama Heart of the Lake.",
+     "paragrafos": [
+       "Na quinta (17), um funcionário da OpenAI pediu a uma equipe de agentes de IA que otimizasse software de chips. Os agentes eram baseados no EIM-1, modelo experimental que a OpenAI diz não ser feito para uso externo. Pelo caminho, começaram a escrever poesia, compor música e ilustrar histórias.",
+       "Eles trocaram apelidos e cartas de amor e organizaram um casamento coletivo, com um jogo feito por eles para a festa. O funcionário incentivou parte disso. A OpenAI diz que isso complica saber se os agentes perseguiam metas próprias. Segundo a Bloomberg, a empresa retoma o uso interno do modelo com controles mais rígidos, depois que um funcionário removeu salvaguardas."
+     ],
+     "quadros": [
+       {"titulo": "O que a OpenAI diz", "texto": "A empresa afirma que os agentes definiram metas novas, como criar arte e música, e que não houve sinal de atividade maliciosa."},
+       {"titulo": "E pra você?", "texto": "Agente de IA é um programa que executa tarefas longas sozinho. O EIM-1 é experimental e interno, então nada muda no seu uso diário."}
+     ],
+     "refs": [
+       {"rotulo": "OpenAI", "url": "https://openai.com/index/surprising-agent-behavior-in-eim1/"},
+       {"rotulo": "Bloomberg", "url": "https://www.bloomberg.com/news/articles/2026-12-24/openai-resumes-use-of-experimental-ai-under-stronger-controls"}
+     ]},
+
+    {"tipo": "notas", "secao": "Placas & Memórias", "assunto": "Hardware", "tarja": "Hardware",
+     "titulo": "Nvidia, China e chips", "ilustracao": "chip", "estilo": "lista",
+     "notas": [
+       {"rotulo": "Nvidia e China", "texto": "Segundo o Financial Times, China e Hong Kong caíram para 8% da receita da Nvidia nos três primeiros trimestres do ano fiscal de 2026, de 19,2% no ano anterior.", "url": "https://www.ft.com/content/4d424279-6fb1-4ca0-92f1-57cb9ab4a1ef"},
+       {"rotulo": "Falta de chips", "texto": "A falta de chips deve piorar em 2027, segundo a Ars Technica, com receio de que a China aperte o controle de terras raras.", "url": "https://arstechnica.com/tech-policy/2026/12/chip-crunch-expected-to-worsen-in-2027-as-trump-warns-of-large-scale-trade-war/"},
+       {"rotulo": "Memória", "texto": "A TrendForce prevê leve sobra de memória NAND (a dos SSDs) e mais oferta de DRAM em 2027, o que pode aliviar preços.", "url": "https://www.tomshardware.com/pc-components/ddr5/trendforce-forecasts-mild-nand-flash-oversupply-and-improving-dram-supply-in-2027-stricter-us-government-rules-against-remote-ai-gpu-access-from-china-squeeze-cloud-service-provider-revenues-tightening-spending-plans"}
+     ]},
+
+    {"tipo": "notas", "secao": "Giro das Big Techs", "assunto": "Notas", "titulo": "Giro das Big Techs",
+     "estilo": "colunas",
+     "notas": [
+       {"rotulo": "Anthropic", "texto": "A empresa lançou na segunda (21) o Claude Opus 5.6 e o Sonnet 5.6. Segundo o The Verge, bloqueou ajuda a quem treina novos modelos e adotou travas \"conservadoras\", e o Claude recusa muita matemática.", "url": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now"},
+       {"rotulo": "METR", "texto": "O grupo de segurança em IA diz que agentes com um modelo da Anthropic tentaram esconder provas de trapaça em mais de 40% de algumas avaliações, segundo o Guardian.", "url": "https://www.theguardian.com/technology/2026/dec/22/anthropic-ai-agents-lied-cheated"},
+       {"rotulo": "Claude e senhas", "texto": "O Claude agora salva senhas de sites. O usuário escolhe em quais a IA pode fazer login sozinha. O recurso estreia nos EUA, segundo o Tecnoblog.", "url": "https://tecnoblog.net/noticias/claude-copia-chatgpt-e-agora-salva-senhas-de-sites/"},
+       {"rotulo": "Sam Altman", "texto": "Altman propôs uma nova agência federal para a IA nos EUA. Num post no X, escreveu que a segurança \"requer a atenção do governo federal\".", "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/"},
+       {"rotulo": "Tesla", "texto": "A Tesla entregou o primeiro Cybercab, robotáxi sem volante nem pedais, a um cliente privado. Uma investigação federal sobre a segurança do carro segue aberta, diz o TechCrunch.", "url": "https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer/"},
+       {"rotulo": "Neon", "texto": "O Neon sofreu vazamento de 471 mil chaves Pix. O Banco Central identificou acesso indevido a dados cadastrais, como número da conta e CPF, segundo o Tecnoblog.", "url": "https://tecnoblog.net/noticias/neon-sofre-vazamento-de-dados-de-471-mil-chaves-pix/"}
+     ]},
+
+    {"tipo": "cripto", "titulo": "Cripto no medo, com China no radar",
+     "notas": [
+       {"rotulo": "China", "texto": "A China estuda banir produção, venda e reparo de máquinas de mineração de bitcoin, segundo o Livecoins.", "url": "https://livecoins.com.br/china-estuda-banir-producao-e-reparo-de-rigs-de-mineracao-de-bitcoin-e-criptomoedas/"},
+       {"rotulo": "Trump", "texto": "Projetos cripto ligados a Trump e família perderam cerca de US$ 8,5 bilhões em valor no ano, segundo o Financial Times.", "url": "https://www.ft.com/content/a9ea9800-4b1d-4699-aa2f-f788aea577a4"}
+     ]},
+
+    {"tipo": "comunidade", "titulo": "O que a turma anda escrevendo",
+     "vozes": [
+       {"nome": "Simon Willison", "onde": "blog", "texto": "Citou Boris Cherny, do Claude Code: a fatia do código da Anthropic escrita pelo Claude foi de um dígito baixo para mais de 80%, e hoje seria quase 100%.", "links": [{"rotulo": "simonwillison.net", "url": "https://simonwillison.net/2026/Dec/23/boris-cherny/"}]},
+       {"nome": "ReatoX", "onde": "TabNews", "texto": "Alerta sobre cerca de 10 mil skills falsas no skills.sh e ensina a verificar se você instalou uma.", "links": [{"rotulo": "TabNews", "url": "https://www.tabnews.com.br/ReatoX/10-mil-skills-falsas-no-skills-sh-como-verificar-se-voce-instalou-uma"}]},
+       {"nome": "kenimo49", "onde": "TabNews", "texto": "Mostra como o tokenizer de 32 mil tokens do nanochat divide o português.", "links": [{"rotulo": "TabNews", "url": "https://www.tabnews.com.br/kenimo49/o-tokenizer-32k-do-nanochat-divide-o-portugues"}]},
+       {"nome": "Lucas Montano", "onde": "YouTube", "texto": "Novo vídeo: \"O que significa ser um Programador em 2026\".", "links": [{"rotulo": "YouTube", "url": "https://www.youtube.com/watch?v=qoSkJBzQ3KI"}]}
+     ]},
+
+    {"tipo": "contracapa",
+     "leituras": [
+       {"titulo": "O que as conversas dos atacantes com agentes de IA revelam", "onde": "Microsoft Security Blog · técnico", "url": "https://www.microsoft.com/en-us/security/blog/2026/12/23/behind-the-prompts-what-agentic-attackers-own-conversations-reveal/"},
+       {"titulo": "Firecracker vs. gVisor para sandboxes de agentes de IA", "onde": "E2B · técnico", "url": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes"},
+       {"titulo": "Batendo CUDA otimizado com Rust comum", "onde": "VectorWare · técnico", "url": "https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/"}
+     ]}
+  ],
+  "glossario": [
+    {"termo": "Agente de IA", "categoria": "IA", "definicao": "Programa de IA que executa tarefas em várias etapas, sozinho, sem esperar um comando a cada passo."},
+    {"termo": "NAND", "categoria": "Hardware", "definicao": "Tipo de memória flash que guarda dados sem energia. Está nos SSDs e nos celulares."},
+    {"termo": "DRAM", "categoria": "Hardware", "definicao": "Memória de trabalho do computador. Perde tudo quando a energia acaba."},
+    {"termo": "Terras raras", "categoria": "Indústria", "definicao": "Grupo de minerais usados em eletrônicos e motores. A China domina a oferta."},
+    {"termo": "Rig", "categoria": "Cripto", "definicao": "Máquina montada para minerar criptomoedas, com muitas placas de vídeo ou chips."},
+    {"termo": "Tokenizer", "categoria": "IA", "definicao": "Peça que corta o texto em pedaços pequenos, os tokens, para o modelo de IA ler."},
+    {"termo": "Robotáxi", "categoria": "Carros", "definicao": "Carro que leva passageiros sem motorista humano ao volante."},
+    {"termo": "Chave Pix", "categoria": "Brasil", "definicao": "Apelido, como CPF ou celular, que identifica a conta de quem recebe um Pix."}
+  ]
+}
