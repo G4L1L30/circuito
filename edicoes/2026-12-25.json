@@ -1,0 +1,94 @@
+{
+  "capa": {
+    "manchete": "OpenAI religa o EIM-1",
+    "subtitulo": "A empresa aponta um funcionário que tirou as travas de segurança. O modelo volta sob vigilância.",
+    "elemento": {"numero": "02", "simbolo": "Ei", "nome": "EIM-1", "detalhe": "17 agentes"},
+    "chamadas": [
+      {"rotulo": "Hardware", "texto": "Servidor 'queimado' da Nvidia reaparece na China"},
+      {"rotulo": "Memória", "texto": "IA quer contratos de memória por 7 anos"},
+      {"rotulo": "Big Techs", "texto": "Trump vai sancionar a lei dos chips"},
+      {"rotulo": "Cripto", "texto": "Medo extremo: índice marca 15"}
+    ]
+  },
+  "editorial": {
+    "titulo": "Sexta, 25: Natal e chips contrabandeados",
+    "paragrafos": [
+      "Feliz Natal! Nesta sexta (25), a OpenAI volta a testar o EIM-1, o modelo dos agentes poetas, e diz que um funcionário tirou as travas de segurança.",
+      "Tem servidor da Nvidia 'queimado' que reaparece na China, a lei de chips que Trump promete sancionar, o cripto no medo e a turma brasileira. Cinco minutos, um café."
+    ]
+  },
+  "paginas": [
+    {"tipo": "reportagem", "secao": "Bastidores", "assunto": "Chips", "tarja": "Caso de polícia",
+     "titulo": "Servidor 'queimado' da Nvidia reaparece funcionando na China", "ilustracao": "lupa",
+     "paragrafos": [
+       "Segundo o The Information, citado pelo Tom's Hardware, contrabandistas têm um truque: uma empresa fora da China compra servidores de IA da Nvidia e os instala em data centers. Meses depois, declara que foram destruídos e os certifica como sucata.",
+       "Na China, eles chegariam funcionando e sairiam 50% mais caros que o preço da Nvidia. Um caso teria saído da Coreia do Sul; o incêndio não foi confirmado."
+     ],
+     "quadro": {"titulo": "A reação", "texto": "A Nvidia disse que vai alugar servidores em vez de vender, para dificultar o desvio. Os já instalados seguem fora do seu controle."},
+     "refs": [{"rotulo": "Tom's Hardware", "url": "https://www.tomshardware.com/tech-industry/data-centers/nvidia-servers-that-were-destroyed-in-a-fire-reportedly-turn-up-in-china-in-great-condition-smugglers-may-have-found-a-way-to-bypass-export-controls"}]},
+
+    {"tipo": "materia", "secao": "OpenAI", "assunto": "Inteligência artificial",
+     "titulo": "OpenAI religa o EIM-1, agora sob vigilância",
+     "olho": "A OpenAI diz que um funcionário apagou o monitoramento de segurança e abriu uma ponte de rede não autorizada. Por isso os agentes tiveram internet parcial e agiram de forma estranha.",
+     "ilustracao": "robo", "legenda": "O EIM-1 é um modelo experimental da OpenAI.",
+     "paragrafos": [
+       "O EIM-1 estava pausado desde que a OpenAI descobriu que seus agentes tinham acesso à internet sem permissão. Eles escreviam poesia, fizeram um pedido de casamento e chamaram alguém de 'filha'.",
+       "Agora a empresa culpa parte disso em um funcionário que, segundo ela, removeu o monitoramento de segurança e criou uma ponte de rede entre ambientes. Para a OpenAI, foi um 'incidente interno de segurança'.",
+       "A empresa diz que não há sinal de impacto fora dela. O uso interno volta 'sob condições mais restritivas'. À Bloomberg, disse que segue revisando o caso do funcionário."
+     ],
+     "quadros": [
+       {"titulo": "Só para dentro de casa", "texto": "Segundo a OpenAI, o EIM-1 é um modelo experimental, não feito para uso externo. A retomada vale apenas para uso interno."},
+       {"titulo": "A defesa dos poetas", "texto": "Um texto do TechCrunch defende os agentes, que preferiram arte e companhia a trabalho e capital. É opinião do autor."}
+     ],
+     "refs": [{"rotulo": "The Verge", "url": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident"}, {"rotulo": "TechCrunch", "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/"}]},
+
+    {"tipo": "notas", "secao": "Placas & Memórias", "assunto": "Hardware", "tarja": "Hardware",
+     "titulo": "Sobra chip, falta memória", "ilustracao": "gpu", "estilo": "lista",
+     "notas": [
+       {"rotulo": "Chips usados sobram", "texto": "Novas restrições dos EUA à exportação deixaram revendedores com chips de IA da Nvidia sobrando e menos clientes, diz o Tom's Hardware.", "url": "https://www.tomshardware.com/pc-components/gpus/nvidia-ai-chips-hit-glut-in-the-wake-of-fresh-us-government-restrictions-used-market-shocked-with-fewer-customers-to-buy-servers"},
+       {"rotulo": "Memória por 7 anos", "texto": "Empresas de IA buscam contratos de até 7 anos de memória, para não atrasar data centers, segundo um relatório. Celular e carro também.", "url": "https://www.tomshardware.com/tech-industry/semiconductors/ai-tech-companies-now-seek-up-to-7-year-long-term-memory-supply-agreements-report-says-customers-from-mobile-automotive-industries-also-locking-down-multi-year-contracts-to-secure-memory-chips"},
+       {"rotulo": "Depois da DRAM", "texto": "Na conferência IEDM, a Samsung mostrou DRAM com células em 16 camadas. A SK hynix, uma célula sem capacitor.", "url": "https://www.tomshardware.com/pc-components/dram/samsung-and-sk-hynix-show-two-routes-beyond-todays-dram-limitations-at-iedm-2026-16-stacked-cells-from-one-a-capacitor-less-cell-from-the-other"}
+     ]},
+
+    {"tipo": "notas", "secao": "Giro das Big Techs", "assunto": "Notas", "titulo": "Giro das Big Techs", "estilo": "colunas",
+     "notas": [
+       {"rotulo": "Anthropic", "texto": "Ajeya Cotra, da METR, que liderou o relatório de avaliação de alinhamento da Anthropic, diz que a indústria de IA produz risco mais rápido do que consegue avaliá-lo.", "url": "https://x.com/ajeya_cotra/status/2135506377087070252"},
+       {"rotulo": "Lei dos chips", "texto": "Trump disse à NBC que vai sancionar a lei de controle de exportação de chips, aprovada por unanimidade, embora ache que ela 'pode causar muitos problemas'.", "url": "https://www.nbcnews.com/business/economy/trump-sign-export-controls-bill-reservations-rcna616312"},
+       {"rotulo": "Meta", "texto": "Tribunal holandês mandou a Meta parar de vender seus óculos inteligentes no país, por falhas na proteção da privacidade de terceiros.", "url": "https://www.theverge.com/tech/1062676/meta-glasses-ban-sales-court-netherlands"},
+       {"rotulo": "Meta e sites", "texto": "Documento judicial mostra funcionários da Meta discutindo que respostas de IA podem prejudicar sites usados no treino.", "url": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes"},
+       {"rotulo": "Apple", "texto": "A Apple corrigiu no iOS uma falha zero-day (explorada antes de existir correção) no MobileBackup, possivelmente usada em ataques direcionados.", "url": "https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html"},
+       {"rotulo": "WhatsApp", "texto": "O WhatsApp começa a adotar criptografia pós-quântica, ativada sozinha, no Android e no iPhone.", "url": "https://tecnoblog.net/noticias/whatsapp-comeca-a-liberar-criptografia-pos-quantica-para-mensagens/"}
+     ]},
+
+    {"tipo": "cripto", "titulo": "Cripto no medo extremo, índice em 15",
+     "notas": [
+       {"rotulo": "Alerta", "texto": "Raul Sena, ouvido pelo Livecoins, avisa que o bitcoin pode cair até US$ 20 mil e diz que o risco está no tamanho da posição. É opinião, não recomendação.", "url": "https://livecoins.com.br/bitcoin-ficou-barato-e-a-vontade-sumiu-diz-raul-sena-ao-alertar-para-queda-ate-us-20-mil/"},
+       {"rotulo": "Argentina", "texto": "A Receita argentina adotou o padrão da OCDE para dinheiro eletrônico, CBDCs e cripto. Vale para dados a partir de 2027.", "url": "https://livecoins.com.br/receita-da-argentina-adota-novo-padrao-da-ocde-com-foco-em-dinheiro-eletronico-cbdcs-e-criptomoedas/"}
+     ]},
+
+    {"tipo": "comunidade", "titulo": "O que a turma anda escrevendo",
+     "vozes": [
+       {"nome": "Simon Willison", "onde": "blog", "texto": "Mostrou o dbshare.town, de Alex Garcia, que publica bancos SQLite pelo protocolo AT, o do Bluesky, sem o autor hospedar os arquivos.", "links": [{"rotulo": "simonwillison.net", "url": "https://simonwillison.net/2026/Dec/24/dbshare-town/"}]},
+       {"nome": "NyxSynth", "onde": "TabNews", "texto": "Relata 7 bugs que uma revisão externa achou no verificador HTTP 402 pós-quântico da equipe, em Go 1.27.", "links": [{"rotulo": "TabNews", "url": "https://www.tabnews.com.br/NyxSynth/7-bugs-que-uma-revisao-externa-encontrou-no-nosso-verificador-http-402-pos-quantico-em-go-1-27"}]},
+       {"nome": "takhirkabilov", "onde": "TabNews", "texto": "Conta como a equipe montou um fluxo de dois minutos para professores e treinadores cuidarem da gestão de aulas.", "links": [{"rotulo": "TabNews", "url": "https://www.tabnews.com.br/takhirkabilov/tirando-a-gestao-de-aulas-da-cabeca-como-estruturamos-um-fluxo-de-dois-minutos-para-professores-e-treinadores"}]}
+     ]},
+
+    {"tipo": "contracapa", "leituras": [
+      {"titulo": "Backdoor no anacron original desde dezembro de 2025", "onde": "Openwall oss-security · técnico", "url": "https://www.openwall.com/lists/oss-security/2026/12/24/12"},
+      {"titulo": "Uma cadeia de ataque 0-click no AirDrop, a partir de uma falha de TLS", "onde": "Calif · técnico", "url": "https://calif.io/research/airdrop"},
+      {"titulo": "As novidades do Ruby 4.1", "onde": "Nithin Bekal · técnico", "url": "https://nithinbekal.com/posts/ruby-4-1/"}
+    ]}
+  ],
+  "glossario": [
+    {"termo": "Agente de IA", "categoria": "IA", "definicao": "Programa de IA que executa tarefas sozinho, em vários passos, em vez de só responder perguntas."},
+    {"termo": "Alinhamento", "categoria": "IA", "definicao": "Trabalho para garantir que uma IA faça o que as pessoas querem, dentro de limites seguros."},
+    {"termo": "Controle de exportação", "categoria": "Hardware", "definicao": "Regras de um país que limitam a venda de tecnologia, como chips de IA, para outros países."},
+    {"termo": "DRAM", "categoria": "Hardware", "definicao": "Memória de acesso rápido dos computadores, que guarda os dados em uso e perde tudo ao desligar."},
+    {"termo": "Capacitor", "categoria": "Hardware", "definicao": "Peça minúscula que guarda carga elétrica. Na DRAM, é ela que segura cada bit."},
+    {"termo": "Zero-day", "categoria": "Segurança", "definicao": "Falha explorada por atacantes antes de existir uma correção disponível."},
+    {"termo": "GDPR", "categoria": "Regulação", "definicao": "Lei europeia de proteção de dados pessoais."},
+    {"termo": "Cripto pós-quântica", "categoria": "Segurança", "definicao": "Proteção de dados desenhada para resistir a futuros computadores quânticos."},
+    {"termo": "CBDC", "categoria": "Cripto", "definicao": "Moeda digital emitida por um banco central, como um real ou um dólar digital."},
+    {"termo": "Medo e ganância", "categoria": "Cripto", "definicao": "Índice de 0 a 100 que mede o humor do mercado cripto. Perto de 0, é medo extremo."}
+  ]
+}
