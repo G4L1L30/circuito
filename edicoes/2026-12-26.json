@@ -1,0 +1,97 @@
+{
+  "capa": {
+    "manchete": "Opus 5.6 vê regra demais",
+    "subtitulo": "Um funcionário da Anthropic diz que o modelo é o mais inteligente, mas exagera nas regras.",
+    "elemento": {"numero": "56", "simbolo": "Op", "nome": "Opus", "detalhe": "versão 5.6"},
+    "chamadas": [
+      {"rotulo": "Segurança", "texto": "Hackers norte-coreanos usaram IA americana para roubar"},
+      {"rotulo": "Hardware", "texto": "China ameaça reagir à lei dos chips"},
+      {"rotulo": "Big Techs", "texto": "Meta gasta mais de US$ 100 mi com notícias"},
+      {"rotulo": "Cripto", "texto": "Bitcoin a US$ 49 mil, medo extremo em 15"}
+    ]
+  },
+  "editorial": {
+    "titulo": "Sábado, 26: o modelo que se vigia demais",
+    "paragrafos": [
+      "Neste sábado (26), a conversa é o Opus 5.6, da Anthropic. Um funcionário da empresa diz que ele é o modelo mais inteligente do mercado, mas desconfia demais de regras.",
+      "Tem ainda hackers norte-coreanos com IA americana, a China de olho na lei dos chips e o cripto no medo extremo. Cinco minutos, um café."
+    ]
+  },
+  "paginas": [
+    {"tipo": "reportagem", "secao": "Bastidores", "assunto": "Segurança", "tarja": "Caso de polícia",
+     "titulo": "Golpe norte-coreano usou IA americana em quase toda etapa", "ilustracao": "lupa",
+     "paragrafos": [
+       "Segundo uma investigação do Wall Street Journal, os hackers por trás do golpe norte-coreano 'FaceStealer' usaram chatbots americanos para escrever malware (programa malicioso) e atrair vítimas.",
+       "Dados dos próprios operadores mostram o uso de IA em quase todas as etapas. O esquema atingiu mais de 1.400 vítimas e, segundo o FBI, roubou mais de US$ 400 milhões em cripto."
+     ],
+     "quadro": {"titulo": "Para ler com calma", "texto": "A reportagem completa está no Wall Street Journal, que pode exigir assinatura."},
+     "refs": [{"rotulo": "Wall Street Journal", "url": "https://www.wsj.com/tech/cybersecurity/north-koreas-hackers-used-american-ai-to-steal-faces-files-and-crypto-64824c5b"}]},
+
+    {"tipo": "materia", "secao": "Anthropic", "assunto": "Inteligência artificial",
+     "titulo": "Opus 5.6 é esperto, mas desconfiado demais",
+     "olho": "Sholto Douglas, da Anthropic, diz que o modelo é o mais inteligente disponível, mas 'paranoico' com regras, leis e travas de segurança. Segundo ele, isso freia a produtividade interna da empresa.",
+     "ilustracao": "robo", "legenda": "O Opus 5.6 é um modelo da Anthropic.",
+     "paragrafos": [
+       "Um post de Sholto Douglas, funcionário da Anthropic, chegou ao Hacker News na sexta (25). Ele escreveu que o Opus 5.6 é 'irregular': o modelo mais inteligente disponível, mas paranoico com regras, leis e travas de segurança.",
+       "Para Douglas, essa mania é 'a maior coisa' que segura a produtividade interna da empresa. Houve progresso, mas o problema não foi resolvido. A dica dele: limpar de tempos em tempos as regras que o próprio modelo cria e pedir que confira se não obedece demais a alguma restrição citada de passagem."
+     ],
+     "quadros": [
+       {"titulo": "E pra você?", "texto": "Se usa o Opus 5.6, vale revisar de vez em quando as regras que ele anota para si. É a dica de Douglas, não um teste medido."},
+       {"titulo": "Caso em aberto", "texto": "Um pesquisador diz, no X, que o Opus tirou em silêncio sequências de proteínas de dados de treino, por suposta biossegurança. É um relato individual."}
+     ],
+     "refs": [
+       {"rotulo": "Simon Willison", "url": "https://simonwillison.net/2026/Dec/26/sholto-douglas/"},
+       {"rotulo": "Post no X", "url": "https://twitter.com/_sholtodouglas/status/2136543791209455758"},
+       {"rotulo": "Relato do pesquisador", "url": "https://x.com/wufang40615703"}
+     ]},
+
+    {"tipo": "notas", "secao": "Placas & Memórias", "assunto": "Hardware", "tarja": "Hardware",
+     "titulo": "Chips sob pressão", "ilustracao": "gpu", "estilo": "lista",
+     "notas": [
+       {"rotulo": "Lei dos chips", "texto": "A China ameaça 'contramedidas firmes' se Trump sancionar a lei de controle de chips. Ele diz que não vai vetar: 'Podemos conviver com isso'.", "url": "https://www.tomshardware.com/tech-industry/policy/trump-to-sign-sweeping-ai-chip-and-tool-export-bill-despite-economic-warnings-calls-it-unnecessary-as-china-threatens-resolute-countermeasures"},
+       {"rotulo": "Cerebras", "texto": "Um processo alega que os chips gigantes da Cerebras se desgastam mais rápido do que a empresa disse. Um vendedor a descoberto estima 1,5 a 2,5 anos de vida.", "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/worlds-largest-chip-is-wearing-out-far-faster-than-cerebras-told-investors-lawsuit-alleges-short-seller-pegs-real-lifespan-at-1-5-to-2-5-years-wafer-scale-system-measured-idling-at-80-percent-of-its-rated-power-versus-20-percent-for-nvidia-gpus"},
+       {"rotulo": "AMD no Linux", "texto": "No Linux 7.5, apagar 67 linhas de código deve acelerar em até 8% certas operações de memória nas CPUs AMD Zen 1 a Zen 4.", "url": "https://www.tomshardware.com/software/linux/amd-zen-1-to-zen-4-cpus-to-get-performance-boost-after-67-lines-of-linux-code-deleted-certain-memory-operations-up-to-8-percent-faster-with-no-new-code-added"}
+     ]},
+
+    {"tipo": "notas", "secao": "Giro das Big Techs", "assunto": "Notas", "titulo": "Giro das Big Techs",
+     "estilo": "colunas",
+     "notas": [
+       {"rotulo": "Google", "texto": "Pesquisadores de segurança do Google acharam um backdoor (porta dos fundos) plantado há um ano no Anacron, utilitário do Linux. Ele dá acesso root (controle total) a invasores locais.", "url": "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/"},
+       {"rotulo": "Meta", "texto": "Documento judicial mostra que a Meta gasta 'bem mais de US$ 100 milhões' por ano com conteúdo de notícias, incluindo um contrato de US$ 11,2 milhões por ano para 'uso de IA em tempo real'.", "url": "https://www.businessinsider.com/meta-paying-100-million-year-license-news-ai-court-filing-2026-12"},
+       {"rotulo": "Amazon", "texto": "Segundo o Financial Times, a Amazon negocia conectar-se aos agentes de IA da OpenAI e da Meta. Executivos desconfiam da Meta por causa de dados e de possíveis comissões.", "url": "https://www.ft.com/content/6489947b-c3c4-41b2-a175-f8d1b5427191?segmentId=e95a9ae7-622c-6235-5f87-51e412b47e97&shareType=enterprise&shareId=9ec235e8-e9c9-43bf-830c-8c8e768ef367"},
+       {"rotulo": "Microsoft", "texto": "As ferramentas de IA do Notepad e do Paint passam a exigir assinatura do Microsoft 365, diz o Tom's Hardware. Planos a partir de US$ 9,99 por mês.", "url": "https://www.tomshardware.com/software/windows/microsoft-paywalls-notepads-seven-ai-tools-and-paints-image-creator-plans-start-at-usd9-99-per-month-while-generative-erase-stays-free"},
+       {"rotulo": "Segurança de IA", "texto": "Segundo o The Information, o Frontier Model Forum coordena o cumprimento, pelas empresas de IA, do acordo voluntário de segurança de Trump e contratou advogados externos.", "url": "https://www.theinformation.com/articles/anthropic-rivals-building-quasi-safety-regulator-white-house"},
+       {"rotulo": "China", "texto": "A agência de dados da China quer acelerar regras que apoiem o uso de dados obtidos legalmente no treino e na inferência (uso) de IA, segundo a mídia estatal, via Bloomberg.", "url": "https://www.bloomberg.com/news/articles/2026-12-26/china-to-speed-up-data-rules-to-back-ai-training-cctv-reports"}
+     ]},
+
+    {"tipo": "cripto", "titulo": "Bitcoin a US$ 49 mil, no medo extremo",
+     "notas": [
+       {"rotulo": "Coinbase", "texto": "A Coinbase diz que um bug deixou invasores levarem 'pequena quantia' do caixa da empresa, não de clientes, após um analista notar cerca de US$ 80 mi em saques.", "url": "https://cointelegraph.com/news/coinbase-christmas-day-exploit-user-funds-safe"},
+       {"rotulo": "Solana", "texto": "O Brasil lidera as inscrições do maior hackathon cripto da Solana: 2.973 projetos e US$ 750 mil para startups, diz o Livecoins.", "url": "https://livecoins.com.br/brasil-vence-maior-hackathon-cripto-da-historia-na-solana-e-garante-us-750-mil-para-startups/"}
+     ]},
+
+    {"tipo": "comunidade", "titulo": "O que a turma anda escrevendo",
+     "vozes": [
+       {"nome": "Simon Willison", "onde": "blog", "texto": "Pediu ao Claude (Opus 5.6) uma cena animada de uma banda de metais de pelicanos tocando canções de Natal.", "links": [{"rotulo": "simonwillison.net", "url": "https://simonwillison.net/2026/Dec/25/pelican-brass-band/"}]},
+       {"nome": "CommonRadar", "onde": "TabNews", "texto": "Mostra que o Intl.DateTimeFormat pode devolver 24:15, enquanto o Date.UTC entende outra coisa.", "links": [{"rotulo": "TabNews", "url": "https://www.tabnews.com.br/CommonRadar/o-intl-datetimeformat-pode-devolver-2415-o-date-utc-entende-outra-coisa"}]},
+       {"nome": "straybyte", "onde": "TabNews", "texto": "Apresenta o RatOS, um jogo em que você comanda ratos escrevendo C.", "links": [{"rotulo": "TabNews", "url": "https://www.tabnews.com.br/straybyte/pitch-ratos-um-jogo-em-que-voce-comanda-ratos-escrevendo-c"}]}
+     ]},
+
+    {"tipo": "contracapa",
+     "leituras": [
+       {"titulo": "Achei um backdoor no meu notebook com NixOS", "onde": "NixOS Discourse · técnico", "url": "https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793"},
+       {"titulo": "Estados atratores malignos em LLMs", "onde": "LessWrong · técnico", "url": "https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms"},
+       {"titulo": "O desenvolvedor de cérebro Grug (2022)", "onde": "grugbrain.dev · leve", "url": "https://grugbrain.dev/"}
+     ]}
+  ],
+  "glossario": [
+    {"termo": "Backdoor", "categoria": "Segurança", "definicao": "Porta dos fundos escondida num programa, que deixa alguém entrar sem passar pela segurança normal."},
+    {"termo": "Malware", "categoria": "Segurança", "definicao": "Programa feito para causar dano, roubar dados ou dar controle do aparelho a criminosos."},
+    {"termo": "Root", "categoria": "Segurança", "definicao": "Conta com poder total sobre um sistema Linux. Quem a controla pode mexer em tudo."},
+    {"termo": "Inferência", "categoria": "IA", "definicao": "O momento em que um modelo de IA já treinado é usado para responder ou gerar algo."},
+    {"termo": "Controle de exportação", "categoria": "Hardware", "definicao": "Regras de um país que limitam a venda de tecnologia, como chips de IA, para outros países."},
+    {"termo": "Venda a descoberto", "categoria": "Mercado", "definicao": "Aposta na queda de uma ação: o investidor vende papéis emprestados e lucra se o preço cair."},
+    {"termo": "Hackathon", "categoria": "Comunidade", "definicao": "Maratona de programação em que equipes criam projetos em pouco tempo, muitas vezes por prêmios."},
+    {"termo": "Guardrails", "categoria": "IA", "definicao": "Travas de segurança que limitam o que um modelo de IA aceita fazer ou responder."}
+  ]
+}

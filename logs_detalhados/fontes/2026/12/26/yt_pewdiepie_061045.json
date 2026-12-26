@@ -1,0 +1,14 @@
+{
+  "execucao_id": "20261226T061028-44786289",
+  "execucao": "2026-12-26T06:10:45-03:00",
+  "robo": "circuito_diario",
+  "fonte": "yt_pewdiepie",
+  "nome": "PewDiePie (YouTube)",
+  "tipo": "youtube",
+  "url": "https://www.youtube.com/@PewDiePie/videos",
+  "status": "ok",
+  "itens_lidos": 3,
+  "itens_na_janela": 1,
+  "erro": null,
+  "duracao_ms": 586
+}

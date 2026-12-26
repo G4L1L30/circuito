@@ -1,0 +1,14 @@
+{
+  "execucao_id": "20261226T061028-44786289",
+  "execucao": "2026-12-26T06:10:33-03:00",
+  "robo": "circuito_diario",
+  "fonte": "nvidia",
+  "nome": "Nvidia",
+  "tipo": "rss",
+  "url": "https://blogs.nvidia.com/feed/",
+  "status": "ok",
+  "itens_lidos": 18,
+  "itens_na_janela": 0,
+  "erro": null,
+  "duracao_ms": 532
+}
