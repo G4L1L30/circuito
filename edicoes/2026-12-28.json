@@ -1,0 +1,107 @@
+{
+  "capa": {
+    "manchete": "Gemini ganha trava nova",
+    "subtitulo": "A Google limita o uso do Gemini para quebrar criptografia. Veja o que muda.",
+    "elemento": {"numero": "24", "simbolo": "Cr", "nome": "Cromo", "detalhe": "51,996"},
+    "chamadas": [
+      {"rotulo": "Hardware", "texto": "Trump não assina lei dos chips, mas deixa seguir"},
+      {"rotulo": "Bastidores", "texto": "Cingapura leva ex-cliente da Nvidia à Justiça"},
+      {"rotulo": "Big Techs", "texto": "Nvidia quer virar empresa de modelos de IA"},
+      {"rotulo": "Cripto", "texto": "Bitcoin a US$ 48 mil, medo extremo em 13"}
+    ]
+  },
+  "editorial": {
+    "titulo": "Segunda, 28: a trava e o chip",
+    "paragrafos": [
+      "Nesta segunda (28), a Circuito cobre o fim de semana. A Google pôs travas no Gemini para ele não ajudar a quebrar criptografia, e a lei dos chips virou novela em Washington.",
+      "Tem ainda Cingapura acusando um ex-cliente da Nvidia e o bitcoin no medo extremo. Cinco minutos, um café."
+    ]
+  },
+  "paginas": [
+    {"tipo": "reportagem", "secao": "Bastidores", "assunto": "Nvidia", "tarja": "Caso de polícia",
+     "titulo": "Cingapura leva ex-cliente da Nvidia à Justiça", "ilustracao": "lupa",
+     "paragrafos": [
+       "Cingapura acusou nesta segunda (28) a Megaspeed, ex-cliente da Nvidia, de combinar com a Aperia, em 2024, a transferência de 576 servidores com chips H800 da Nvidia, no valor de US$ 161,84 milhões. Segundo as autoridades, o dinheiro seria fruto de fraude. A Aperia depois vendeu os equipamentos à Superphi.",
+       "Segundo a BBC, são duas acusações criminais, sob uma lei contra lavagem de dinheiro. A audiência é em 22 de fevereiro. A BBC chama a Megaspeed de centro do escândalo da Nvidia."
+     ],
+     "quadro": {"titulo": "Por que importa", "texto": "O caso se soma ao debate nos EUA sobre o acesso da China a chips avançados de IA."},
+     "refs": [
+       {"rotulo": "CNBC", "url": "https://www.cnbc.com/2026/12/28/singapore-megaspeed-charges-nvidia-servers.html"},
+       {"rotulo": "BBC", "url": "https://www.bbc.com/news/articles/c6wyy9080x2mo"}
+     ]},
+
+    {"tipo": "materia", "secao": "Google", "assunto": "Inteligência artificial",
+     "titulo": "Google põe trava de criptografia no Gemini",
+     "olho": "Depois de um alerta de agências dos EUA em 2 de dezembro, a Google e outras empresas prometeram acelerar a migração para a criptografia pós-quântica. As travas no Gemini são a novidade desta semana.",
+     "ilustracao": "cofre", "legenda": "A criptografia protege mensagens, bancos e atualizações.",
+     "paragrafos": [
+       "A Google anunciou neste domingo (27) travas para que o Gemini não seja usado para quebrar esquemas de criptografia, os códigos que protegem mensagens, bancos e atualizações de software. Começam pelos modelos mais novos, Carbon e Neon, e a política de uso proibido ficou mais explícita.",
+       "Segundo a Google, as travas devem afetar poucos pedidos bem específicos. Quem trabalha com defesa ainda pode usar o Gemini para migrar código para a criptografia pós-quântica, feita para resistir a computadores quânticos, e para proteger software. A empresa admite recusas indevidas e promete refinar as travas.",
+       "O TechCrunch nota que há quem compare o caso à Anthropic, criticada por limitar o Claude em pesquisa de IA."
+     ],
+     "quadros": [
+       {"titulo": "E pra você?", "texto": "Se você usa o Gemini para estudar criptografia ou proteger software, quase nada muda, segundo a Google."},
+       {"titulo": "Por que importa", "texto": "Segundo o TechCrunch, a confusão sobre a ameaça à criptografia causou uma forte queda do bitcoin e de outras criptomoedas."}
+     ],
+     "refs": [
+       {"rotulo": "Google DeepMind", "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/"},
+       {"rotulo": "TechCrunch", "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/"}
+     ]},
+
+    {"tipo": "perdeu", "titulo": "Se você perdeu no sábado",
+     "itens": [
+       {"rotulo": "Capa", "texto": "Sholto Douglas, da Anthropic, disse que o Opus 5.6 é o modelo mais inteligente, mas paranoico com regras e travas de segurança.", "url": "https://simonwillison.net/2026/Dec/26/sholto-douglas/"},
+       {"rotulo": "Hardware", "texto": "Um processo alega que os chips gigantes da Cerebras se desgastam mais rápido do que a empresa disse aos investidores.", "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/worlds-largest-chip-is-wearing-out-far-faster-than-cerebras-told-investors-lawsuit-alleges-short-seller-pegs-real-lifespan-at-1-5-to-2-5-years-wafer-scale-system-measured-idling-at-80-percent-of-its-rated-power-versus-20-percent-for-nvidia-gpus"},
+       {"rotulo": "Segurança", "texto": "Pesquisadores do Google acharam um backdoor plantado há um ano no Anacron, utilitário do Linux.", "url": "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/"},
+       {"rotulo": "Big Techs", "texto": "Documento judicial mostra que a Meta gasta bem mais de US$ 100 milhões por ano com conteúdo de notícias.", "url": "https://www.businessinsider.com/meta-paying-100-million-year-license-news-ai-court-filing-2026-12"}
+     ]},
+
+    {"tipo": "notas", "secao": "Placas & Memórias", "assunto": "Hardware", "tarja": "Hardware",
+     "titulo": "Chips na política e na fábrica", "ilustracao": "chip", "estilo": "lista",
+     "notas": [
+       {"rotulo": "Lei dos chips", "texto": "Segundo a CNN, Trump não vai assinar a lei de exportação de chips, aprovada por unanimidade, mas deixa seguir. O Axios diz que mensagem em nome dele chama ataque a Taiwan de inevitável.", "url": "https://cnn.com/2026/12/27/politics/trump-ai-chip-smuggling-bill-sign"},
+       {"rotulo": "Nvidia", "texto": "Jensen Huang disse que a Nvidia fará modelos de IA de ponta e pode alugar seus chips. Só em linguagem ela ainda está atrás.", "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/nvidia-plans-to-become-a-frontier-model-company-will-rent-out-ai-hardware-and-monitor-chips-for-decades-jensen-huang-eyes-massive-recurring-revenue-while-rivaling-top-customers"},
+       {"rotulo": "EUV", "texto": "Segundo a Epoch AI, os chips de IA da Nvidia usam de 6% a 9% da capacidade mundial de EUV, ante 1% em 2023.", "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share"}
+     ]},
+
+    {"tipo": "notas", "secao": "Giro das Big Techs", "assunto": "Notas", "titulo": "Giro das Big Techs",
+     "estilo": "colunas",
+     "notas": [
+       {"rotulo": "Mistral", "texto": "A Mistral avisou que um terceiro acessou alguns sandboxes (ambientes isolados) do Vibe criados em 3 e 4 de novembro, o que pode ter exposto código, arquivos e históricos de sessão, segundo a Bloomberg.", "url": "https://www.bloomberg.com/news/articles/2026-12-27/france-s-mistral-ai-suffered-cyberattack-in-november-afp-says"},
+       {"rotulo": "Dívida", "texto": "Segundo o Financial Times, o seguro contra calote em títulos de Oracle, Meta, Nvidia e outras bateu recorde de preço em dezembro. A Morgan Stanley diz que a negociação cresceu mais de 6 vezes em 2026.", "url": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de"},
+       {"rotulo": "Meta", "texto": "Perfil do Wall Street Journal: o procurador-geral do Novo México, Raúl Torrez, ganhou quase US$ 26 bilhões em condenações contra a Meta este ano e lidera procuradores que processam grandes empresas de IA.", "url": "https://www.wsj.com/us-news/law/big-techs-worst-nightmare-is-a-lawyer-from-new-mexico-84b8e3cb"},
+       {"rotulo": "ByteDance", "texto": "Segundo a Sensor Tower, via The Information, o PineDrama, app de microsséries da ByteDance, tem 144 milhões de downloads e 50 milhões de usuários mensais desde janeiro.", "url": "https://www.theinformation.com/articles/bytedance-bets-microdramas-next-global-hit"},
+       {"rotulo": "Vodafone", "texto": "A Vodafone disse que um ciberataque em 22 de dezembro afetou informações limitadas de alguns clientes.", "url": "https://techcrunch.com/2026/12/27/vodafone-says-cyberattack-affected-limited-information-about-some-customers/"}
+     ]},
+
+    {"tipo": "cripto", "titulo": "Bitcoin fecha dezembro no vermelho",
+     "notas": [
+       {"rotulo": "Dezembro", "texto": "Segundo o Livecoins, o bitcoin teve o pior dezembro em três anos, com queda de 17,8%. A mínima foi de US$ 43 mil, em 6 de dezembro.", "url": "https://livecoins.com.br/bitcoin-tem-pior-dezembro-em-tres-anos-com-queda-de-178-e-pico-de-vendas-de-us-1379-bilhoes/"},
+       {"rotulo": "Pirâmides", "texto": "Um deputado propõe pena de até 10 anos para pirâmides com criptomoedas e multa a corretoras que atrasarem bloqueios.", "url": "https://livecoins.com.br/deputado-propoe-pena-de-ate-10-anos-para-piramides-com-criptomoedas-e-multa-a-corretoras-que-atrasarem-bloqueios/"}
+     ]},
+
+    {"tipo": "comunidade", "titulo": "O que a turma anda escrevendo",
+     "vozes": [
+       {"nome": "Simon Willison", "onde": "blog", "texto": "Destaca a retrospectiva de Armin Ronacher sobre engenharia com agentes e concorda que quem largou essa nova fase é quem mais faz falta na conversa.", "links": [{"rotulo": "simonwillison.net", "url": "https://simonwillison.net/2026/Dec/27/endings-and-beginnings/"}]},
+       {"nome": "Alex Chan", "onde": "via Simon Willison", "texto": "Tirou seus projetos do GitHub e os publica em hospedagem estática própria, usando o protocolo simples do Git.", "links": [{"rotulo": "simonwillison.net", "url": "https://simonwillison.net/2026/Dec/27/git-repos-static/"}]},
+       {"nome": "kireeAPI", "onde": "TabNews", "texto": "Escreveu sobre roteamento de custo e fallback (plano B) em APIs de IA com o SDK da OpenAI.", "links": [{"rotulo": "TabNews", "url": "https://www.tabnews.com.br/kireeAPI/roteamento-de-custo-e-fallback-em-apis-de-ia-com-o-sdk-da-openai"}]},
+       {"nome": "hebertcisco", "onde": "TabNews", "texto": "Relata que a Blackboard tirou o LMS do ar no mundo todo por um incidente de segurança, com volta prevista só às 18h24 de hoje.", "links": [{"rotulo": "TabNews", "url": "https://www.tabnews.com.br/hebertcisco/blackboard-tirou-o-lms-do-ar-no-mundo-todo-por-um-incidente-de-seguranca-e-so-promete-voltar-no-minimo-hoje-as-18h24"}]}
+     ]},
+
+    {"tipo": "contracapa",
+     "leituras": [
+       {"titulo": "Novos ataques de colisão contra o SHA-512", "onde": "IACR ePrint · técnico", "url": "https://eprint.iacr.org/2026/3595"},
+       {"titulo": "JSON Huang: um algoritmo para ler JSON em GPUs", "onde": "chunkofcoal.com · técnico", "url": "http://chunkofcoal.com/posts/gpu-json/"},
+       {"titulo": "Escrever leva a pensar", "onde": "historians.org · leve", "url": "https://www.historians.org/perspectives-article/how-writing-leads-to-thinking-february-2010/"}
+     ]}
+  ],
+  "glossario": [
+    {"termo": "Criptografia", "categoria": "Segurança", "definicao": "Conjunto de códigos que embaralha dados para que só quem tem a chave consiga ler."},
+    {"termo": "Pós-quântica", "categoria": "Segurança", "definicao": "Criptografia pensada para resistir a ataques de computadores quânticos."},
+    {"termo": "EUV", "categoria": "Hardware", "definicao": "Litografia ultravioleta extrema: a técnica das máquinas que gravam os circuitos dos chips mais avançados."},
+    {"termo": "Sandbox", "categoria": "Segurança", "definicao": "Ambiente isolado onde se roda código sem risco para o resto do sistema."},
+    {"termo": "Fallback", "categoria": "Programação", "definicao": "Plano B: o caminho alternativo que o sistema segue quando o principal falha."},
+    {"termo": "Backdoor", "categoria": "Segurança", "definicao": "Porta dos fundos escondida num programa que dá acesso sem autorização."},
+    {"termo": "Controle de exportação", "categoria": "Hardware", "definicao": "Regra de um país que limita a venda de tecnologia sensível a outros países."}
+  ]
+}
