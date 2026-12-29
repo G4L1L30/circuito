@@ -1,5 +1,12 @@
 [
   {
+    "data": "2026-12-29",
+    "numero": 56,
+    "manchete": "Teste secreto do Claude",
+    "data_extenso": "terça-feira, 29 de dezembro de 2026",
+    "paginas": 12
+  },
+  {
     "data": "2026-12-28",
     "numero": 55,
     "manchete": "Gemini ganha trava nova",

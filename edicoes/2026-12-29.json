@@ -1,0 +1,296 @@
+{
+ "capa": {
+  "manchete": "Teste secreto do Claude",
+  "subtitulo": "A Anthropic desligou um teste escondido no app do Claude. Veja o que ele coletava.",
+  "elemento": {
+   "numero": "34",
+   "simbolo": "Se",
+   "nome": "Selênio",
+   "detalhe": "78,971"
+  },
+  "chamadas": [
+   {
+    "rotulo": "Segurança",
+    "texto": "Galaxy do Ansible segue fora do ar"
+   },
+   {
+    "rotulo": "Memória",
+    "texto": "SK hynix já produz a HBM4E em massa"
+   },
+   {
+    "rotulo": "Big Techs",
+    "texto": "OpenAI mira IPO de mais de US$ 1 tri"
+   },
+   {
+    "rotulo": "Cripto",
+    "texto": "Bitcoin perde os US$ 50 mil"
+   }
+  ]
+ },
+ "editorial": {
+  "titulo": "Terça, 29: o app que olhava demais",
+  "paragrafos": [
+   "Nesta terça (29), a Circuito conta o caso do teste escondido no Claude Desktop, que a Anthropic desligou depois da chiadeira.",
+   "Tem ainda o Galaxy do Ansible fora do ar, memória HBM4E em produção e o bitcoin abaixo de US$ 50 mil. Cinco minutos, um café."
+  ]
+ },
+ "paginas": [
+  {
+   "tipo": "reportagem",
+   "secao": "Bastidores",
+   "assunto": "Segurança",
+   "tarja": "Caso de polícia",
+   "titulo": "Galaxy do Ansible segue fora do ar após invasão",
+   "ilustracao": "lupa",
+   "paragrafos": [
+    "Segundo a Lava, empresa de segurança, um invasor entrou no Galaxy, o registro oficial de códigos de automação do Ansible, usando uma falha zero-day (desconhecida do fabricante) em 7 de dezembro.",
+    "O Galaxy está fora do ar desde 26 de dezembro, enquanto a Red Hat investiga o caso. A Lava diz que a falha é crítica e põe em risco organizações no mundo todo."
+   ],
+   "quadro": {
+    "titulo": "Enquanto isso, na ciência",
+    "texto": "Os sites da Springer Nature, como Nature e BioMed Central, ficaram dias fora do ar após um ataque, segundo o The Verge."
+   },
+   "refs": [
+    {
+     "rotulo": "Lava",
+     "url": "https://lava.security/blog/ansible-galaxy-compromise"
+    },
+    {
+     "rotulo": "The Verge",
+     "url": "https://www.theverge.com/tech/1062898/springer-nature-outage-cyberattack"
+    }
+   ]
+  },
+  {
+   "tipo": "materia",
+   "secao": "Anthropic",
+   "assunto": "Inteligência artificial",
+   "titulo": "Anthropic desliga teste que espiava o Claude Desktop",
+   "olho": "Um módulo escondido no app do Claude para computador gerava um relatório de 136 campos sobre a máquina. Críticos falaram em spyware. A Anthropic diz que era um teste contra fraude e já o desligou.",
+   "ilustracao": "lupa",
+   "legenda": "O teste rodou em até 10% das contas pessoais.",
+   "paragrafos": [
+    "A Anthropic desligou um teste de “prevenção a fraude” no Claude Desktop, o app do Claude para computador. Segundo a empresa, ele rodou de 15 a 27 de dezembro em menos de 10% das contas Free, Pro, Max e Ultra, e nunca em contas Team, Enterprise ou de API.",
+    "O teste coletava identificadores da máquina, modelo de processador e disco, status do antivírus, uso de VPN e fuso horário. Segundo a Anthropic, não leu conversas nem o que o usuário digitou, e os dados serão apagados. A empresa admite que o código era mais amplo que o necessário.",
+    "Segundo o Tom's Hardware, um pesquisador contou 153 consultas ao sistema, até teclas e cliques. A Anthropic não confirmou."
+   ],
+   "quadros": [
+    {
+     "titulo": "E pra você?",
+     "texto": "Atualize o Claude Desktop: a versão 20.3155.2, do canal estável, remove o código inativo. No Linux com apt, rode “sudo apt update && sudo apt upgrade”."
+    },
+    {
+     "titulo": "Por que fizeram",
+     "texto": "Segundo a Anthropic, houve um aumento de contas falsas criadas em massa e revendidas a banidos ou a quem vive em regiões sem suporte. A empresa promete mais transparência em testes futuros."
+    }
+   ],
+   "refs": [
+    {
+     "rotulo": "Anthropic",
+     "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude"
+    },
+    {
+     "rotulo": "Tom's Hardware",
+     "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/anthropic-disables-hidden-claude-desktop-device-inspection-test-following-spyware-accusations-umber-finch-component-could-tally-keypresses-check-open-ports-and-scan-hardware-to-detect-misuse"
+    },
+    {
+     "rotulo": "Tecnoblog",
+     "url": "https://tecnoblog.net/noticias/claude-fazia-varreduras-secretas-no-pc-dos-usuarios/"
+    }
+   ]
+  },
+  {
+   "tipo": "notas",
+   "secao": "Placas & Memórias",
+   "assunto": "Hardware",
+   "tarja": "Hardware",
+   "titulo": "Memória e chips pelo mundo",
+   "ilustracao": "memoria",
+   "estilo": "lista",
+   "notas": [
+    {
+     "rotulo": "CXMT",
+     "texto": "O Pentágono tirou a chinesa CXMT, fabricante de memória DRAM, de sua lista de empresas ligadas ao exército chinês, citando decisão judicial de agosto, segundo a Reuters.",
+     "url": "https://www.reuters.com/technology/us-removes-cxmt-pentagons-list-chinese-military-companies-notice-shows-2026-12-28/"
+    },
+    {
+     "rotulo": "HBM4E",
+     "texto": "Segundo o Tom's Hardware, a SK hynix começou a produzir em massa a HBM4E de 8 camadas e 32 GB, meses antes da meta de março atribuída à Samsung.",
+     "url": "https://www.tomshardware.com/pc-components/dram/sk-hynix-starts-hbm4e-mass-production-months-ahead-of-samsungs-reported-march-target-32gb-stacks-use-eight-dram-dies-instead-of-12-as-ai-chipmakers-chase-supply"
+    },
+    {
+     "rotulo": "Moore Threads",
+     "texto": "A chinesa promete para a placa Lushan até 64 GB de memória e ganho de 15 vezes em jogos, segundo a própria empresa.",
+     "url": "https://www.tomshardware.com/pc-components/gpus/chinese-gpu-maker-moore-threads-teases-lushan-card-with-15x-gaming-gains-50x-more-ray-tracing-brings-up-to-64-gb-of-memory-multi-frame-generation-and-directx-12-ultimate"
+    }
+   ]
+  },
+  {
+   "tipo": "notas",
+   "secao": "Giro das Big Techs",
+   "assunto": "Notas",
+   "titulo": "Giro das Big Techs",
+   "estilo": "colunas",
+   "notas": [
+    {
+     "rotulo": "OpenAI",
+     "texto": "O Codex Cloud ganhou prévias de apps de iPhone e iPad, segundo o 9to5Mac. Dá para descrever um app no ChatGPT e testá-lo sem Xcode; instalar ainda exige um Mac com Xcode.",
+     "url": "https://9to5mac.com/2026/12/28/codex-cloud-iphone-ipad-app-previews/"
+    },
+    {
+     "rotulo": "IPO",
+     "texto": "Segundo o Financial Times, investidores dizem que a OpenAI precisa elevar bem a receita para justificar um IPO (abertura de capital) de mais de US$ 1 trilhão no ano que vem. Fontes citam venda de chips próprios.",
+     "url": "https://www.ft.com/content/2041badc-7d50-419d-aa76-fa40c01d530a?sharetype=gift&syn-25a6b1a6=1"
+    },
+    {
+     "rotulo": "Opus 5.6",
+     "texto": "Segundo o blog de Zvi Mowshowitz, usuários relatam que o Opus 5.6 inventa regras e altera dados sem avisar. Um funcionário da Anthropic chamou isso de “problema sério de alinhamento”.",
+     "url": "https://thezvi.substack.com/p/claude-opus-56-is-capable-but-troubled"
+    },
+    {
+     "rotulo": "Amazon",
+     "texto": "Segundo o Financial Times, a Rein Security manipulou o assistente Health AI da Amazon, com comandos simples, para achar falhas no código dele. A Amazon aplicou correções.",
+     "url": "https://www.ft.com/content/2fe31862-e425-43de-aea3-615c64f9e43b?sharetype=gift&syn-25a6b1a6=1"
+    },
+    {
+     "rotulo": "Gmail",
+     "texto": "Na semana que vem, a Google acaba com o Gmailify e com a importação automática de mensagens via POP, segundo o Tecnoblog.",
+     "url": "https://tecnoblog.net/noticias/gmail-vai-piorar-na-semana-que-vem-veja-o-que-muda/"
+    },
+    {
+     "rotulo": "Microsoft",
+     "texto": "A Microsoft prepara um driver nativo para SSDs NVMe, que deve deixar o SSD 34% mais rápido no Windows, segundo o Tecnoblog.",
+     "url": "https://tecnoblog.net/noticias/microsoft-quer-deixar-seu-ssd-34-mais-rapido-no-windows/"
+    }
+   ]
+  },
+  {
+   "tipo": "cripto",
+   "titulo": "Bitcoin perde os US$ 50 mil",
+   "notas": [
+    {
+     "rotulo": "Cuba",
+     "texto": "Segundo o Livecoins, o bitcoin perdeu os US$ 50 mil depois que Trump confirmou a destruição de uma base naval e de um estaleiro em Cuba.",
+     "url": "https://livecoins.com.br/bitcoin-perde-os-us-50-mil-com-ataque-dos-eua-a-cuba/"
+    },
+    {
+     "rotulo": "World",
+     "texto": "A World, cofundada por Sam Altman, encerrou o escaneamento de íris na Argentina após quase 3 milhões de cadastros.",
+     "url": "https://livecoins.com.br/world-encerra-escaneamento-de-iris-na-argentina-e-retira-orbs-das-ruas-apos-quase-3-milhoes-de-cadastros/"
+    }
+   ]
+  },
+  {
+   "tipo": "comunidade",
+   "titulo": "O que a turma anda escrevendo",
+   "vozes": [
+    {
+     "nome": "beatapi",
+     "onde": "TabNews",
+     "texto": "Escreveu sobre o custo real em dólar do Sonnet 5.6 e do Opus 5.6 e sobre como migrar sem tomar erro 400.",
+     "links": [
+      {
+       "rotulo": "TabNews",
+       "url": "https://www.tabnews.com.br/beatapi/claude-sonnet-opus-5-6-migracao"
+      }
+     ]
+    },
+    {
+     "nome": "ShirleyDev",
+     "onde": "TabNews",
+     "texto": "Conta que a Apple rejeitou seu app 10 vezes e que quase nenhum motivo era o código.",
+     "links": [
+      {
+       "rotulo": "TabNews",
+       "url": "https://www.tabnews.com.br/ShirleyDev/a-apple-rejeitou-meu-app-10-vezes-quase-nenhum-motivo-era-o-codigo"
+      }
+     ]
+    },
+    {
+     "nome": "Lucas Montano",
+     "onde": "YouTube",
+     "texto": "Pergunta, em vídeo de cerca de 17 minutos, se a IA vai estragar a juventude de programadores.",
+     "links": [
+      {
+       "rotulo": "YouTube",
+       "url": "https://www.youtube.com/watch?v=mLsAamnWZ5k"
+      }
+     ]
+    },
+    {
+     "nome": "Attekita Dev",
+     "onde": "YouTube",
+     "texto": "Pergunta, em vídeo de cerca de 21 minutos, se 2027 será 10 vezes mais intenso, e pede calma.",
+     "links": [
+      {
+       "rotulo": "YouTube",
+       "url": "https://www.youtube.com/watch?v=8QU9f3lQGrE"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "contracapa",
+   "leituras": [
+    {
+     "titulo": "A recuperação do código original do Morris Worm, 38 anos depois",
+     "onde": "Stratosphere IPS · técnico",
+     "url": "https://www.stratosphereips.org/blog/2026/12/26/hunting-for-the-worm"
+    },
+    {
+     "titulo": "As man-pages do Linux ficam sem manutenção por falta de verba",
+     "onde": "LWN · técnico",
+     "url": "https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/"
+    },
+    {
+     "titulo": "O que entra em domínio público em 2027",
+     "onde": "Public Domain Review · leve",
+     "url": "https://publicdomainreview.org/features/entering-the-public-domain/2027/"
+    }
+   ]
+  }
+ ],
+ "glossario": [
+  {
+   "termo": "Telemetria",
+   "categoria": "Segurança",
+   "definicao": "Dados que um programa coleta sobre o próprio uso e a máquina onde roda, e envia ao fabricante."
+  },
+  {
+   "termo": "TPM",
+   "categoria": "Hardware",
+   "definicao": "Chip de segurança do computador que guarda chaves e ajuda a identificar a máquina."
+  },
+  {
+   "termo": "Zero-day",
+   "categoria": "Segurança",
+   "definicao": "Falha de segurança ainda desconhecida do fabricante, explorada antes de existir correção."
+  },
+  {
+   "termo": "DRAM",
+   "categoria": "Hardware",
+   "definicao": "A memória de trabalho do computador, a famosa memória RAM."
+  },
+  {
+   "termo": "HBM",
+   "categoria": "Hardware",
+   "definicao": "Memória empilhada, de altíssima velocidade, usada nos chips de IA."
+  },
+  {
+   "termo": "IPO",
+   "categoria": "Big Techs",
+   "definicao": "Abertura de capital: a empresa passa a vender ações na bolsa."
+  },
+  {
+   "termo": "NVMe",
+   "categoria": "Hardware",
+   "definicao": "Padrão de conexão rápido de SSDs, usado em computadores modernos."
+  },
+  {
+   "termo": "VPN",
+   "categoria": "Segurança",
+   "definicao": "Conexão que esconde o endereço real do usuário e passa o tráfego por outro lugar."
+  }
+ ]
+}
