@@ -1,0 +1,293 @@
+{
+  "capa": {
+    "manchete": "Google sofre invasão",
+    "subtitulo": "Invasor copiou código de dois modelos Gemini 4. Veja o que o Google diz.",
+    "elemento": {
+      "numero": "32",
+      "simbolo": "Ge",
+      "nome": "Germânio",
+      "detalhe": "72,630"
+    },
+    "chamadas": [
+      {
+        "rotulo": "Meta",
+        "texto": "Gravação vaza e chefe de IA da Meta recua"
+      },
+      {
+        "rotulo": "Placas",
+        "texto": "Placa chinesa com 96 GB mira a RTX 5080"
+      },
+      {
+        "rotulo": "Chips",
+        "texto": "Google quer igualar a Nvidia em chips em 2027"
+      },
+      {
+        "rotulo": "Cripto",
+        "texto": "Possível ataque leva R$ 38 mi da Brasil Bitcoin"
+      }
+    ]
+  },
+  "editorial": {
+    "titulo": "Quarta, 30: o Google também foi invadido",
+    "paragrafos": [
+      "Nesta quarta (30), a Circuito conta a invasão ao ambiente de testes do Gemini e a gravação que fez o chefe de IA da Meta pedir desculpas.",
+      "Tem ainda placa chinesa com 96 GB, o Google de olho no trono da Nvidia e corretoras brasileiras sob ataque. Cinco minutos, um café."
+    ]
+  },
+  "paginas": [
+    {
+      "tipo": "reportagem",
+      "secao": "Bastidores",
+      "assunto": "Big Techs",
+      "tarja": "Fora do script",
+      "titulo": "Chefe de IA da Meta falou demais em evento",
+      "ilustracao": "lupa",
+      "paragrafos": [
+        "Segundo o New York Times, Alexandr Wang, de 29 anos, chefe de IA da Meta, disse a fundadores de startups, num evento privado, que a IA vai “obviamente” superar os humanos e será melhor que eles em montar negócios. Falou em termos duros da humanidade e chamou o Llama 4 de “modelo ruim”.",
+        "Wang pediu desculpas pela linguagem e disse que os trechos foram tirados de contexto."
+      ],
+      "quadro": {
+        "titulo": "Do outro lado",
+        "texto": "A Greenoaks, firma de capital de risco que fez o evento, diz que foi um exercício deliberado de cenários provocativos e hipotéticos."
+      },
+      "refs": [
+        {
+          "rotulo": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording"
+        },
+        {
+          "rotulo": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/"
+        }
+      ]
+    },
+    {
+      "tipo": "materia",
+      "secao": "Google",
+      "assunto": "Inteligência artificial",
+      "titulo": "Google admite invasão no ambiente de testes",
+      "olho": "Um invasor entrou num ambiente de testes do Gemini na quinta (24) e na sexta (25) e copiou código de dois modelos. O Google diz que dados de clientes e modelos inéditos ficaram a salvo.",
+      "ilustracao": "cofre",
+      "legenda": "O Google diz que os produtos seguem funcionando normalmente.",
+      "paragrafos": [
+        "O Google contou que sofreu uma invasão num ambiente de testes na nuvem que hospedava modelos Gemini, na quinta (24) e na sexta (25). Segundo a empresa, o invasor explorou uma falha ligada à credencial (a senha de acesso) de um funcionário e copiou código de duas versões do Gemini 4: Hydrogen e Carbon.",
+        "Segundo o Google, a segurança barrou o acesso, e não há sinais de adulteração dos modelos, de ajuda interna nem de acesso a dados de clientes, usuários ou treinamento. Os modelos inéditos não foram tocados, diz a empresa, que investiga o caso com as autoridades.",
+        "O Google afirma ainda ter visto várias tentativas de copiar ou extrair código de modelos de IA, dela e de outras empresas."
+      ],
+      "quadros": [
+        {
+          "titulo": "E pra você?",
+          "texto": "Segundo o Google, dados de clientes e de usuários não foram acessados, e os produtos e as operações seguem normais."
+        },
+        {
+          "titulo": "Destilar o quê?",
+          "texto": "Destilar é treinar um modelo copiando as respostas de outro. Contra isso, o Google diz usar detecção automática, amostragem antidestilação e bloqueio rápido de contas."
+        }
+      ],
+      "refs": [
+        {
+          "rotulo": "Google",
+          "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/"
+        }
+      ]
+    },
+    {
+      "tipo": "notas",
+      "secao": "Placas & Memórias",
+      "assunto": "Hardware",
+      "tarja": "Hardware",
+      "titulo": "Placa chinesa, contrabando e memória",
+      "ilustracao": "gpu",
+      "estilo": "lista",
+      "notas": [
+        {
+          "rotulo": "Moore Threads",
+          "texto": "A chinesa apresentou a S180, placa que promete desempenho de RTX 5080 e 96 GB de memória de vídeo para IA local, segundo a própria empresa.",
+          "url": "https://www.tomshardware.com/pc-components/gpus/moore-threads-s180-graphics-card-touts-rtx-5080-class-performance-with-96gb-of-vram-new-high-end-chinese-gpu-promises-to-do-it-all-for-gaming-and-local-ai"
+        },
+        {
+          "rotulo": "RTX 5090",
+          "texto": "Segundo o Tom's Hardware, placas com selo de garantia coreano apareceram em Shenzhen, na China, por US$ 12 mil: o triplo do preço.",
+          "url": "https://www.tomshardware.com/pc-components/gpus/south-korea-emerges-as-a-new-route-for-rtx-5090-smuggling-into-china-gpus-reportedly-surface-with-korean-market-warranty-stickers"
+        },
+        {
+          "rotulo": "Memória de lado",
+          "texto": "Pesquisadores japoneses propõem empilhar 48 chips DRAM de lado: cubos de 84 GB e 3,1 TB/s, no estilo da HBM.",
+          "url": "https://www.tomshardware.com/pc-components/dram/researchers-stand-48-dram-dies-on-edge-aim-to-put-336gb-of-memory-directly-atop-a-gpu-rivals-hbm4e-without-tsvs-targets-84gb-and-3-1-tb-s-per-stack-at-less-than-half-the-energy"
+        }
+      ]
+    },
+    {
+      "tipo": "notas",
+      "secao": "Giro das Big Techs",
+      "assunto": "Notas",
+      "titulo": "Giro das Big Techs",
+      "estilo": "colunas",
+      "notas": [
+        {
+          "rotulo": "Anthropic",
+          "texto": "A chiadeira com o teste do Claude Desktop abalou o discurso de segurança da empresa, diz a CNBC. O CEO da CrowdStrike, George Kurtz, resumiu: “Confiança. Ganha em gotas. Perdida em baldes.”",
+          "url": "https://www.cnbc.com/2026/12/30/anthropic-claude-privacy-backlash.html"
+        },
+        {
+          "rotulo": "China",
+          "texto": "Segundo o Tecnoblog, laboratórios de IA chineses adotam o movimento “No Claude” e limitam o acesso de seus modelos à tecnologia da Anthropic.",
+          "url": "https://tecnoblog.net/noticias/laboratorios-da-china-adotam-no-claude-e-se-posicionam-contra-anthropic/"
+        },
+        {
+          "rotulo": "Google",
+          "texto": "Segundo a Reuters, fontes dizem que o Google deve igualar a Nvidia em volume de chips de IA em fabricantes como a TSMC em 2027.",
+          "url": "https://www.reuters.com/world/nvidias-grip-ai-market-loosens-huangs-troubles-persist-2026-12-29/"
+        },
+        {
+          "rotulo": "OpenAI",
+          "texto": "Segundo o The Information, a Oracle tomou até US$ 15,7 bi emprestados da Broadcom e pretende comprar os chips Jalapeño, feitos pela OpenAI com a Broadcom.",
+          "url": "https://www.theinformation.com/articles/oracle-borrowing-16-billion-buy-openais-jalapeno-chips"
+        },
+        {
+          "rotulo": "Capex",
+          "texto": "Segundo a Visible Alpha, Amazon, Alphabet, Meta, Microsoft e Oracle vão investir juntas US$ 1,2 tri em 2027, mais que todas as outras empresas do S&P 500 somadas.",
+          "url": "https://www.ft.com/content/ff4d3c82-e08a-4ffb-958d-26a6047f9a55"
+        },
+        {
+          "rotulo": "OpenAI Foundation",
+          "texto": "Cumpriu, três meses antes, a meta de destinar US$ 1 bi a mais de 200 organizações e já desembolsou cerca de um terço, segundo o Financial Times.",
+          "url": "https://www.ft.com/content/9501090c-d801-4741-a4af-e69341dad080"
+        }
+      ]
+    },
+    {
+      "tipo": "cripto",
+      "titulo": "Corretoras brasileiras sob ataque",
+      "notas": [
+        {
+          "rotulo": "Brasil Bitcoin",
+          "texto": "Segundo o Livecoins, um possível ataque hacker teria levado R$ 38 milhões em cripto da corretora. Site e app estão fora do ar para clientes.",
+          "url": "https://livecoins.com.br/possivel-ataque-hacker-contra-corretora-brasil-bitcoin-leva-r-38-milhoes-em-cripto-da-empresa/"
+        },
+        {
+          "rotulo": "Ripio",
+          "texto": "A parceira do Mercado Livre suspendeu serviços após invasão ao computador de um desenvolvedor. O CEO nega perda de fundos.",
+          "url": "https://livecoins.com.br/corretora-de-criptomoedas-parceira-do-mercado-livre-ripio-suspende-servicos-apos-invasao-a-computador-de-desenvolvedor-e-barra-ataque-com-uso-de-ia/"
+        }
+      ]
+    },
+    {
+      "tipo": "comunidade",
+      "titulo": "O que a turma anda escrevendo",
+      "vozes": [
+        {
+          "nome": "sshen",
+          "onde": "TabNews",
+          "texto": "Relata o susto de expor o MySQL na internet: no dia seguinte, os dados estavam sequestrados.",
+          "links": [
+            {
+              "rotulo": "TabNews",
+              "url": "https://www.tabnews.com.br/sshen/expus-o-mysql-na-internet-no-dia-seguinte-meus-dados-estavam-sequestrados"
+            }
+          ]
+        },
+        {
+          "nome": "hebertcisco",
+          "onde": "TabNews",
+          "texto": "Alerta: o PHP 8.2 perde o suporte de segurança em 31 de dezembro, e quem usa o PPA antigo do Ubuntu já ficou sem as correções de dezembro.",
+          "links": [
+            {
+              "rotulo": "TabNews",
+              "url": "https://www.tabnews.com.br/hebertcisco/php-8-2-perde-o-suporte-de-seguranca-em-31-de-dezembro-e-quem-usa-o-ppa-antigo-do-ubuntu-ja-ficou-sem-as-correcoes-de-dezembro"
+            }
+          ]
+        },
+        {
+          "nome": "Simon Willison",
+          "onde": "blog",
+          "texto": "Usou o Skydive, da OpenAI, para controlar o Bambu Studio no Mac por voz: descreveu um objeto 3D em voz alta e mandou para a impressora. Chamou de a experiência mais Jarvis que já teve.",
+          "links": [
+            {
+              "rotulo": "simonwillison.net",
+              "url": "https://simonwillison.net/2026/Dec/30/jarvis/"
+            }
+          ]
+        },
+        {
+          "nome": "Lucas Montano",
+          "onde": "YouTube",
+          "texto": "Novo vídeo de 20 minutos avalia o trabalho do Opus 5.6.",
+          "links": [
+            {
+              "rotulo": "YouTube",
+              "url": "https://www.youtube.com/watch?v=MFrxwRgb5GI"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "contracapa",
+      "leituras": [
+        {
+          "titulo": "Um bug de 26 anos na glibc dá acesso root sem senha",
+          "onde": "Wakefield · técnico",
+          "url": "https://wakefield.co/research/glibc-local-privilege-escalation"
+        },
+        {
+          "titulo": "ConfusedTCP: corrupção remota de memória do kernel Linux na configuração padrão",
+          "onde": "oss-security · técnico",
+          "url": "https://www.openwall.com/lists/oss-security/2026/12/29/9"
+        },
+        {
+          "titulo": "A IA vai ficar mais barata de usar e mais cara de construir em 2027",
+          "onde": "TechCrunch · análise",
+          "url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/"
+        },
+        {
+          "titulo": "Código-fonte do Windows 3.1 vaza com piadas sobre Trump e Bill Gates",
+          "onde": "Tecnoblog · curiosidade",
+          "url": "https://tecnoblog.net/noticias/codigo-fonte-do-windows-3-1-vaza-na-web-com-piadas-sobre-trump-e-bill-gates/"
+        }
+      ]
+    }
+  ],
+  "glossario": [
+    {
+      "termo": "Credencial",
+      "categoria": "Segurança",
+      "definicao": "Conjunto de dados de acesso, como usuário e senha, que prova quem você é a um sistema."
+    },
+    {
+      "termo": "Destilação",
+      "categoria": "IA",
+      "definicao": "Treinar um modelo menor ou novo imitando as respostas de outro."
+    },
+    {
+      "termo": "GPU",
+      "categoria": "Hardware",
+      "definicao": "Placa de vídeo: chip feito para fazer muitas contas ao mesmo tempo, usado em jogos e em IA."
+    },
+    {
+      "termo": "VRAM",
+      "categoria": "Hardware",
+      "definicao": "Memória da placa de vídeo. Quanto mais, maiores os modelos de IA que cabem nela."
+    },
+    {
+      "termo": "DRAM",
+      "categoria": "Hardware",
+      "definicao": "Memória de trabalho dos computadores, que guarda o que está em uso no momento."
+    },
+    {
+      "termo": "HBM",
+      "categoria": "Hardware",
+      "definicao": "Memória empilhada em camadas, colada ao chip, usada nos aceleradores de IA."
+    },
+    {
+      "termo": "TSMC",
+      "categoria": "Hardware",
+      "definicao": "Fabricante taiwanesa que produz chips por encomenda para Nvidia, Google e outras."
+    },
+    {
+      "termo": "Capex",
+      "categoria": "Negócios",
+      "definicao": "Gasto de uma empresa em investimentos de longo prazo, como data centers e chips."
+    }
+  ]
+}
