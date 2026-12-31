@@ -1,0 +1,277 @@
+{
+ "capa": {
+  "manchete": "Cripto sob alerta",
+  "subtitulo": "A NSA aponta os códigos que a IA pode quebrar. Coinbase perde US$ 87,5 milhões.",
+  "elemento": {
+   "numero": "14",
+   "simbolo": "Si",
+   "nome": "Silício",
+   "detalhe": "28,085"
+  },
+  "chamadas": [
+   {
+    "rotulo": "Criptografia",
+    "texto": "NSA lista os códigos vulneráveis a descobertas da IA"
+   },
+   {
+    "rotulo": "Cripto",
+    "texto": "Coinbase perde US$ 87,5 milhões num ataque de Natal"
+   },
+   {
+    "rotulo": "Hardware",
+    "texto": "Chinesa mostra memória sobre chip com 32 TB/s"
+   },
+   {
+    "rotulo": "Google",
+    "texto": "FBI investiga o roubo de código do Gemini 4"
+   }
+  ]
+ },
+ "editorial": {
+  "titulo": "Fim de ano, cadeado novo",
+  "paragrafos": [
+   "A última edição de 2026 tem um assunto só, em três versões: segurança. A NSA diz quais códigos a IA pode quebrar, a Coinbase perdeu dinheiro por um bug e o Google segue explicando a invasão.",
+   "Feliz 2027. Amanhã tem mais."
+  ]
+ },
+ "paginas": [
+  {
+   "tipo": "reportagem",
+   "secao": "Bastidores",
+   "assunto": "Cripto",
+   "tarja": "Natal no vermelho",
+   "titulo": "O bug de Natal que custou US$ 87,5 milhões",
+   "ilustracao": "cofre",
+   "paragrafos": [
+    "Segundo a Coinbase, um atacante levou cerca de US$ 87,5 milhões do dinheiro da própria corretora em 25 de dezembro. Foi o dinheiro da empresa, não o de clientes.",
+    "A brecha estava na forma como a Coinbase credita depósitos em Solana (uma rede de criptomoedas). O invasor testou o método por meses antes do golpe, segundo a empresa, conforme a CoinDesk."
+   ],
+   "quadro": {
+    "titulo": "O que vale notar",
+    "texto": "A falha não estava na rede Solana, mas no sistema que a corretora usa para lançar depósitos."
+   },
+   "refs": [
+    {
+     "rotulo": "CoinDesk",
+     "url": "https://www.coindesk.com/business/2026/12/30/coinbase-says-solana-deposit-bug-behind-usd87-5-million-hack-of-corporate-funds"
+    }
+   ]
+  },
+  {
+   "tipo": "materia",
+   "secao": "Segurança",
+   "assunto": "Criptografia",
+   "titulo": "A NSA diz quais cadeados a IA abre",
+   "olho": "A agência de segurança dos EUA listou os algoritmos de criptografia que, segundo ela, correm risco diante de descobertas feitas com IA. O pedido é migrar mais rápido para os padrões pós-quânticos.",
+   "ilustracao": "cofre",
+   "legenda": "Criptografia é o cadeado matemático que protege mensagens e senhas.",
+   "paragrafos": [
+    "Na quarta (30), a NSA, agência de segurança dos Estados Unidos, divulgou os algoritmos de criptografia que considera vulneráveis a descobertas assistidas por IA, segundo a Reuters. Entram na lista os baseados em P-256 e o Ed25519.",
+    "Algoritmo, aqui, é a receita matemática que embaralha dados. A agência pede uma transição mais rápida para a PQC, a criptografia pós-quântica.",
+    " Em outra frente, autoridades americanas pediram que organizações protejam já sistemas que usam quatro categorias de criptografia, segundo a Nextgov. Citam o DSA, grupos Diffie-Hellman antigos e a criptografia baseada em emparelhamentos."
+   ],
+   "quadros": [
+    {
+     "titulo": "O que a lista cita",
+     "texto": "P-256 e Ed25519 (NSA, segundo a Reuters). DSA, Diffie-Hellman antigos e emparelhamentos (agências, segundo a Nextgov)."
+    },
+    {
+     "titulo": "E pra você?",
+     "texto": "Nada muda hoje no seu celular. O recado é para quem mantém sistemas: revisar quais algoritmos usa e planejar a troca."
+    }
+   ],
+   "refs": [
+    {
+     "rotulo": "Reuters",
+     "url": "https://www.reuters.com/business/finance/after-weeks-speculation-nsa-identifies-vulnerable-cryptographic-algorithms-2026-12-30/"
+    },
+    {
+     "rotulo": "Nextgov",
+     "url": "https://www.nextgov.com/cybersecurity/2026/12/us-officials-detail-cryptography-most-risk-recent-ai-labs-discoveries/418028/"
+    }
+   ]
+  },
+  {
+   "tipo": "notas",
+   "secao": "Placas & Memórias",
+   "assunto": "Hardware",
+   "tarja": "Hardware",
+   "titulo": "Memória sobre chip e placa chinesa",
+   "ilustracao": "memoria",
+   "estilo": "lista",
+   "notas": [
+    {
+     "rotulo": "Innosilicon",
+     "texto": "A chinesa mostrou um chip com memória DRAM empilhada sobre o processador. Diz ter 32 TB/s de banda, o equivalente a 16 pilhas de HBM4. Cliente e uso não foram revelados.",
+     "url": "https://www.tomshardware.com/pc-components/dram/chinas-innosilicon-demos-shipping-dram-on-logic-chip-with-32-tb-s-of-bandwidth-matches-16-stacks-of-hbm4-mystery-client-and-application-kept-under-wraps"
+    },
+    {
+     "rotulo": "Moore Threads",
+     "texto": "Teste inicial da S180 no 3DMark Speed Way: no ray tracing ela fica perto da RTX 5060, longe da RTX 5080 do papel.",
+     "url": "https://www.tomshardware.com/pc-components/gpus/early-moore-threads-s180-rt-performance-falls-short-of-its-paper-potential-new-chinese-flagship-card-trades-blows-with-the-rtx-5060-in-ray-traced-3dmark-speed-way-test"
+    },
+    {
+     "rotulo": "Contrabando",
+     "texto": "Segundo o Tom's Hardware, um contrabandista chinês vendeu US$ 400 milhões em chips Nvidia B200 proibidos e ergueu um data center legítimo.",
+     "url": "https://www.tomshardware.com/tech-industry/policy/chinese-chip-smuggler-builds-legitimate-data-center-business-while-selling-usd400-million-worth-of-banned-b200-chips-increasingly-common-scheme-gives-front-companies-financing-and-political-backing-to-buy-substantial-quantity-of-ai-chips"
+    }
+   ]
+  },
+  {
+   "tipo": "notas",
+   "secao": "Giro das Big Techs",
+   "assunto": "Notas",
+   "titulo": "Giro das Big Techs",
+   "estilo": "colunas",
+   "notas": [
+    {
+     "rotulo": "Google",
+     "texto": "Segundo o Financial Times, o FBI investiga o ataque que roubou código dos modelos Gemini 4 Hydrogen e Carbon. A Google trabalha com a agência.",
+     "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi"
+    },
+    {
+     "rotulo": "Anthropic",
+     "texto": "A empresa admitiu que o Claude também coletava dados em celulares Android e iOS. Diz que parou a coleta e que o código será removido dos apps.",
+     "url": "https://tecnoblog.net/noticias/anthropic-admite-que-claude-tambem-coletava-dados-de-celulares/"
+    },
+    {
+     "rotulo": "xAI",
+     "texto": "Segundo o Tecnoblog, o Grok teria sido treinado indevidamente com IA da Anthropic, driblando bloqueios por mais de um ano. É relato, sem confirmação.",
+     "url": "https://tecnoblog.net/noticias/grok-teria-sido-treinado-indevidamente-com-ia-da-anthropic/"
+    },
+    {
+     "rotulo": "Nvidia",
+     "texto": "Segundo o The Verge, as neoclouds, que alugam poder de computação, vivem um 2027 turbulento. A Nvidia financiou várias, como CoreWeave e Nebius.",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing"
+    },
+    {
+     "rotulo": "Redes sociais",
+     "texto": "Segundo a Reuters, uma juíza ou juiz federal negou o pedido de Google, Meta e TikTok para barrar lei da Califórnia sobre recursos viciantes para menores de 16. Vale a partir de 1º de janeiro.",
+     "url": "https://www.reuters.com/world/judge-rejects-google-meta-tiktok-bid-block-california-youth-social-media-law-2026-12-30/"
+    },
+    {
+     "rotulo": "Snapchat",
+     "texto": "Em acordo com estados americanos, a rede terá limite de 90 minutos diários para adolescentes e pagará US$ 350 milhões.",
+     "url": "https://www.theverge.com/tech/1063552/snapchat-child-safety-lawsuit-settlement"
+    }
+   ]
+  },
+  {
+   "tipo": "cripto",
+   "titulo": "Bitcoin sobe 4,7% em meio ao medo",
+   "notas": [
+    {
+     "rotulo": "Lei",
+     "texto": "Segundo o Livecoins, projeto de lei prevê congelar criptomoedas de agressores como medida protetiva na Lei Maria da Penha.",
+     "url": "https://livecoins.com.br/lei-maria-da-penha-pode-ganhar-regra-para-congelar-criptomoedas-e-contas-digitais-de-agressores/"
+    },
+    {
+     "rotulo": "Futebol",
+     "texto": "Um negócio de jogador do Avaí no Uruguai melou porque o clube quis pagar em cripto, diz o Livecoins.",
+     "url": "https://livecoins.com.br/ex-jogador-do-avai-ve-negocio-melar-no-uruguai-porque-clube-quis-pagar-com-criptomoedas/"
+    }
+   ]
+  },
+  {
+   "tipo": "comunidade",
+   "titulo": "O que a turma anda escrevendo",
+   "vozes": [
+    {
+     "nome": "Arthuraz",
+     "onde": "TabNews",
+     "texto": "Propõe um jeito de estimar o custo de mil atendimentos com IA no n8n, ferramenta de automação.",
+     "links": [
+      {
+       "rotulo": "TabNews",
+       "url": "https://www.tabnews.com.br/Arthuraz/pitch-como-estimar-o-custo-de-1-000-atendimentos-com-ia-no-n8n"
+      }
+     ]
+    },
+    {
+     "nome": "datatrove",
+     "onde": "TabNews",
+     "texto": "Apresenta o Radar de Licitações, que avisa por e-mail de licitações federais, estaduais e municipais.",
+     "links": [
+      {
+       "rotulo": "TabNews",
+       "url": "https://www.tabnews.com.br/datatrove/pitch-radar-de-licitacoes-monitoramento-por-e-mail-de-licitacoes-federais-estaduais-e-municipais-no-dou-e-no-pncp"
+      }
+     ]
+    },
+    {
+     "nome": "Simon Willison",
+     "onde": "blog",
+     "texto": "Cita Helen Toner: se os pesos do modelo do Google não foram roubados, a empresa deve deixar isso claro já.",
+     "links": [
+      {
+       "rotulo": "simonwillison.net",
+       "url": "https://simonwillison.net/2026/Dec/30/helen-toner/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "contracapa",
+   "leituras": [
+    {
+     "titulo": "Como os grandes modelos de linguagem funcionam: um guia visual",
+     "onde": "Jonathan Huang · didático",
+     "url": "https://www.jonathanlhuang.com/llms/"
+    },
+    {
+     "titulo": "Os piores ataques e vazamentos de 2026",
+     "onde": "TechCrunch · retrospectiva",
+     "url": "https://techcrunch.com/2026/12/30/the-worst-hacks-breaches-and-cyberattacks-of-2026/"
+    },
+    {
+     "titulo": "IA em 2026: modelos poderosos, agentes autônomos e muita polêmica",
+     "onde": "Tecnoblog · retrospectiva",
+     "url": "https://tecnoblog.net/noticias/ia-em-2026-modelos-poderosos-agentes-autonomos-e-muita-polemica/"
+    }
+   ]
+  }
+ ],
+ "glossario": [
+  {
+   "termo": "Criptografia",
+   "categoria": "Segurança",
+   "definicao": "Técnica matemática que embaralha dados para que só quem tem a chave consiga ler."
+  },
+  {
+   "termo": "PQC",
+   "categoria": "Segurança",
+   "definicao": "Criptografia pós-quântica: algoritmos pensados para resistir a computadores quânticos."
+  },
+  {
+   "termo": "Algoritmo",
+   "categoria": "Geral",
+   "definicao": "Receita passo a passo que um computador segue para resolver uma tarefa."
+  },
+  {
+   "termo": "HBM",
+   "categoria": "Hardware",
+   "definicao": "Memória de alta banda, empilhada junto ao chip, usada em placas de IA."
+  },
+  {
+   "termo": "DRAM",
+   "categoria": "Hardware",
+   "definicao": "Memória comum de trabalho dos computadores, que perde o conteúdo ao desligar."
+  },
+  {
+   "termo": "Neocloud",
+   "categoria": "IA",
+   "definicao": "Empresa que compra chips de IA e aluga poder de computação."
+  },
+  {
+   "termo": "Pesos",
+   "categoria": "IA",
+   "definicao": "Os números aprendidos que formam o 'cérebro' de um modelo de IA."
+  },
+  {
+   "termo": "Ray tracing",
+   "categoria": "Hardware",
+   "definicao": "Técnica gráfica que simula o caminho da luz para criar reflexos e sombras realistas."
+  }
+ ]
+}

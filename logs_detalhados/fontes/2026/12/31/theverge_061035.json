@@ -1,0 +1,14 @@
+{
+  "execucao_id": "20261231T061029-a5ba1e77",
+  "execucao": "2026-12-31T06:10:35-03:00",
+  "robo": "circuito_diario",
+  "fonte": "theverge",
+  "nome": "The Verge",
+  "tipo": "rss",
+  "url": "https://www.theverge.com/rss/index.xml",
+  "status": "ok",
+  "itens_lidos": 10,
+  "itens_na_janela": 8,
+  "erro": null,
+  "duracao_ms": 345
+}
