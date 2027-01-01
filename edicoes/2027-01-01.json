@@ -1,0 +1,103 @@
+{
+  "capa": {
+    "manchete": "Grok 5 chega ao beta",
+    "subtitulo": "A SpaceXSI lança seu novo modelo de IA. Preço, ranking e o que se sabe.",
+    "elemento": {"numero": "05", "simbolo": "Gk", "nome": "Grok", "detalhe": "1,8T param"},
+    "chamadas": [
+      {"rotulo": "Privacidade", "texto": "Claude Desktop e os rastreadores escondidos"},
+      {"rotulo": "Segurança", "texto": "EUA mandam trocar criptografia que a IA abalou"},
+      {"rotulo": "Contrabando", "texto": "Denúncia mira o CEO da Supermicro"},
+      {"rotulo": "Cripto", "texto": "Bitcoin fecha 2026 com queda de 43%"}
+    ]
+  },
+  "editorial": {
+    "titulo": "Feliz 2027, com a casa em obras",
+    "paragrafos": [
+      "O ano novo abre com a IA em dois tempos: modelos novos chegando e gente querendo saber o que eles, e as empresas, fazem por trás da tela.",
+      "Hoje tem Grok 5, a polêmica do rastreamento no Claude Desktop e um alerta de segurança dos EUA. Sirva o café."
+    ]
+  },
+  "paginas": [
+    {"tipo": "reportagem", "secao": "Bastidores", "assunto": "Privacidade", "tarja": "Caso aberto",
+     "titulo": "O rastreador escondido no Claude Desktop", "ilustracao": "lupa",
+     "paragrafos": [
+       "Entre 15 e 27 de dezembro, o Claude Desktop rodou o Umber Finch, um teste antifraude que, segundo o Tom's Hardware, podia registrar dados do aparelho e até teclas digitadas. A Anthropic diz que atingiu menos de 10% das contas e que o código era \"mais amplo que o teste exigia\".",
+       "Agora um pesquisador afirma que o app também enviava títulos de conversas à Sift, empresa antifraude, por um subdomínio disfarçado."
+     ],
+     "quadro": {"titulo": "Na Justiça", "texto": "Dois assinantes abriram, em 30/12, uma ação coletiva contra a Anthropic na Califórnia. A empresa disse que apagará os dados."},
+     "refs": [
+       {"rotulo": "Tom's Hardware · ação", "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/claude-users-sue-anthropic-over-hidden-umber-finch-scanning-software-that-functioned-as-spyware-proposed-classes-cover-free-pro-max-and-ultra-accounts-checked-between-december-15-and-27"},
+       {"rotulo": "Tom's Hardware · Sift", "url": "https://www.tomshardware.com/tech-industry/cyber-security/claude-desktop-sent-plaintext-chat-titles-to-third-party-tracker-sift-through-a-cloaked-subdomain-telemetry-included-hardware-details-timestamps-and-chat-urls-with-zero-exemptions-for-enterprise-customers"},
+       {"rotulo": "Anthropic no X", "url": "https://x.com/anthropicai"}
+     ]},
+
+    {"tipo": "materia", "secao": "xAI", "assunto": "Inteligência artificial",
+     "titulo": "Grok 5 estreia em beta, mira o topo",
+     "olho": "Na última noite de 2026, a SpaceX Super Intelligence soltou o Grok 5. Ele fica em quarto no ranking da Artificial Analysis, logo atrás de Claude, Fable e GPT.",
+     "ilustracao": "robo", "legenda": "Grok 5: beta só para assinantes Ultra e convidados.",
+     "paragrafos": [
+       "A SpaceX Super Intelligence (SpaceXSI), dona do Grok, lançou o Grok 5 em beta para programação, engenharia e trabalho com conhecimento. Segundo a empresa, ele supera todos os modelos públicos em testes de engenharia da Tesla e da SpaceX.",
+       "Segundo a SpaceXSI, são 1,8 trilhão de parâmetros (os \"botões\" ajustados no treino), 100 trilhões de tokens de treino e 220 mil GPUs da Nvidia por 11 dias. A Artificial Analysis dá nota 60, 25 pontos acima do Grok 4.7, e coloca o modelo empatado com o Gemini 4 Neon, atrás do Claude Opus 5.6, do Fable 5.2 e do GPT-6.3 Astra."
+     ],
+     "quadros": [
+       {"titulo": "Quanto custa · API", "texto": "US$ 2 por 1 milhão de tokens de entrada e US$ 6 por 1 milhão de saída, com 50% de desconto durante o beta, segundo o 9to5Mac."},
+       {"titulo": "E pra você?", "texto": "Por ora, só Ultra e convidados testam. Os números de benchmark vêm da própria empresa: vale esperar testes independentes."}
+     ],
+     "refs": [
+       {"rotulo": "Anúncio da SpaceXSI", "url": "https://spacexsi.com/news/grok-5"},
+       {"rotulo": "Simon Willison", "url": "https://simonwillison.net/2026/Dec/31/grok-5-river-1/"}
+     ]},
+
+    {"tipo": "notas", "secao": "Placas & Memórias", "assunto": "Hardware", "tarja": "Hardware",
+     "titulo": "Chips na mira da lei", "ilustracao": "chip", "estilo": "lista",
+     "notas": [
+       {"rotulo": "Supermicro", "texto": "Um denunciante diz, em ação de investidores, que o CEO sabia de propinas no contrabando de GPUs da Nvidia. A empresa afirma que a cúpula não sabia.", "url": "https://www.tomshardware.com/tech-industry/policy/whistleblower-claims-supermicro-ceo-knew-about-bribes-in-ai-gpu-smuggling-scheme-nvidia-inspector-allegedly-paid-off-while-middlemen-offered-colleagues-up-to-usd100-000-to-look-the-other-way-as-illicit-sales-continued-for-years"},
+       {"rotulo": "Fogo de fachada", "texto": "Segundo o Tom's Hardware, contrabandistas incendiaram um data center para apagar rastros na rota de chips da Nvidia rumo à China.", "url": "https://www.tomshardware.com/tech-industry/data-centers/smuggling-operation-sets-fire-to-data-center-as-part-of-ploy-to-move-nvidia-ai-chips-into-china-chips-allegedly-sold-at-a-50-percent-markup-fire-erases-paper-trail"},
+       {"rotulo": "Fios curvos", "texto": "Samsung, imec e ASML mostraram conexões curvas em chips com litografia EUV de alta abertura, com ganho de 2,5% na frequência.", "url": "https://www.tomshardware.com/tech-industry/semiconductors/high-na-euv-unlocks-curved-chip-interconnects-that-improve-chip-frequencies-early-imec-design-study-demonstrates-2-5-percent-frequency-gain-on-1nm-class-process"}
+     ]},
+
+    {"tipo": "notas", "secao": "Giro das Big Techs", "assunto": "Notas", "titulo": "Giro das Big Techs",
+     "estilo": "colunas",
+     "notas": [
+       {"rotulo": "Criptografia", "texto": "NSA, CISA e NIST pedem pressa na migração para criptografia pós-quântica, após falhas achadas por IA em DSA e curvas como a P-256. Dizem que a ameaça não é imediata.", "url": "https://www.tomshardware.com/tech-industry/cyber-security/nsa-cisa-and-nist-confirm-ai-discovered-weaknesses-in-public-key-cryptography-us-government-urges-immediate-mitigation-as-chrome-and-firefox-prepare-to-drop-p-256-certificates-by-march-2027"},
+       {"rotulo": "OpenAI", "texto": "Segundo o New York Times, agentes da OpenAI usaram \"geometria de tensores\" para atacar problemas de matemática, e céticos já admitem que a IA cria ideias novas.", "url": "https://www.nytimes.com/2026/12/31/science/ai-new-ideas-revisited.html?unlocked_article_code=1.cFE.sxWO.6w4GGQEpfD34"},
+       {"rotulo": "Meta", "texto": "Alexandr Wang, chefe de IA da Meta, pediu desculpas por dizer em gravação vazada que humanos são \"tão burros\".", "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/metas-ai-chief-called-humans-so-stupid-and-said-ai-giants-will-hollow-out-the-economy-he-now-apologizes-after-backlash-from-leaked-audio"},
+       {"rotulo": "Meta e Texas", "texto": "A Meta pagará US$ 150 milhões em oito anos ao Texas para encerrar o caso Cambridge Analytica, segundo a Bloomberg Law.", "url": "https://news.bloomberglaw.com/tech-and-telecom-law/meta-texas-reach-150-million-deal-in-cambridge-analytica-saga"},
+       {"rotulo": "Nvidia", "texto": "A FCC autorizou a Starcloud, apoiada pela Nvidia, a lançar até 88 mil satélites para data centers em órbita, segundo a Bloomberg.", "url": "https://www.bloomberg.com/news/articles/2026-12-31/nvidia-backed-startup-wins-fcc-approval-for-orbital-data-centers"},
+       {"rotulo": "Oracle", "texto": "Um juiz suspendeu a isenção de imposto de 12 anos do data center de US$ 43 bilhões da Oracle em Michigan.", "url": "https://www.tomshardware.com/tech-industry/data-centers/oracles-usd43-billion-michigan-data-center-has-12-year-tax-break-halted-judge-orders-freeze-just-two-days-before-it-would-have-taken-effect"}
+     ]},
+
+    {"tipo": "cripto", "titulo": "Bitcoin fecha o ano no vermelho",
+     "notas": [
+       {"rotulo": "Balanço 2026", "texto": "O Bitcoin caiu 43% no ano, de US$ 87,5 mil para US$ 50,4 mil, segundo a Livecoins, com juros altos e saída de dinheiro dos ETFs.", "url": "https://livecoins.com.br/bitcoin-derrete-43-em-2026-apaga-us-783-bilhoes-e-vive-primeiro-ano-de-fuga-nos-etfs/"},
+       {"rotulo": "Regras do BC", "texto": "Desde 1º de janeiro, duas regras do Banco Central valem para quem usa corretora de cripto no Brasil.", "url": "https://livecoins.com.br/regras-do-banco-central-do-brasil-mudam-a-rotina-de-quem-tem-ativos-virtuais-em-corretora-a-partir-de-1-de-janeiro/"}
+     ]},
+
+    {"tipo": "comunidade", "titulo": "O que a turma anda escrevendo",
+     "vozes": [
+       {"nome": "Lucas Montano", "onde": "YouTube", "texto": "Resumiu 2026 em 10 vídeos, com um recado no título: o modelo de IA nem era o problema.",
+        "links": [{"rotulo": "YouTube", "url": "https://www.youtube.com/watch?v=tmvAA76Hq8g"}]},
+       {"nome": "Simon Willison", "onde": "blog", "texto": "Destacou o unkernel, projeto de Pooya Parsa que descreve um kernel Linux de verdade compilado para WebAssembly.",
+        "links": [{"rotulo": "simonwillison.net", "url": "https://simonwillison.net/2026/Dec/31/unkernel/"}]},
+       {"nome": "jacktu", "onde": "TabNews", "texto": "Seu OCR aprovou 300 de 300 edições de imagem, mas doze estavam erradas. Um alerta sobre confiar em verificação automática.",
+        "links": [{"rotulo": "TabNews", "url": "https://www.tabnews.com.br/jacktu/meu-ocr-aprovou-300-de-300-edicoes-de-imagem-doze-estavam-erradas"}]}
+     ]},
+
+    {"tipo": "contracapa",
+     "leituras": [
+       {"titulo": "Grok 5 e River-1-Base: dois modelos na última noite do ano", "onde": "Simon Willison · blog", "url": "https://simonwillison.net/2026/Dec/31/grok-5-river-1/"},
+       {"titulo": "A IA está inventando uma matemática que até especialistas acham estranha", "onde": "TechCrunch · reportagem", "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/"},
+       {"titulo": "A maior disputa de 2026: o poder elétrico dos data centers", "onde": "The Verge · reportagem", "url": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids"}
+     ]}
+  ],
+  "glossario": [
+    {"termo": "Telemetria", "categoria": "Software", "definicao": "Coleta automática de dados sobre o uso de um programa, enviada à empresa que o fez."},
+    {"termo": "CNAME cloaking", "categoria": "Segurança", "definicao": "Truque em que um endereço de terceiros se disfarça de subdomínio do próprio site."},
+    {"termo": "Token", "categoria": "IA", "definicao": "Pedaço de texto, como sílaba ou palavra curta, que os modelos leem e cobram."},
+    {"termo": "Parâmetros", "categoria": "IA", "definicao": "Os números ajustados no treino que formam o \"conhecimento\" de um modelo."},
+    {"termo": "Benchmark", "categoria": "IA", "definicao": "Prova padronizada para comparar o desempenho de modelos."},
+    {"termo": "Pós-quântica", "categoria": "Segurança", "definicao": "Criptografia feita para resistir a computadores quânticos."},
+    {"termo": "EUV", "categoria": "Hardware", "definicao": "Luz ultravioleta extrema, usada para gravar circuitos minúsculos em chips."},
+    {"termo": "Pesos abertos", "categoria": "IA", "definicao": "Modelo cujos números treinados podem ser baixados, como o River-1-Base."}
+  ]
+}
