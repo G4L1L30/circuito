@@ -1,0 +1,14 @@
+{
+  "execucao_id": "20270102T061049-2b75fac3",
+  "execucao": "2027-01-02T06:10:59-03:00",
+  "robo": "circuito_diario",
+  "fonte": "livecoins",
+  "nome": "Livecoins",
+  "tipo": "rss",
+  "url": "https://livecoins.com.br/feed/",
+  "status": "ok",
+  "itens_lidos": 10,
+  "itens_na_janela": 1,
+  "erro": null,
+  "duracao_ms": 664
+}

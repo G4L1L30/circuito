@@ -1,0 +1,14 @@
+{
+  "execucao_id": "20270102T061049-2b75fac3",
+  "execucao": "2027-01-02T06:10:56-03:00",
+  "robo": "circuito_diario",
+  "fonte": "techcrunch",
+  "nome": "TechCrunch",
+  "tipo": "rss",
+  "url": "https://techcrunch.com/feed/",
+  "status": "ok",
+  "itens_lidos": 20,
+  "itens_na_janela": 2,
+  "erro": null,
+  "duracao_ms": 317
+}

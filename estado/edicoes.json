@@ -1,5 +1,12 @@
 [
   {
+    "data": "2027-01-02",
+    "numero": 60,
+    "manchete": "A Claude e a Sift",
+    "data_extenso": "sábado, 2 de janeiro de 2027",
+    "paginas": 12
+  },
+  {
     "data": "2027-01-01",
     "numero": 59,
     "manchete": "Grok 5 chega ao beta",

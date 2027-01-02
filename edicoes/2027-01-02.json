@@ -1,0 +1,305 @@
+{
+ "capa": {
+  "manchete": "A Claude e a Sift",
+  "subtitulo": "A Anthropic admite que mandou títulos de conversas e localização a terceiro.",
+  "elemento": {
+   "numero": "14",
+   "simbolo": "Si",
+   "nome": "Silício",
+   "detalhe": "Sift"
+  },
+  "chamadas": [
+   {
+    "rotulo": "Vazamento",
+    "texto": "Plaud diz que hacker acessou gravações de clientes"
+   },
+   {
+    "rotulo": "Hardware",
+    "texto": "TPUs da Google passam de 25% da IA"
+   },
+   {
+    "rotulo": "Cripto",
+    "texto": "Bitcoin cai 5% e vai a US$ 47 mil"
+   }
+  ]
+ },
+ "editorial": {
+  "titulo": "Ano novo, cuidado velho",
+  "paragrafos": [
+   "Começamos 2027 falando de privacidade. Duas empresas de IA admitiram que dados de usuários foram parar onde não deveriam.",
+   "Tem também chip, lei e um Bitcoin assustado. Cinco minutos, um café e pé atrás com o que você conta para as máquinas."
+  ]
+ },
+ "paginas": [
+  {
+   "tipo": "reportagem",
+   "secao": "Bastidores",
+   "assunto": "Segurança",
+   "tarja": "Vazamento",
+   "titulo": "O gravador que ouviu demais",
+   "ilustracao": "lupa",
+   "paragrafos": [
+    "A Plaud, fabricante de gravadores com IA, diz ter detectado em 15 de dezembro um incidente: um invasor acessou gravações, transcrições e resumos de parte dos clientes. A empresa afirma que já barrou o acesso, avisou a polícia e contratou peritos.",
+    "Ela não diz quantos clientes foram atingidos nem por quanto tempo o invasor ficou lá dentro."
+   ],
+   "quadro": {
+    "titulo": "E se eu fui gravado?",
+    "texto": "Quem foi gravado por um aparelho desses não é cliente e não será avisado. A Plaud promete avisar só os clientes afetados."
+   },
+   "refs": [
+    {
+     "rotulo": "The Verge",
+     "url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder"
+    },
+    {
+     "rotulo": "Engadget",
+     "url": "https://www.engadget.com/2361670/plaud-users-recordings-transcriptions-and-ai-summaries-were-accessed-in-cybersecurity-incident/"
+    }
+   ]
+  },
+  {
+   "tipo": "materia",
+   "secao": "Anthropic",
+   "assunto": "Inteligência artificial",
+   "titulo": "Anthropic admite envio de dados à Sift",
+   "olho": "Segundo a própria Anthropic, títulos de conversas, de projetos e de artefatos foram enviados por engano a uma empresa antifraude por mais de dois anos. Conversas completas, diz ela, não saíram.",
+   "ilustracao": "lupa",
+   "legenda": "Títulos de conversas podem citar o que você escreveu, palavra por palavra.",
+   "paragrafos": [
+    "A Anthropic publicou uma página de suporte admitindo que enviou, sem querer, títulos de chats, projetos e artefatos à Sift, fornecedora que detecta contas falsas e fraude. Em alguns casos foi junto a localização do celular.",
+    "Segundo a empresa, a Sift garantiu que não usa os títulos para treinar modelos e está apagando o material. Os títulos podem repetir o que o usuário escreveu.",
+    "Dias antes, a Anthropic retirou o módulo \"Umber Finch\" do app desktop. O CTO, Rahul Patil, prometeu princípios de privacidade e auditoria de fornecedores."
+   ],
+   "quadros": [
+    {
+     "titulo": "Quando e onde",
+     "tabela": {
+      "colunas": [
+       "Produto",
+       "Período"
+      ],
+      "linhas": [
+       [
+        "Claude web e Desktop",
+        "jun/2024 a dez/2026"
+       ],
+       [
+        "Claude Code na web",
+        "jan a mai/2026"
+       ],
+       [
+        "Claude Code no Desktop",
+        "jan a dez/2026"
+       ],
+       [
+        "Claude Duet",
+        "set a dez/2026"
+       ]
+      ]
+     }
+    },
+    {
+     "titulo": "E pra você?",
+     "texto": "API, Bedrock, Vertex AI e Claude Code no terminal ficaram de fora. No celular, atualize o app para a versão 1.260709 ou mais nova e reinicie o Desktop."
+    }
+   ],
+   "refs": [
+    {
+     "rotulo": "Página da Anthropic",
+     "url": "https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider"
+    },
+    {
+     "rotulo": "The Verge",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift"
+    }
+   ]
+  },
+  {
+   "tipo": "notas",
+   "secao": "Placas & Memórias",
+   "assunto": "Hardware",
+   "tarja": "Hardware",
+   "titulo": "Chips, rumores e SSD em queda",
+   "ilustracao": "gpu",
+   "estilo": "lista",
+   "notas": [
+    {
+     "rotulo": "TPU vs. Nvidia",
+     "texto": "Segundo a Epoch AI, a Nvidia tinha 62,5% da computação de IA no 2º tri de 2026 e a TPU da Google, 25,4%.",
+     "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/googles-tpus-emerge-as-nvidias-chief-rival-in-the-ai-race-with-over-25-percent-of-compute-in-mid-2026-report-claims-the-green-team-slid-slightly-but-still-provided-over-62-percent-of-ai-compute"
+    },
+    {
+     "rotulo": "RDNA 5",
+     "texto": "Um driver da AMD sugere até 192 unidades de computação nas próximas placas, 3x a RX 9070 XT. É indício.",
+     "url": "https://www.tomshardware.com/pc-components/gpus/amds-next-gen-rdna-5-gpus-could-pack-3x-the-compute-units-of-the-flagship-rx-9070-xt-latest-adrenalin-driver-reportedly-leaves-room-for-up-to-192"
+    },
+    {
+     "rotulo": "SSD mais barato",
+     "texto": "A TrendForce prevê queda no preço de SSDs para PCs no 1º tri de 2027, com excesso de oferta de memória NAND.",
+     "url": "https://www.tomshardware.com/pc-components/ssds/client-ssds-set-to-get-cheaper-in-early-2027-nand-flash-market-heads-for-oversupply-as-pc-demand-weakens"
+    },
+    {
+     "rotulo": "Jeitinho",
+     "texto": "Um modder deu 22 GB de VRAM a uma RTX 2080 Ti: mais que a RTX 5080.",
+     "url": "https://www.tomshardware.com/pc-components/gpus/modded-rtx-2080-ti-gets-more-vram-than-an-rtx-5080-and-as-many-cuda-cores-as-an-rtx-5060-ti-22gb-gpu-still-games-like-an-rtx-5060-owner-says"
+    }
+   ]
+  },
+  {
+   "tipo": "notas",
+   "secao": "Giro das Big Techs",
+   "assunto": "Notas",
+   "titulo": "Giro das Big Techs",
+   "estilo": "colunas",
+   "notas": [
+    {
+     "rotulo": "China",
+     "texto": "Pequim divulgou o rascunho de uma lei de IA com 81 artigos, que inclui medidas contra riscos extremos, como modelos que escapam do controle humano.",
+     "url": "https://www.tomshardware.com/tech-industry/policy/china-releases-full-ai-law-draft-enables-retaliation-against-foreign-restrictions-proposed-rules-allow-beijing-and-state-departments-to-tighten-llm-guardrails-regulate-offshore-providers"
+    },
+    {
+     "rotulo": "EUA",
+     "texto": "Hakeem Jeffries, futuro presidente da Câmara, pediu uma pausa no desenvolvimento de modelos avançados de IA, segundo o Financial Times.",
+     "url": "https://www.ft.com/content/9d9681ef-65b3-48aa-8d2e-a9081c545b38"
+    },
+    {
+     "rotulo": "Google",
+     "texto": "A Google aumentou em até US$ 350 os preços da linha Pixel 11. O modelo de 512 GB foi de US$ 1.019 para US$ 1.099.",
+     "url": "https://www.theverge.com/tech/1063999/google-pixel-11-price-hike"
+    },
+    {
+     "rotulo": "Investimento",
+     "texto": "Startups americanas captaram US$ 618,5 bilhões em 2026, recorde, e 80% foi para IA, segundo a PitchBook.",
+     "url": "https://www.geekwire.com/2027/blue-origins-10b-round-drove-more-than-half-the-growth-in-u-s-venture-funding-in-q4/"
+    },
+    {
+     "rotulo": "Arcee",
+     "texto": "A americana Arcee lançou modelos abertos (open-weight): o Neo-Flash, com 426 bilhões de parâmetros, e o Neo-Lite, com 206 bilhões.",
+     "url": "https://www.arcee.ai/blog/introducing-neo-flash-base-and-neo-lite-base"
+    },
+    {
+     "rotulo": "Virginia",
+     "texto": "Virginia declarou emergência por ameaças cibernéticas e acionou a Guarda Nacional, o quinto estado a fazer isso em dezembro, segundo a NBC News.",
+     "url": "https://www.nbcnews.com/news/us-news/virginia-governor-declares-state-emergency-escalating-cyber-threats-rcna617261"
+    }
+   ]
+  },
+  {
+   "tipo": "cripto",
+   "titulo": "Bitcoin cai 5% e o medo domina",
+   "notas": [
+    {
+     "rotulo": "Ethereum",
+     "texto": "Segundo a Livecoins, as atualizações Hegotá e Izar podem travar 317 mil ETH de validadores antigos que não migrarem para chaves pós-quânticas.",
+     "url": "https://livecoins.com.br/atualizacoes-do-ethereum-podem-travar-317-mil-eth-de-validadores-antigos-em-preparo-contra-risco-quantico/"
+    },
+    {
+     "rotulo": "Privacidade",
+     "texto": "Justin Drake, da Ethereum Foundation, disse em opinião pessoal que pools do Tornado Cash e da Railgun correm risco de ataque.",
+     "url": "https://www.tomshardware.com/tech-industry/cyber-security/ethereum-foundation-researcher-warns-crypto-privacy-pools-with-half-a-billion-dollars-are-ticking-time-bombs-claims-pools-could-be-drained-in-days-bn254-hashing-cooked-even-burnt-to-a-crisp"
+    }
+   ]
+  },
+  {
+   "tipo": "comunidade",
+   "titulo": "O que a turma anda escrevendo",
+   "vozes": [
+    {
+     "nome": "Simon Willison",
+     "onde": "blog",
+     "texto": "Brincava que \"trivial\" era o que o programador sabia construir. Agora, diz, modelos de IA tornam quase tudo \"trivial\" e a piada perdeu a graça.",
+     "links": [
+      {
+       "rotulo": "simonwillison.net",
+       "url": "https://simonwillison.net/2027/Jan/2/trivial/"
+      }
+     ]
+    },
+    {
+     "nome": "RoyTaylor",
+     "onde": "TabNews",
+     "texto": "Pergunta à comunidade se a IA depende mais de hardware, energia e água do que de marcos de capacidade.",
+     "links": [
+      {
+       "rotulo": "TabNews",
+       "url": "https://www.tabnews.com.br/RoyTaylor/a-ia-depende-mais-de-hardware-energia-e-agua-do-que-de-marcos-de-capacidade"
+      }
+     ]
+    },
+    {
+     "nome": "Codemanship",
+     "onde": "blog",
+     "texto": "Levanta a dúvida: e se o gargalo do software for a demanda, e não a oferta?",
+     "links": [
+      {
+       "rotulo": "codemanship",
+       "url": "https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "contracapa",
+   "leituras": [
+    {
+     "titulo": "2026 nos LLMs: o ano das ferramentas em loop",
+     "onde": "Simon Willison · blog",
+     "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms/"
+    },
+    {
+     "titulo": "Carta de 2026, sobre se tornar ilegível para a IA",
+     "onde": "Dan Wang · ensaio",
+     "url": "https://danwang.co/2026-letter/"
+    },
+    {
+     "titulo": "O grande ano da IA física trouxe sinais de desaceleração",
+     "onde": "Ars Technica · análise",
+     "url": "https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing/"
+    }
+   ]
+  }
+ ],
+ "glossario": [
+  {
+   "termo": "Sift",
+   "categoria": "Segurança",
+   "definicao": "Empresa que vende sistemas para detectar contas falsas e fraude em serviços online."
+  },
+  {
+   "termo": "TPU",
+   "categoria": "Hardware",
+   "definicao": "Chip da Google feito sob medida para rodar e treinar modelos de IA."
+  },
+  {
+   "termo": "NAND",
+   "categoria": "Hardware",
+   "definicao": "Tipo de memória flash usada em SSDs e celulares."
+  },
+  {
+   "termo": "VRAM",
+   "categoria": "Hardware",
+   "definicao": "Memória da placa de vídeo, onde ficam texturas e modelos de IA."
+  },
+  {
+   "termo": "Open-weight",
+   "categoria": "IA",
+   "definicao": "Modelo de IA cujos pesos (os números aprendidos) são públicos para baixar e rodar."
+  },
+  {
+   "termo": "Prompt",
+   "categoria": "IA",
+   "definicao": "O texto que você manda para a IA pedindo algo."
+  },
+  {
+   "termo": "Parâmetros",
+   "categoria": "IA",
+   "definicao": "Os números ajustáveis dentro de um modelo. Mais parâmetros costumam indicar modelo maior."
+  },
+  {
+   "termo": "Pós-quântica",
+   "categoria": "Cripto",
+   "definicao": "Criptografia feita para resistir a futuros computadores quânticos."
+  }
+ ]
+}
